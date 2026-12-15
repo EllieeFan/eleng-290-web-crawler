@@ -103,9 +103,9 @@
       "Statute": 2068
     },
     "by_verification_status": {
-      "verified_official": 2238,
-      "fetch_failed": 662,
-      "text_differs": 132,
+      "verified_official": 2276,
+      "fetch_failed": 604,
+      "text_differs": 152,
       "unverified": 176
     },
     "removed": 624,
@@ -1474,7 +1474,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1508,7 +1508,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1542,7 +1542,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1576,7 +1576,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1610,7 +1610,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1644,7 +1644,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1678,7 +1678,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1712,7 +1712,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1746,7 +1746,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1780,7 +1780,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1814,7 +1814,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1848,7 +1848,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1882,7 +1882,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1916,7 +1916,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1950,7 +1950,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -1984,7 +1984,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2018,7 +2018,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2052,7 +2052,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2086,7 +2086,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2120,7 +2120,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2154,7 +2154,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2188,7 +2188,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2222,7 +2222,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2256,7 +2256,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2290,7 +2290,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2324,7 +2324,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2358,7 +2358,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2392,7 +2392,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2426,7 +2426,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2460,7 +2460,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2494,7 +2494,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2528,7 +2528,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2562,7 +2562,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2596,7 +2596,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2630,7 +2630,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2664,7 +2664,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2698,7 +2698,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2732,7 +2732,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2766,7 +2766,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2800,7 +2800,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2834,7 +2834,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2868,7 +2868,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2902,7 +2902,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2936,7 +2936,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -2970,7 +2970,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -3004,7 +3004,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {
@@ -3038,7 +3038,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 3 (Connected Legal Frameworks): Other public statutes with a specific legal connection to routing platforms.",
       "tier_name": "Connected Legal Frameworks",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": true
     },
     {
@@ -9994,10 +9994,10 @@
       "title": "14-61.0017. Regulations Covering the Operation and Safety of Turnpike Tandems",
       "citation": "Fla. Admin. Code r. 14-61.0017",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
-      "official_url": "https://flrules.org/gateway/ruleno.asp?id=14-61.0017",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "official_url": "https://flrules.org/gateway/readFile.asp?sid=0&tid=21176378&type=1&file=14-61.0017.doc",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Road or facility tolling. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -10008,7 +10008,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -15128,10 +15128,10 @@
       "title": "Additional parking regulations.",
       "citation": "Iowa Code § 321.361",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://www.legis.iowa.gov/docs/code/2025/321.361.rtf",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: One-way and circulation restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -15142,7 +15142,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -15468,10 +15468,10 @@
       "title": "Section 001. Purpose",
       "citation": "IDAPA 39.03.41.001",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://adminrules.idaho.gov/rules/current/39/390341.pdf",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Operative archived passage concerns Recognition of official traffic restrictions, indirectly affecting routing through road use, traffic management, pricing, information or planning. Primary code is provisional; provider-specific rights or duties have not been established.",
@@ -15482,7 +15482,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -15502,10 +15502,10 @@
       "title": "Section 004. Incorporation By Reference",
       "citation": "IDAPA 39.03.41.004",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://adminrules.idaho.gov/rules/current/39/390341.pdf",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Road or facility tolling. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -15516,7 +15516,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -15536,10 +15536,10 @@
       "title": "Section 300. Suspension Of Driver License",
       "citation": "IDAPA 39.02.71.300",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://adminrules.idaho.gov/rules/current/39/390271.pdf",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Turn restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -15550,7 +15550,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -15570,10 +15570,10 @@
       "title": "Section 311. Oversize Loads",
       "citation": "IDAPA 39.03.01.311",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://adminrules.idaho.gov/rules/current/39/390301.pdf",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Vehicle- or trip-purpose-based access restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -15584,7 +15584,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -15604,10 +15604,10 @@
       "title": "Section 010. Definitions",
       "citation": "IDAPA 39.03.42.010",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://adminrules.idaho.gov/rules/current/39/390342.pdf",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Routing-impact monitoring and traffic analysis. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -15618,7 +15618,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -15638,10 +15638,10 @@
       "title": "Section 100. General",
       "citation": "IDAPA 39.03.42.100",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://adminrules.idaho.gov/rules/current/39/390342.pdf",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Recognition of official traffic restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -15652,7 +15652,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -15672,10 +15672,10 @@
       "title": "Section 500. Location And Design Standards For Utilities",
       "citation": "IDAPA 39.03.42.500",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://adminrules.idaho.gov/rules/current/39/390342.pdf",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Operative archived passage concerns Recognition of official traffic restrictions, indirectly affecting routing through road use, traffic management, pricing, information or planning. Primary code is provisional; provider-specific rights or duties have not been established.",
@@ -15686,7 +15686,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -15706,10 +15706,10 @@
       "title": "Section 801. Prohibitions",
       "citation": "IDAPA 39.03.42.801",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://adminrules.idaho.gov/rules/current/39/390342.pdf",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The provision prohibits specified commercial/solicitation activities and associated vehicle stopping in highway rights-of-way.",
@@ -15720,7 +15720,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -15740,10 +15740,10 @@
       "title": "Section 001. Purpose",
       "citation": "IDAPA 39.03.65.001",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://adminrules.idaho.gov/rules/current/39/390365.pdf",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Recognition of official traffic restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -15754,7 +15754,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -66808,10 +66808,10 @@
       "title": "Standard traffic control devices and markings--Adoption and erection--Uniformity of design",
       "citation": "S.D. Codified Laws § 31-28-5",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/31-28.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Recognition of official traffic restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -66822,7 +66822,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -66842,10 +66842,10 @@
       "title": "Traffic control devices--One-way traffic--Processions and assemblages",
       "citation": "S.D. Codified Laws § 32-14-5",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-14.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Recognition of official traffic restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -66856,7 +66856,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -66876,10 +66876,10 @@
       "title": "Maximum height of vehicles--Exceptions--Violation as misdemeanor",
       "citation": "S.D. Codified Laws § 32-22-14",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Vehicle- or trip-purpose-based access restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -66890,7 +66890,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -66910,10 +66910,10 @@
       "title": "Maximum weight of vehicle or combination of vehicles--Axles--Misdemeanor",
       "citation": "S.D. Codified Laws § 32-22-16",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Vehicle- or trip-purpose-based access restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -66924,7 +66924,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -66944,10 +66944,10 @@
       "title": "Maximum width of vehicle and load--Violation as misdemeanor--Farm machinery and recreation vehicle exceptions",
       "citation": "S.D. Codified Laws § 32-22-3",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Vehicle- or trip-purpose-based access restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -66958,7 +66958,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -66978,10 +66978,10 @@
       "title": "Rules governing issuance of overweight and oversize permits--Fees",
       "citation": "S.D. Codified Laws § 32-22-42",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Vehicle- or trip-purpose-based access restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -66992,7 +66992,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67012,10 +67012,10 @@
       "title": "Solid waste hauling vehicle weight restrictions--Fine on excess only--Violation as misdemeanor",
       "citation": "S.D. Codified Laws § 32-22-42.10",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Vehicle- or trip-purpose-based access restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -67026,7 +67026,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67046,10 +67046,10 @@
       "title": "Maximum length of vehicle--Violation as misdemeanor",
       "citation": "S.D. Codified Laws § 32-22-5",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Vehicle- or trip-purpose-based access restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -67060,7 +67060,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67080,10 +67080,10 @@
       "title": "Posted school zones--Uniform traffic control devices--Failure to obey as misdemeanor",
       "citation": "S.D. Codified Laws § 32-25-14.1",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-25.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Recognition of official traffic restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -67094,7 +67094,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67114,10 +67114,10 @@
       "title": "Other traffic control devices--Directions by police officer--Violation as misdemeanor",
       "citation": "S.D. Codified Laws § 32-28-10",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-28.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Recognition of official traffic restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -67128,7 +67128,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67148,10 +67148,10 @@
       "title": "Acquisition, improvement and operation of parking facilities--Traffic control devices--Use of municipal funds",
       "citation": "S.D. Codified Laws § 9-51-10",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/9-51.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Recognition of official traffic restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -67162,7 +67162,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67182,10 +67182,10 @@
       "title": "Roads as public highways--Vehicle or traffic regulations may be enforced by law enforcement officer",
       "citation": "S.D. Codified Laws § 31-12A-25.1",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/31-12A.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The title-aligned operative passage concerns Recognition of official traffic restrictions. It regulates public authorities, road users or carriers and indirectly affects route availability, conditions, charges, information or planning; no provider-specific duty is established.",
@@ -67196,7 +67196,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67216,10 +67216,10 @@
       "title": "Standards for supplemental guide signs--Rules--Definition",
       "citation": "S.D. Codified Laws § 31-28-10.1",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/31-28.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Recognition of official traffic restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -67230,7 +67230,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67250,10 +67250,10 @@
       "title": "Directional sign program",
       "citation": "S.D. Codified Laws § 31-29-80.1",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/31-29.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Operative archived passage concerns Recognition of official traffic restrictions, indirectly affecting routing through road use, traffic management, pricing, information or planning. Primary code is provisional; provider-specific rights or duties have not been established.",
@@ -67264,7 +67264,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67284,10 +67284,10 @@
       "title": "Time during which flares must be displayed--Location and spacing of flares--Removal of vehicle--Violation as misdemeanor--Exceptions",
       "citation": "S.D. Codified Laws § 32-17-29",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-17.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: One-way and circulation restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -67298,7 +67298,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67318,10 +67318,10 @@
       "title": "Certain combination exempt--Specifications--Violation as misdemeanor--Rules",
       "citation": "S.D. Codified Laws § 32-22-12.1",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Operative archived passage concerns Vehicle- or trip-purpose-based access restrictions, indirectly affecting routing through road use, traffic management, pricing, information or planning. Primary code is provisional; provider-specific rights or duties have not been established.",
@@ -67332,7 +67332,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67352,10 +67352,10 @@
       "title": "Exception for combination of towing motor vehicle and two implements of husbandry operated by/for farm implement dealer",
       "citation": "S.D. Codified Laws § 32-22-12.3",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Vehicle- or trip-purpose-based access restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -67366,7 +67366,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67386,10 +67386,10 @@
       "title": "Reduced weight maximums on specific roads--Notice--Exceeding weight limit as misdemeanor",
       "citation": "S.D. Codified Laws § 32-22-25",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Vehicle- or trip-purpose-based access restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -67400,7 +67400,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67420,10 +67420,10 @@
       "title": "Oversize permits--Duration--Rules",
       "citation": "S.D. Codified Laws § 32-22-41",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Vehicle- or trip-purpose-based access restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -67434,7 +67434,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67454,10 +67454,10 @@
       "title": "Maximum vehicle weight on bridges--Required and permissible signs--Exception",
       "citation": "S.D. Codified Laws § 32-22-47",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Vehicle- or trip-purpose-based access restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -67468,7 +67468,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67488,10 +67488,10 @@
       "title": "Size and load restrictions--Notice--Violation as misdemeanor",
       "citation": "S.D. Codified Laws § 32-22-60",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-22.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The operative text sets vehicle size/weight permissions, exemptions, special-movement permit conditions, load-adjustment duties or permit enforcement. Authorities, carriers, vehicle owners/drivers are principal actors.",
@@ -67502,7 +67502,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67522,10 +67522,10 @@
       "title": "Pedestrian control signals--Violation by driver as misdemeanor--Violation by pedestrian as petty offense",
       "citation": "S.D. Codified Laws § 32-28-9.1",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-28.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Stop and priority control. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -67536,7 +67536,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67556,10 +67556,10 @@
       "title": "Fee for commercial use of motorbus--Gross maximum weight",
       "citation": "S.D. Codified Laws § 32-9-3.5",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/32-9.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The category is supported by the substantive title and archived operative text: Vehicle- or trip-purpose-based access restrictions. Numeric limits, definitions and incorporation clauses are included as supporting provisions, not as independent provider duties. Official currency and precise actor remain pending.",
@@ -67570,7 +67570,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67590,10 +67590,10 @@
       "title": "Powers--Construction, operation and maintenance of roads across, along or over watercourses and highways--Overpasses and underpasses--Changing course of highway--Taking land",
       "citation": "S.D. Codified Laws § 49-16A-50",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/49-16A.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Road or facility tolling. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -67604,7 +67604,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67624,10 +67624,10 @@
       "title": "Erection of stop signs until alarms or lighting operational",
       "citation": "S.D. Codified Laws § 49-16A-89.1",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/49-16A.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "The title-aligned operative passage concerns Stop and priority control. It regulates public authorities, road users or carriers and indirectly affects route availability, conditions, charges, information or planning; no provider-specific duty is established.",
@@ -67638,7 +67638,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -67658,10 +67658,10 @@
       "title": "Restoration and maintenance of watercourses and highways affected by railroad construction",
       "citation": "S.D. Codified Laws § 49-16A-98",
       "instrument_type": "Statute",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
       "official_url": "https://sdlegislature.gov/api/Statutes/49-16A.html?all=true",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Road or facility tolling. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -67672,7 +67672,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -86290,10 +86290,10 @@
       "title": "CSR 157-6-3. Use of Right of Way; Permits",
       "citation": "W. Va. Code R. § 157-6-3",
       "instrument_type": "Regulation",
-      "current_status": "Codified operative statute or regulation",
+      "current_status": "In force in the official current text reviewed",
       "status_checked_on": "2026-12-15",
-      "official_url": "https://apps.sos.wv.gov/adlaw/csr/ruleview.aspx?document=18128",
-      "source_currency": "Archived statutory/regulatory compilation reviewed",
+      "official_url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=57889&Format=WORD&KeyWord=",
+      "source_currency": "Official legislative/regulatory text",
       "latest_amendment": "Unverified",
       "effective_date": "Unverified",
       "summary": "Retained after archived-text category-passage check: Vehicle- or trip-purpose-based access restrictions. This is a provisional content classification; current status, precise actor and cross-references still require legal verification.",
@@ -86304,7 +86304,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "text_differs",
+      "verification_status": "verified_official",
       "general_category": false
     },
     {
@@ -95892,7 +95892,7 @@
       "exceptions": "Standard statutory exceptions apply",
       "notes": "Tier 2 (Indirect Traffic Controls): Same scope, other actors' rules indirectly affecting routes or road information.",
       "tier_name": "Indirect Traffic Controls",
-      "verification_status": "fetch_failed",
+      "verification_status": "text_differs",
       "general_category": false
     },
     {

@@ -111,6 +111,8 @@ def any_text(data: bytes, url: str = "", selector: str | None = None) -> str:
     """Extract text from PDF, .docx, legacy .doc, RTF or HTML bytes."""
     if data[:5] == b"%PDF-":
         return pdf_text(data)
+    if len(data) > 4 and data[1] == 0 and data[3] == 0:  # UTF-16LE without BOM (sdlegislature.gov)
+        data = data.decode("utf-16-le", "replace").encode("utf-8")
     if data[:2] == b"PK":
         return docx_text(data)
     if data[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
