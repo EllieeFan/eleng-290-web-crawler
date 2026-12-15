@@ -28,6 +28,7 @@ LEDGER = AUDIT / "verification_ledger.csv"
 OUT = ROOT / "docs" / "data" / "current_law_database.json"
 TIER_REVIEW = AUDIT / "tier_review.csv"      # content-based tier/subclass corrections
 ADDED = AUDIT / "added_records.json"         # in-force provisions found during review
+SUBCLASS_REVIEW = AUDIT / "subclass_review.csv"  # record-by-record subclass re-review
 
 TIER_META = {
     1: ("Tier 1 (Direct Mandates)", "Direct Mandates"),
@@ -42,6 +43,26 @@ def load_tier_review() -> dict[str, dict]:
         return {}
     with TIER_REVIEW.open(encoding="utf-8", newline="") as fh:
         return {r["record_id"]: r for r in csv.DictReader(fh)}
+
+
+def load_subclass_review() -> dict[str, dict]:
+    """Per-record subclass re-review, expressed as tier_review-style rows.
+
+    decision=remove drops an out-of-scope record; otherwise new_code replaces the
+    subclass and the tier follows the content rule (A-F -> 2, GEN/NONE -> 3).
+    """
+    if not SUBCLASS_REVIEW.exists():
+        return {}
+    out = {}
+    with SUBCLASS_REVIEW.open(encoding="utf-8", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if r["decision"] == "remove":
+                tier = "remove"
+            else:
+                tier = "2" if r["new_code"][0] in "ABCDEF" else "3"
+            out[r["record_id"]] = {"record_id": r["record_id"], "tier": tier,
+                                   "category_code": r["new_code"], "reason": r["reason"]}
+    return out
 
 
 def retier(rec: dict, codebook: dict, review: dict | None) -> dict | None:
@@ -99,6 +120,11 @@ def build() -> dict:
         raise ValueError(f"ledger/base mismatch: missing={sorted(missing)[:5]} extra={sorted(extra)[:5]}")
 
     tier_review = load_tier_review()
+    # The record-by-record subclass review supersedes earlier tier_review rows,
+    # except Tier 1 assignments, which are decided only in tier_review.csv.
+    for rid, row in load_subclass_review().items():
+        if tier_review.get(rid, {}).get("tier") != "1":
+            tier_review[rid] = row
     codebook = {k: v for k, v in base["codebook"].items() if k != "EXCL"}
     records = []
     for rec in base["records"]:
@@ -122,12 +148,12 @@ def build() -> dict:
         if row["verification_status"] in ("verified_official", "verified_amended"):
             rec["current_status"] = "In force in the official current text reviewed"
             rec["source_currency"] = "Official legislative/regulatory text"
-        rec["general_category"] = rec["category_code"] == "GEN"
         if rec["instrument_type"] == "Bill / Proposal":
             # Only enacted bills survive the ledger; label them as session laws.
             rec["instrument_type"] = "Enacted session law"
         rec = retier(rec, codebook, tier_review.get(rec["id"]))
         if rec is not None:
+            rec["general_category"] = rec["category_code"] == "GEN"
             records.append(rec)
     if ADDED.exists():
         for rec in json.loads(ADDED.read_text(encoding="utf-8")):
