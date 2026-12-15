@@ -26,6 +26,44 @@ AUDIT = ROOT / "research_audit" / "current-law-review"
 BASE = AUDIT / "law_database_base_2026-11-18.json"
 LEDGER = AUDIT / "verification_ledger.csv"
 OUT = ROOT / "docs" / "data" / "current_law_database.json"
+TIER_REVIEW = AUDIT / "tier_review.csv"      # content-based tier/subclass corrections
+ADDED = AUDIT / "added_records.json"         # in-force provisions found during review
+
+TIER_META = {
+    1: ("Tier 1 (Direct Mandates)", "Direct Mandates"),
+    2: ("Tier 2 (Indirect Traffic Controls)", "Indirect Traffic Controls"),
+    3: ("Tier 3 (Connected Legal Frameworks)", "Connected Legal Frameworks"),
+}
+EXTRA_CODES = {"NONE": "No exact intervention subclass (connected legal framework)"}
+
+
+def load_tier_review() -> dict[str, dict]:
+    if not TIER_REVIEW.exists():
+        return {}
+    with TIER_REVIEW.open(encoding="utf-8", newline="") as fh:
+        return {r["record_id"]: r for r in csv.DictReader(fh)}
+
+
+def retier(rec: dict, codebook: dict, review: dict | None) -> dict | None:
+    """Apply the content-based tier rule; returns None when the review removes the record.
+
+    Tier 1: the provision expressly gives a right, duty, exemption or liability to
+            navigation/routing-app operators (set per record in tier_review.csv).
+    Tier 2: other actors' rules that indirectly shape routes: any A-F codebook subclass.
+    Tier 3: connected frameworks with no exact intervention subclass (GEN / NONE).
+    """
+    if review:
+        if review["tier"] == "remove":
+            return None
+        rec["tier"] = int(review["tier"])
+        rec["category_code"] = review["category_code"]
+        rec["tier_review_reason"] = review["reason"]
+    elif rec["tier"] != 1:
+        rec["tier"] = 2 if rec["category_code"][0] in "ABCDEF" else 3
+    rec["category_name"] = codebook.get(rec["category_code"]) or EXTRA_CODES[rec["category_code"]]
+    label, name = TIER_META[rec["tier"]]
+    rec.update(tier_group=str(rec["tier"]), tier_label=label, tier_name=name, relevance_badge=f"Tier {rec['tier']}")
+    return rec
 
 DECISIONS = {"keep", "remove", "pending"}
 
@@ -60,6 +98,8 @@ def build() -> dict:
     if missing or extra:
         raise ValueError(f"ledger/base mismatch: missing={sorted(missing)[:5]} extra={sorted(extra)[:5]}")
 
+    tier_review = load_tier_review()
+    codebook = {k: v for k, v in base["codebook"].items() if k != "EXCL"}
     records = []
     for rec in base["records"]:
         row = ledger[rec["id"]]
@@ -86,9 +126,16 @@ def build() -> dict:
         if rec["instrument_type"] == "Bill / Proposal":
             # Only enacted bills survive the ledger; label them as session laws.
             rec["instrument_type"] = "Enacted session law"
-        records.append(rec)
+        rec = retier(rec, codebook, tier_review.get(rec["id"]))
+        if rec is not None:
+            records.append(rec)
+    if ADDED.exists():
+        for rec in json.loads(ADDED.read_text(encoding="utf-8")):
+            rec["category_name"] = codebook[rec["category_code"]]
+            records.append(rec)
 
     out = dict(base)
+    out["codebook"] = {**codebook, **EXTRA_CODES}
     out["as_of"] = max([r["status_checked_on"] for r in records] + [base["as_of"]])
     out["review_scope"] = (
         "Codified statutes and regulations in force (federal, 50 states, DC); "
@@ -101,7 +148,9 @@ def build() -> dict:
         "by_category": dict(Counter(r["category_code"] for r in records)),
         "by_instrument_type": dict(sorted(Counter(r["instrument_type"] for r in records).items())),
         "by_verification_status": dict(Counter(r["verification_status"] for r in records)),
-        "removed": sum(row["decision"] == "remove" for row in ledger.values()),
+        "removed": sum(row["decision"] == "remove" for row in ledger.values())
+        + sum(r["tier"] == "remove" for r in tier_review.values()),
+        "added": len(json.loads(ADDED.read_text(encoding="utf-8"))) if ADDED.exists() else 0,
         "general_category_records": sum(r["category_code"] == "GEN" for r in records),
     }
     out["records"] = records
