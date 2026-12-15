@@ -69,6 +69,7 @@ def build() -> dict:
         if row["verification_status"] == "verified_official":
             rec["current_status"] = "In force in the official current text reviewed"
             rec["source_currency"] = "Official legislative/regulatory text"
+        rec["general_category"] = rec["category_code"] == "GEN"
         if rec["instrument_type"] == "Bill / Proposal":
             # Only enacted bills survive the ledger; label them as session laws.
             rec["instrument_type"] = "Enacted session law"
@@ -88,6 +89,7 @@ def build() -> dict:
         "by_instrument_type": dict(sorted(Counter(r["instrument_type"] for r in records).items())),
         "by_verification_status": dict(Counter(r["verification_status"] for r in records)),
         "removed": sum(row["decision"] == "remove" for row in ledger.values()),
+        "general_category_records": sum(r["category_code"] == "GEN" for r in records),
     }
     out["records"] = records
     return out

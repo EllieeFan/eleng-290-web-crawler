@@ -73,12 +73,26 @@ class FetchError(RuntimeError):
     pass
 
 
-def html_text(html: str, selector: str | None = None) -> str:
-    soup = BeautifulSoup(html, "lxml")
+def html_text(html: str | bytes, selector: str | None = None) -> str:
+    soup = BeautifulSoup(html, "lxml")  # bytes: bs4 detects BOM/charset (e.g. UTF-16 pages)
     for tag in soup(["script", "style", "noscript"]):
         tag.decompose()
     node = soup.select_one(selector) if selector else None
     return (node or soup).get_text(" ", strip=True)
+
+
+def rendered(url: str) -> str | None:
+    """Text of the page as rendered by render.js (headless Chromium), if available."""
+    path = CACHE / ("r_" + hashlib.sha256(url.encode()).hexdigest())
+    return html_text(path.read_bytes()) if path.exists() else None
+
+
+def docx_text(data: bytes) -> str:
+    import zipfile
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        xml = z.read("word/document.xml").decode("utf-8", "replace")
+    xml = re.sub(r"</w:p>", "\n", xml)
+    return re.sub(r"<[^>]+>", "", xml)
 
 
 def pdf_text(data: bytes) -> str:

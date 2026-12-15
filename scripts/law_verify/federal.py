@@ -56,8 +56,9 @@ def usc(rec: dict):
     full = soup.get_text(" ", strip=True)
     start = full.find("Jump To:")
     body = full[start:] if start >= 0 else full
-    cut = body.find("Editorial Notes")
-    statute = body[:cut] if cut > 0 else body
+    # The section heading "§2821." follows the jump links; the statute runs to the notes.
+    head = body.find("§" + sec.split("-")[0])
+    statute = body[head:] if head > 0 else body
     amended = ""
     am = body.find("Amendments")
     if am > 0:
