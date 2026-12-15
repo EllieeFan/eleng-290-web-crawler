@@ -140,8 +140,12 @@ def any_text(data: bytes, url: str = "", selector: str | None = None) -> str:
 
 
 def pdf_text(data: bytes) -> str:
-    out = subprocess.run(["pdftotext", "-layout", "-", "-"], input=data, capture_output=True, timeout=120)
-    return out.stdout.decode("utf-8", "replace")
+    import shutil
+    if shutil.which("pdftotext"):
+        out = subprocess.run(["pdftotext", "-layout", "-", "-"], input=data, capture_output=True, timeout=120)
+        return out.stdout.decode("utf-8", "replace")
+    from pypdf import PdfReader  # fallback when poppler isn't installed
+    return "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(data)).pages)
 
 
 # ---------------------------------------------------------------- comparison
