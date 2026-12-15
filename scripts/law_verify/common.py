@@ -19,6 +19,12 @@ import subprocess
 import time
 import unicodedata
 
+try:  # use the OS trust store (fills in intermediates some state sites omit); TLS stays verified
+    import truststore
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 import requests
 from bs4 import BeautifulSoup
 
@@ -40,6 +46,9 @@ REPEAL_RE = re.compile(r"\b(repealed|\[reserved\]|reserved\.|removed and reserve
 
 
 # ---------------------------------------------------------------- fetching
+DEAD_HOSTS: set[str] = set()  # hosts that timed out this run; later requests fail fast
+
+
 def fetch(url: str, *, binary: bool = False, delay: float = 0.4, retries: int = 3, **kw):
     """GET with an on-disk cache; returns text (or bytes) or raises."""
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -48,10 +57,13 @@ def fetch(url: str, *, binary: bool = False, delay: float = 0.4, retries: int = 
     if path.exists():
         data = path.read_bytes()
         return data if binary else data.decode("utf-8", "replace")
+    host = re.sub(r"^https?://([^/]+).*$", r"\1", url).lower()
+    if host in DEAD_HOSTS:
+        raise FetchError(f"{url}: host timed out earlier this run")
     last = None
     for attempt in range(retries):
         try:
-            resp = SESSION.get(url, timeout=45, **kw)
+            resp = SESSION.get(url, timeout=30, **kw)
             if resp.status_code == 200:
                 path.write_bytes(resp.content)
                 time.sleep(delay)
@@ -64,6 +76,10 @@ def fetch(url: str, *, binary: bool = False, delay: float = 0.4, retries: int = 
             last = f"HTTP {resp.status_code}"
             if resp.status_code in (403, 404, 410):
                 break
+        except (requests.ConnectTimeout, requests.ReadTimeout) as exc:
+            last = repr(exc)
+            DEAD_HOSTS.add(host)
+            break
         except requests.RequestException as exc:  # network hiccup
             last = repr(exc)
         time.sleep(2 * (attempt + 1))
