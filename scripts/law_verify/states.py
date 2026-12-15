@@ -15,7 +15,7 @@ import sys
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-from .common import (ROOT, FetchError, assess, compare, docx_text, failed, fetch, html_text,
+from .common import (ROOT, FetchError, any_text, assess, compare, docx_text, failed, fetch, html_text,
                      load_base, load_ledger, pdf_text, rendered, save, summarize)
 
 NON_OFFICIAL = {"www.law.cornell.edu"}
@@ -41,14 +41,40 @@ def host(url: str) -> str:
     return m[1].lower() if m else ""
 
 
+def rewrite(url: str) -> str:
+    """Map a human-facing official URL to the official endpoint that actually carries the text."""
+    url = url.split("#")[0].replace("http://", "https://", 1)
+    m = re.match(r"https://www\.palegis\.us/statutes/consolidated/view-statute\?txtType=HTM&ttl=(\d+)$", url)
+    if m:  # the title page loads its text in an iframe
+        return f"https://www.palegis.us/statutes/consolidated/view-statute?25&iFrame=true&txtType=HTM&ttl={m[1]}"
+    return url
+
+
 def official_text(url: str) -> str:
-    target = url.split("#")[0].replace("http://", "https://", 1)
+    target = rewrite(url)
     data = fetch(target, binary=True)
-    if data[:5] == b"%PDF-" or target.lower().endswith(".pdf"):
-        return pdf_text(data)
-    if data[:2] == b"PK":
-        return docx_text(data)
-    return html_text(data, SELECTORS.get(host(url)))
+    return any_text(data, target, SELECTORS.get(host(url)))
+
+
+DOC_LINK = re.compile(r'href="([^"]*(?:readFile|readfile|AppendixDocument|/authenticated/|GetObject|'
+                      r'DownloadFile|\.pdf|\.docx?)[^"]*)"', re.I)
+
+
+def linked_documents(url: str, limit: int = 4) -> list[str]:
+    """Official text files linked from a landing page on the same site."""
+    from urllib.parse import urljoin
+    from html import unescape
+    target = rewrite(url)
+    try:
+        html = fetch(target, binary=True).decode("utf-8", "replace")
+    except FetchError:
+        return []
+    out = []
+    for href in DOC_LINK.findall(html):
+        full = urljoin(target, unescape(href))
+        if host(full) == host(target) and full not in out:
+            out.append(full)
+    return out[:limit]
 
 
 def verify(rec: dict, url: str):
@@ -63,6 +89,15 @@ def verify(rec: dict, url: str):
     alt = rendered(url.split("#")[0].replace("http://", "https://", 1))
     if alt and compare(rec["operative_evidence"], alt) > compare(rec["operative_evidence"], text):
         text = alt
+    # Landing pages (FL, WV, OH, AR ...) link to the rule text as a document.
+    if compare(rec["operative_evidence"], text) < 0.8:
+        for doc in linked_documents(url):
+            try:
+                cand = any_text(fetch(doc, binary=True), doc)
+            except Exception:
+                continue
+            if compare(rec["operative_evidence"], cand) > compare(rec["operative_evidence"], text):
+                text, url = cand, doc
     if len(text.strip()) < 200:
         return failed(url, "official page returned almost no text (likely needs a browser)")
     return assess(rec, text, url)

@@ -3,6 +3,7 @@
 Reads:
   - research_audit/current-law-review/law_database_base_2026-11-18.json
     (frozen copy of the 3,832-record collection before the official-source review)
+  - research_audit/current-law-review/official_evidence/*.json (official text excerpts)
   - research_audit/current-law-review/verification_ledger.csv
     (one row per base record: decision keep/remove/pending, verification status,
     official URL, verified date, amendment/effective date, reasons)
@@ -42,9 +43,17 @@ def load_ledger() -> dict[str, dict]:
     return ledger
 
 
+def load_evidence() -> dict[str, dict]:
+    out: dict[str, dict] = {}
+    for path in sorted((AUDIT / "official_evidence").glob("*.json")):
+        out.update(json.loads(path.read_text(encoding="utf-8")))
+    return out
+
+
 def build() -> dict:
     base = json.loads(BASE.read_text(encoding="utf-8"))
     ledger = load_ledger()
+    evidence = load_evidence()
     base_ids = {r["id"] for r in base["records"]}
     missing = base_ids - ledger.keys()
     extra = ledger.keys() - base_ids
@@ -66,6 +75,10 @@ def build() -> dict:
             rec["latest_amendment"] = row["latest_amendment"]
         if row["effective_date"]:
             rec["effective_date"] = row["effective_date"]
+        ev = evidence.get(rec["id"])
+        if ev and ev.get("replaces_placeholder_evidence"):
+            # The archive held only a citation placeholder; use the official text instead.
+            rec["operative_evidence"] = ev["excerpt"]
         if row["verification_status"] == "verified_official":
             rec["current_status"] = "In force in the official current text reviewed"
             rec["source_currency"] = "Official legislative/regulatory text"

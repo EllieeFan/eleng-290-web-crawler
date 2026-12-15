@@ -95,6 +95,31 @@ def docx_text(data: bytes) -> str:
     return re.sub(r"<[^>]+>", "", xml)
 
 
+def office_text(data: bytes, suffix: str) -> str:
+    """Legacy .doc / .rtf via LibreOffice headless."""
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        src = pathlib.Path(tmp) / f"in{suffix}"
+        src.write_bytes(data)
+        subprocess.run(["soffice", "--headless", "--convert-to", "txt:Text", "--outdir", tmp, str(src)],
+                       capture_output=True, timeout=180)
+        out = pathlib.Path(tmp) / "in.txt"
+        return out.read_text("utf-8", "replace") if out.exists() else ""
+
+
+def any_text(data: bytes, url: str = "", selector: str | None = None) -> str:
+    """Extract text from PDF, .docx, legacy .doc, RTF or HTML bytes."""
+    if data[:5] == b"%PDF-":
+        return pdf_text(data)
+    if data[:2] == b"PK":
+        return docx_text(data)
+    if data[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
+        return office_text(data, ".doc")
+    if data[:5] == b"{\\rtf":
+        return office_text(data, ".rtf")
+    return html_text(data, selector)
+
+
 def pdf_text(data: bytes) -> str:
     out = subprocess.run(["pdftotext", "-layout", "-", "-"], input=data, capture_output=True, timeout=120)
     return out.stdout.decode("utf-8", "replace")
