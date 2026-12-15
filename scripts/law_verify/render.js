@@ -20,7 +20,10 @@ const BAD = /(you have been blocked|forbidden|access denied|upstream request fai
     try {
       const r = await p.goto(u, { waitUntil: 'networkidle', timeout: 60000 });
       await p.waitForTimeout(1500);
-      const t = await p.evaluate(() => document.body ? document.body.innerText : '');
+      let t = '';
+      for (const f of p.frames()) {  // framesets (e.g. NJ gateway.dll) keep the text in child frames
+        try { t += '\n' + await f.evaluate(() => document.body ? document.body.innerText : ''); } catch (e) {}
+      }
       if (r && r.status() === 200 && t.length > 400 && !BAD.test(t.slice(0, 300))) {
         fs.writeFileSync(`${CACHE}/${key}`, '<html><body><pre>' + t.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</pre></body></html>');
         ok++;
