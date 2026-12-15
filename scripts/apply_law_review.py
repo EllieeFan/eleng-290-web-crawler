@@ -76,10 +76,10 @@ def build() -> dict:
         if row["effective_date"]:
             rec["effective_date"] = row["effective_date"]
         ev = evidence.get(rec["id"])
-        if ev and ev.get("replaces_placeholder_evidence"):
+        if ev and (ev.get("replaces_placeholder_evidence") or row["verification_status"] == "verified_amended"):
             # The archive held only a citation placeholder; use the official text instead.
             rec["operative_evidence"] = ev["excerpt"]
-        if row["verification_status"] == "verified_official":
+        if row["verification_status"] in ("verified_official", "verified_amended"):
             rec["current_status"] = "In force in the official current text reviewed"
             rec["source_currency"] = "Official legislative/regulatory text"
         rec["general_category"] = rec["category_code"] == "GEN"

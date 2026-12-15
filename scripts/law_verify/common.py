@@ -35,6 +35,7 @@ SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": UA, "Accept-Encoding": "gzip, deflate"})
 
 MATCH_THRESHOLD = 0.8
+AMENDED_THRESHOLD = 0.3  # same section, substantially the same text, but amended wording
 REPEAL_RE = re.compile(r"\b(repealed|\[reserved\]|reserved\.|removed and reserved|expired|transferred to)\b", re.I)
 
 
@@ -178,6 +179,10 @@ def assess(rec: dict, official: str, url: str, *, amended: str = "", effective: 
     elif score >= MATCH_THRESHOLD:
         status, decision = "verified_official", "keep"
         reason = f"Archived operative text matches official current text (overlap {score:.2f})"
+    elif score >= AMENDED_THRESHOLD and len(rec["operative_evidence"].split()) >= 25:
+        status, decision = "verified_amended", "keep"
+        reason = (f"Section in force on official site; wording changed since the archived crawl "
+                  f"(overlap {score:.2f}); official current text stored as evidence")
     else:
         status, decision = "text_differs", "pending"
         reason = f"Section exists on official site but archived text differs (overlap {score:.2f}); needs manual review"
