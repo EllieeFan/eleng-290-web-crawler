@@ -42,7 +42,7 @@
   function prepareNewsRow(r) {
     const nid = r.news_id || r["\ufeffnews_id"] || "";
     const rawInst = String(r.instrument_id || "").trim();
-    const mappedLawId = NEWS_LEGACY_TO_LAW_DB[rawInst] || (/^(CA|DC|TN|FP|FB|SP|SB)-\d{4}$/.test(rawInst) ? rawInst : "");
+    const mappedLawId = NEWS_LEGACY_TO_LAW_DB[rawInst] || (/^(CA|DC|TN|NJ|FP|FB|SP|SB)-\d{4}$/.test(rawInst) ? rawInst : "");
     const tierInfo = normalizeTier(r.governance_layer, r.legal_relationship);
     return {
       ...r,
