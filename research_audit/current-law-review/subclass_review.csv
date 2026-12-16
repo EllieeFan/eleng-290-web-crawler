@@ -6,13 +6,13 @@ CA-0005,A4,A4,keep,Confirmed: title-rule match agrees with current code (spot-ch
 CA-0006,A2,A2,keep,Confirmed on re-review
 CA-0007,C4,C4,keep,Confirmed: title-rule match agrees with current code (spot-checked)
 CA-0008,F5,F5,keep,Confirmed: title-rule match agrees with current code (spot-checked)
-CA-0009,B5,B5,keep,Confirmed on re-review
+CA-0009,B5,F4,recode,"Gov. Code 65302 general plan circulation element; transportation/land-use planning integration, not a road-space reallocation mandate"
 CA-0010,A3,GEN,keep,General roadway operation / traffic-control rule; no specific A-F intervention subclass
-CA-0011,A2,A2,keep,Confirmed on re-review
+CA-0011,A2,B1,recode,"CVC 21101 authorizes closing highways and barring entry/exit by islands, curbs and barriers (21101(a),(f)); closures and diverters"
 CA-0012,C4,C4,keep,Confirmed: title-rule match agrees with current code (spot-checked)
 CA-0013,A5,A5,keep,Confirmed: title-rule match agrees with current code (spot-checked)
 CA-0014,F4,F4,keep,Confirmed on re-review
-CA-0015,B1,B1,keep,Confirmed on re-review
+CA-0015,B1,B5,recode,"PRC 21080.25 CEQA exemption for bike, pedestrian, transit and bus-lane projects; road-space reallocation"
 CA-0016,GEN,NONE,keep,"Connected legal framework (privacy, device use, AV/PDD testing, data) with no exact intervention subclass"
 CA-0017,NONE,NONE,keep,Confirmed: title-rule match agrees with current code (spot-checked)
 CA-0018,NONE,NONE,keep,Confirmed: title-rule match agrees with current code (spot-checked)
