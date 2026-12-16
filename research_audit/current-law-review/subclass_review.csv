@@ -133,18 +133,18 @@ CA-0133,E2,A5,keep,Re-coded on re-review to A5 (Vehicle- or trip-purpose-based a
 CA-0134,A5,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
 CA-0135,A5,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
 CA-0136,A5,A5,keep,Confirmed: title-rule match agrees with current code (spot-checked)
-CA-0137,A5,A5,keep,Confirmed on re-review
+CA-0137,A5,GEN,recode,"definitions only (section in force; 1982 order repealed only former subsections (a)-(c), (e))"
 CA-0138,A5,A5,keep,Confirmed on re-review
 CA-0139,A5,A5,keep,Confirmed: title-rule match agrees with current code (spot-checked)
 CA-0140,A5,A5,keep,Confirmed on re-review
-CA-0141,A5,A5,keep,Confirmed on re-review
+CA-0141,A5,GEN,recode,"general bridge operating rule (no entry on flat tire, no repairs); not a vehicle-type access restriction"
 CA-0142,E2,A1,keep,Re-coded on re-review to A1 (Turn restrictions) based on the operative text
 CA-0143,A5,A5,keep,Confirmed on re-review
 CA-0144,A5,A5,keep,Confirmed on re-review
-CA-0145,A5,A4,keep,Re-coded on re-review to A4 (Permit-based access and exemptions) based on the operative text
-CA-0146,A5,A4,keep,Re-coded on re-review to A4 (Permit-based access and exemptions) based on the operative text
+CA-0145,A5,D2,recode,"toll-bridge credit permits govern payment of tolls; facility tolling, not access permits"
+CA-0146,A5,D2,recode,"toll-bridge credit permits govern payment of tolls; facility tolling, not access permits"
 CA-0147,D2,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
-CA-0148,A5,A4,keep,Re-coded on re-review to A4 (Permit-based access and exemptions) based on the operative text
+CA-0148,A5,D2,recode,"toll-bridge credit permits govern payment of tolls; facility tolling, not access permits"
 CA-0149,E2,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
 CA-0150,E2,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
 CA-0151,E2,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"

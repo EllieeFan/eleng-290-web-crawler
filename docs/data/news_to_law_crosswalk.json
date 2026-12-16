@@ -17,7 +17,7 @@
    "Legal Void (Unregulated Phenomenon)": 186,
    "Tier 1 (Direct Mandates)": 2
   },
-  "distinct_laws": 168,
+  "distinct_laws": 169,
   "method": "rules v2 (2026-12-15): text-coded subclasses, state+federal geo-fence, verified laws only"
  },
  "rows": [
@@ -9264,7 +9264,7 @@
    "is_california": "true",
    "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)",
    "law_db_id": "CA-0003",
-   "secondary_law_db_ids": "CA-0004; CA-0022; CA-0027; CA-0142",
+   "secondary_law_db_ids": "CA-0004; CA-0022; CA-0027; CA-0142; CA-0145",
    "pending_candidate_law_db_ids": "",
    "codes": "A1; D2",
    "geo_fence": "California; Federal",
