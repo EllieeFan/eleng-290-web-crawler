@@ -3,25 +3,25 @@
   "docs/data/current_law_database.json",
   "docs/data/news_to_law_crosswalk.json"
  ],
- "law_as_of": "2026-12-15",
+ "law_as_of": "2026-12-16",
  "news_total": 298,
  "by_relationship": {
-  "Directly Tied": 20,
-  "Potentially Associated": 92,
+  "Directly Tied": 11,
+  "Potentially Associated": 101,
   "Unaddressed Gap": 186
  },
- "laws_total": 2423,
- "laws_matchable": 1368,
+ "laws_total": 2422,
+ "laws_matchable": 1425,
  "verification": {
-  "verified_official": 2253,
-  "fetch_failed": 99,
-  "verified_amended": 44,
-  "text_differs": 27
+  "verified_official": 2344,
+  "verified_amended": 62,
+  "verified_mirror": 10,
+  "text_differs": 6
  },
  "tiers": {
   "1": 3,
-  "2": 1442,
-  "3": 978
+  "2": 1436,
+  "3": 983
  },
  "subclasses": [
   {
@@ -40,16 +40,16 @@
    "associated": 1,
    "tied": 0,
    "items": 11,
-   "verified_laws": 310
+   "verified_laws": 313
   },
   {
    "code": "A1",
    "name": "Turn restrictions",
    "gap": 9,
-   "associated": 10,
-   "tied": 9,
+   "associated": 15,
+   "tied": 4,
    "items": 28,
-   "verified_laws": 32
+   "verified_laws": 35
   },
   {
    "code": "None",
@@ -85,7 +85,7 @@
    "associated": 0,
    "tied": 0,
    "items": 3,
-   "verified_laws": 61
+   "verified_laws": 63
   },
   {
    "code": "B5",
@@ -94,7 +94,7 @@
    "associated": 3,
    "tied": 0,
    "items": 5,
-   "verified_laws": 18
+   "verified_laws": 19
   },
   {
    "code": "B4",
@@ -121,7 +121,7 @@
    "associated": 1,
    "tied": 3,
    "items": 5,
-   "verified_laws": 59
+   "verified_laws": 61
   },
   {
    "code": "B3",
@@ -148,16 +148,16 @@
    "associated": 35,
    "tied": 0,
    "items": 35,
-   "verified_laws": 322
+   "verified_laws": 333
   },
   {
    "code": "B1",
    "name": "Traffic filters, diverters, and closures",
    "gap": 0,
-   "associated": 18,
-   "tied": 4,
+   "associated": 22,
+   "tied": 0,
    "items": 22,
-   "verified_laws": 97
+   "verified_laws": 102
   },
   {
    "code": "A2",
@@ -166,7 +166,7 @@
    "associated": 4,
    "tied": 3,
    "items": 7,
-   "verified_laws": 8
+   "verified_laws": 9
   },
   {
    "code": "C4",
@@ -175,7 +175,7 @@
    "associated": 4,
    "tied": 0,
    "items": 4,
-   "verified_laws": 136
+   "verified_laws": 142
   },
   {
    "code": "C5",
@@ -184,7 +184,7 @@
    "associated": 2,
    "tied": 0,
    "items": 2,
-   "verified_laws": 36
+   "verified_laws": 38
   },
   {
    "code": "D1",
@@ -206,8 +206,8 @@
   },
   {
    "state": "California",
-   "tied": 9,
-   "associated": 11,
+   "tied": 4,
+   "associated": 16,
    "gap": 28,
    "items": 48
   },
@@ -241,8 +241,8 @@
   },
   {
    "state": "Washington",
-   "tied": 4,
-   "associated": 6,
+   "tied": 0,
+   "associated": 10,
    "gap": 3,
    "items": 13
   },
@@ -473,16 +473,6 @@
  ],
  "tied_examples": [
   {
-   "news_id": "N-008",
-   "date": "2015-04-28",
-   "headline": "LA City Council File 14-1741-S1: Waze Traffic App Impact on Residential Streets",
-   "url": "https://cityclerk.lacity.org/lacityclerkconnect/index.cfm?fa=ccfi.viewrecord&cfnumber=14-1741-S1",
-   "state": "California",
-   "code": "A1",
-   "law_id": "CA-0011",
-   "citation": "CVC §21101 (incl. (a) closures and (f) slow streets)"
-  },
-  {
    "news_id": "N-291",
    "date": "2017-06-16",
    "headline": "Suburbs Finally Figured Out a Way to Get Rid of Pesky Drivers on Waze Shortcuts",
@@ -503,46 +493,6 @@
    "citation": "CVC §21101 (incl. (a) closures and (f) slow streets)"
   },
   {
-   "news_id": "N-137",
-   "date": "2018-11-06",
-   "headline": "L.A. Council Seeks Solutions To Waze Traffic On Side Streets",
-   "url": "https://kfiam640.iheart.com/content/2018-11-06-la-council-seeks-solutions-to-waze-traffic-on-side-streets/",
-   "state": "California",
-   "code": "A1",
-   "law_id": "CA-0011",
-   "citation": "CVC §21101 (incl. (a) closures and (f) slow streets)"
-  },
-  {
-   "news_id": "N-001",
-   "date": "2019-04-30",
-   "headline": "City Council Approves Pilot Program to Curb Waze Traffic on Side Streets",
-   "url": "https://www.nbclosangeles.com/news/city-council-pilot-program-to-curb-waze-traffic-on-side-streets/162349/",
-   "state": "California",
-   "code": "A1",
-   "law_id": "CA-0011",
-   "citation": "CVC §21101 (incl. (a) closures and (f) slow streets)"
-  },
-  {
-   "news_id": "N-011",
-   "date": "2019-04-30",
-   "headline": "Waze restricted due to buildup of side street traffic in Los Angeles",
-   "url": "https://www.10news.com/news/national/waze-restricted-due-to-buildup-of-side-street-traffic-in-los-angeles",
-   "state": "California",
-   "code": "A1",
-   "law_id": "CA-0011",
-   "citation": "CVC §21101 (incl. (a) closures and (f) slow streets)"
-  },
-  {
-   "news_id": "N-009",
-   "date": "2019-05-07",
-   "headline": "Waze Directions May Skip Certain Streets Under a New City Council Plan",
-   "url": "https://lamag.com/technology/waze-restrictions-program/",
-   "state": "California",
-   "code": "A1",
-   "law_id": "CA-0011",
-   "citation": "CVC §21101 (incl. (a) closures and (f) slow streets)"
-  },
-  {
    "news_id": "N-005",
    "date": "2019-06-24",
    "headline": "Silver Lake Cut-Through Traffic Mitigation: Council File No. 11-2130-S4",
@@ -553,14 +503,14 @@
    "citation": "CVC §21101 (incl. (a) closures and (f) slow streets)"
   },
   {
-   "news_id": "N-010",
-   "date": "2019-08-20",
-   "headline": "Waze Hijacked L.A. in the Name of Convenience. Can Anyone Put the Genie Back in the Bottle?",
-   "url": "https://lamag.com/urbandevelopment/waze-los-angeles-neighborhoods",
+   "news_id": "N-030",
+   "date": "2025-09-03",
+   "headline": "Citizens Advisory Committee Meeting Packet (September 3, 2025)",
+   "url": "https://www.sfcta.org/sites/default/files/2025-08/SFCTA_CAC_PACKET_2025-09-03-reduced.pdf",
    "state": "California",
    "code": "A1",
-   "law_id": "CA-0011",
-   "citation": "CVC §21101 (incl. (a) closures and (f) slow streets)"
+   "law_id": "CA-0006",
+   "citation": "AB 773 (Ch. 587, Stats. 2021); amends CVC §21101(f)"
   },
   {
    "news_id": "N-253",
@@ -631,46 +581,6 @@
    "code": "A2",
    "law_id": "SP-1537",
    "citation": "N.J. Stat. § 39:4-197"
-  },
-  {
-   "news_id": "N-020",
-   "date": "2020-09-18",
-   "headline": "Upcoming opportunities to share feedback on the proposed diverters",
-   "url": "https://www.change.org/p/seattle-department-of-transportation-stop-the-installation-of-traffic-diverters-at-sw-genesee-and-sw-brandon/u/27748137",
-   "state": "Washington",
-   "code": "B1",
-   "law_id": "SP-2540",
-   "citation": "RCW 46.61.050"
-  },
-  {
-   "news_id": "N-003",
-   "date": "2020-11",
-   "headline": "Delridge Neighborhood Greenway | 26th Ave SW Proposed Diverters: Outreach Summary",
-   "url": "https://www.seattle.gov/documents/Departments/SDOT/TransitProgram/RapidRide/RapidRide%20H/26th%20Ave%20SW%20Diverter%20Outreach%20Summary.pdf",
-   "state": "Washington",
-   "code": "B1",
-   "law_id": "SP-2540",
-   "citation": "RCW 46.61.050"
-  },
-  {
-   "news_id": "N-021",
-   "date": "2023-01-01",
-   "headline": "Home Zone: Lake City",
-   "url": "https://www.seattle.gov/transportation/projects-and-programs/programs/home-zone-program/lake-city",
-   "state": "Washington",
-   "code": "B1",
-   "law_id": "SP-2540",
-   "citation": "RCW 46.61.050"
-  },
-  {
-   "news_id": "N-019",
-   "date": "2025-04-02",
-   "headline": "Shannon Braddock Appointed Acting County Executive; Saka Says He Opposed Traffic Diverters In His Neighborhood Because of Equity Concerns",
-   "url": "https://publicola.com/2025/04/02/shannon-braddock-appointed-acting-county-executive-saka-says-he-opposed-traffic-diverters-in-his-neighborhood-because-of-equity-concerns/",
-   "state": "Washington",
-   "code": "B1",
-   "law_id": "SP-2540",
-   "citation": "RCW 46.61.050"
   }
  ],
  "nav_app_laws": [
@@ -701,28 +611,28 @@
  ],
  "facts": {
   "law_count_by_code": {
-   "A1": 32,
-   "A2": 8,
-   "A3": 59,
-   "A4": 104,
-   "A5": 322,
-   "B1": 97,
+   "A1": 35,
+   "A2": 9,
+   "A3": 61,
+   "A4": 112,
+   "A5": 333,
+   "B1": 102,
    "B2": 8,
    "B3": 0,
    "B4": 3,
-   "B5": 18,
+   "B5": 19,
    "B6": 1,
-   "C1": 61,
+   "C1": 63,
    "C2": 18,
    "C3": 1,
-   "C4": 136,
-   "C5": 36,
+   "C4": 142,
+   "C5": 38,
    "D1": 0,
-   "D2": 310,
+   "D2": 313,
    "D3": 3,
    "D4": 1,
    "D5": 2,
-   "D6": 27,
+   "D6": 29,
    "E1": 2,
    "E2": 3,
    "E3": 0,
@@ -732,10 +642,10 @@
    "F1": 0,
    "F2": 0,
    "F3": 6,
-   "F4": 39,
-   "F5": 11,
+   "F4": 42,
+   "F5": 12,
    "F6": 8,
-   "F7": 51,
+   "F7": 58,
    "GEN": 0,
    "NONE": 0
   },
@@ -755,6 +665,6 @@
   },
   "national_items": 80,
   "national_gaps": 54,
-  "unverified_laws": 126
+  "unverified_laws": 6
  }
 }

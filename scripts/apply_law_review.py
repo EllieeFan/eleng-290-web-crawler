@@ -145,6 +145,8 @@ def build() -> dict:
         if ev and ev.get("current_citation"):
             # Section renumbered in the official source; keep the old number in the citation text.
             rec["citation"] = ev["current_citation"]
+        if ev and ev.get("current_title"):
+            rec["title"] = ev["current_title"]
         if ev and (ev.get("replaces_placeholder_evidence") or row["verification_status"] == "verified_amended"):
             # The archive held only a citation placeholder; use the official text instead.
             rec["operative_evidence"] = ev["excerpt"]
@@ -192,6 +194,17 @@ def build() -> dict:
 def main() -> None:
     out = build()
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Downloadable CSV with the same records (the site links it next to the JSON).
+    csv_cols = ["id", "source_ids", "jurisdiction", "level", "tier", "category_code", "category_name", "title",
+                "citation", "instrument_type", "current_status", "status_checked_on", "official_url",
+                "source_currency", "latest_amendment", "effective_date", "summary", "scope",
+                "classification_rationale", "operative_evidence", "penalties_and_liability", "exceptions",
+                "notes", "verification_status"]
+    with OUT.with_suffix(".csv").open("w", encoding="utf-8-sig", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=csv_cols, extrasaction="ignore")
+        w.writeheader()
+        for rec in out["records"]:
+            w.writerow({k: ("; ".join(map(str, v)) if isinstance(v, list) else v) for k, v in rec.items()})
     c = out["counts"]
     print(f"wrote {OUT.relative_to(ROOT)}: {c['total']} records, removed {c['removed']}, "
           f"tiers {c['by_tier']}, verification {c['by_verification_status']}")
