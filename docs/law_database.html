@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>U.S. Law Database · ELENG 290</title>
-  <link rel="stylesheet" href="editorial.css?v=20261118-codebook-1">
-  <script src="current_law.js?v=20261216-1" defer></script>
+  <link rel="stylesheet" href="editorial.css?v=20261216-tiers-1">
+  <script src="current_law.js?v=20261216-2" defer></script>
 </head>
 <body data-research-page="law">
 <div class="research-shell">
@@ -66,35 +66,53 @@
         <section class="tier-section tier-1">
           <p class="eyebrow">Tier 1</p>
           <h3>Direct Mandates</h3>
-          <p class="tier-count" id="tier-count-1">5</p>
-          <p>Within AB 2015 scope, express routing app rights, duties, exemptions, or liability.</p>
-          <a href="#database" data-tier-link="1">Read Tier 1 instruments (5) →</a>
+          <p class="tier-count" id="tier-count-1">—</p>
+          <p>Express rights, duties, exemptions or liability for navigation-app operators.</p>
+          <a href="#database" data-tier-link="1">Read Tier 1 instruments →</a>
         </section>
         <section class="tier-section tier-2">
           <p class="eyebrow">Tier 2</p>
           <h3>Indirect Traffic Controls</h3>
-          <p class="tier-count" id="tier-count-2">3,265</p>
-          <p>Same scope, other actors' rules indirectly affecting routes or road information.</p>
-          <a href="#database" data-tier-link="2">Read Tier 2 instruments (3,265) →</a>
+          <p class="tier-count" id="tier-count-2">—</p>
+          <p>Other actors' rules that change which routes are available or attractive.</p>
+          <a href="#database" data-tier-link="2">Read Tier 2 instruments →</a>
         </section>
         <section class="tier-section tier-3">
           <p class="eyebrow">Tier 3</p>
           <h3>Connected Legal Frameworks</h3>
-          <p class="tier-count" id="tier-count-3">562</p>
-          <p>Other public statutes with a specific legal connection to routing platforms.</p>
-          <a href="#database" data-tier-link="3">Read Tier 3 instruments (562) →</a>
+          <p class="tier-count" id="tier-count-3">—</p>
+          <p>General road-operation rules and frameworks connected to routing platforms.</p>
+          <a href="#database" data-tier-link="3">Read Tier 3 instruments →</a>
         </section>
       </div>
 
-      <section id="codebook" aria-labelledby="codebook-heading">
-        <p class="eyebrow">Core framework</p>
-        <h2 id="codebook-heading">Six-category codebook</h2>
-        <p>The three tiers describe the legal relationship to routing apps. Categories A–F describe the regulatory mechanism. Each retained instrument receives one primary tier and one supported primary subclass; secondary codes are stated in its notes. Category E alone does not establish Tier 1.</p>
-        <p class="method-note">The complete framework contains six categories and 35 subclasses. All definitions remain visible even when no checked entry currently uses a subclass. Counts reflect the complete <span data-law-total>2,423</span>-record codified collection.</p>
-        <div id="full-codebook"></div>
+      <section id="tier-overview" aria-labelledby="tier-overview-heading">
+        <p class="eyebrow">Contents</p>
+        <h2 id="tier-overview-heading">What each tier contains</h2>
+        <p class="method-note">Figures below are computed from the current database when the page loads.</p>
+        <div class="tier-overview-grid">
+          <article class="tier-overview tier-1" data-tier-overview="1">
+            <p class="eyebrow">Tier 1 · Direct mandates</p>
+            <h3>Laws that expressly regulate navigation-app operators</h3>
+            <p>Every Tier 1 record comes from New Jersey's SAFER APP law (P.L.2025, c.347). It lets the Attorney General order the operator of a turn-by-turn navigation system to detour or reroute traffic during an ongoing emergency traffic condition, sets per-day fines for failing to comply, and records the legislature's findings. It acts after a problem arises; it does not set rules for how routes are chosen.</p>
+            <div class="tier-overview-stats"></div>
+          </article>
+          <article class="tier-overview tier-2" data-tier-overview="2">
+            <p class="eyebrow">Tier 2 · Indirect traffic controls</p>
+            <h3>Laws authorizing a specific routing-related intervention</h3>
+            <p>Statutes and regulations that give public authorities or road users a concrete tool that changes which routes are available or attractive: truck size, weight and vehicle-type restrictions, tolling of roads and bridges, speed limits and speed zones, access permits, temporary closures and diverters, signal timing and one-way designations. Each record carries one A–F intervention subclass.</p>
+            <div class="tier-overview-stats"></div>
+          </article>
+          <article class="tier-overview tier-3" data-tier-overview="3">
+            <p class="eyebrow">Tier 3 · Connected legal frameworks</p>
+            <h3>General road-operation rules and connected frameworks</h3>
+            <p>Broader rules of the road that apply to all traffic rather than a specific routing intervention: traffic-control-device manuals and signage programs, local authority to regulate traffic, and stopping and right-of-way rules (GEN). It also holds connected frameworks with no exact intervention subclass, such as hand-held phone and distracted-driving rules and public-records or data laws (NONE).</p>
+            <div class="tier-overview-stats"></div>
+          </article>
+        </div>
       </section>
 
-      <p class="method-note">Each entry has one primary tier and one supported primary codebook subclass. Counts describe this <span data-law-total>2,423</span>-record codified collection across federal statutes, federal regulations, all 50 states, and the District of Columbia.</p>
+      <p class="method-note">Each entry has one primary tier and one primary intervention subclass. Counts describe this <span data-law-total>2,423</span>-record codified collection across federal statutes, federal regulations, all 50 states, and the District of Columbia.</p>
       <div class="download-links">
         <a href="data/current_law_database.csv">Download current law database (CSV)</a>
         <a href="data/current_law_database.json">Download current law database (JSON)</a>
