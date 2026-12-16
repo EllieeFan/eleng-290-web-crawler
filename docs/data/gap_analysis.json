@@ -11,11 +11,12 @@
   "Unaddressed Gap": 186
  },
  "laws_total": 2422,
- "laws_matchable": 1406,
+ "laws_matchable": 1415,
  "verification": {
-  "verified_official": 2324,
-  "verified_amended": 61,
-  "fetch_failed": 37
+  "verified_official": 2336,
+  "verified_amended": 62,
+  "fetch_failed": 19,
+  "text_differs": 5
  },
  "tiers": {
   "1": 3,
@@ -48,7 +49,7 @@
    "associated": 15,
    "tied": 4,
    "items": 28,
-   "verified_laws": 33
+   "verified_laws": 36
   },
   {
    "code": "None",
@@ -147,7 +148,7 @@
    "associated": 35,
    "tied": 0,
    "items": 35,
-   "verified_laws": 326
+   "verified_laws": 329
   },
   {
    "code": "B1",
@@ -174,7 +175,7 @@
    "associated": 4,
    "tied": 0,
    "items": 4,
-   "verified_laws": 141
+   "verified_laws": 143
   },
   {
    "code": "C5",
@@ -183,7 +184,7 @@
    "associated": 2,
    "tied": 0,
    "items": 2,
-   "verified_laws": 38
+   "verified_laws": 39
   },
   {
    "code": "D1",
@@ -610,11 +611,11 @@
  ],
  "facts": {
   "law_count_by_code": {
-   "A1": 33,
+   "A1": 36,
    "A2": 9,
    "A3": 60,
    "A4": 111,
-   "A5": 326,
+   "A5": 329,
    "B1": 101,
    "B2": 8,
    "B3": 0,
@@ -624,8 +625,8 @@
    "C1": 63,
    "C2": 18,
    "C3": 1,
-   "C4": 141,
-   "C5": 38,
+   "C4": 143,
+   "C5": 39,
    "D1": 0,
    "D2": 312,
    "D3": 3,
@@ -664,6 +665,6 @@
   },
   "national_items": 80,
   "national_gaps": 54,
-  "unverified_laws": 37
+  "unverified_laws": 24
  }
 }
