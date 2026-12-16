@@ -165,6 +165,20 @@ DIRECT_TIE_OFF = {
     "PC_CAND_20261201_116": "raised intersections are traffic calming; Fla. Stat. 316.008 lists no such power",
     "PC_AG_20261208_035": "road diet, signal retiming and speed humps; M.G.L. c. 90 s. 18 covers speed regulations and vehicle bans",
     "PC_AG_20261208_043": "speed humps; M.G.L. c. 90 s. 18 covers speed regulations and vehicle bans",
+    # Rule: a law that only makes drivers obey signs/devices is not enough for Directly Tied.
+    "PC_CAND_20261201_115": "local-access-only signs: RCW 46.61.050 only makes drivers obey devices; no verified WA law in the database authorizes local-access-only restrictions",
+    "PC_TRIAL_50_23": "radar speed displays: Va. Code 46.2-830 only sets up the state device system and makes drivers obey; no verified VA law authorizes local speed-display signs",
+    **{m: "adaptive signal control: Va. Code 46.2-830 only sets up the state device system and makes drivers obey; no verified VA law authorizes the city's signal program"
+       for m in ("PC_AG_20261208_046", "PC_AG_20261208_049", "PC_AG_20261208_057")},
+}
+# Direct ties moved to the law that authorizes the action (same audit, 2026-12-16).
+DIRECT_TIE_RELINK = {
+    m: ("SP-2499", "time-of-day turn prohibitions are authorized by WAC 308-330-265(8) (model traffic ordinance: the "
+                   "traffic engineer determines where right, left or U-turns are prohibited, including by hours); "
+                   "RCW 46.61.050 only makes drivers obey the signs")
+    for m in ("PILOT_MI_002", "PC_AG_20261208_001", "PC_AG_20261208_004", "PC_AG_20261208_005",
+              "PC_AG_20261208_008", "PC_AG_20261208_010", "PC_AG_20261208_012", "PC_AG_20261208_037",
+              "PC_AG_20261208_076", "PC_AG_20261208_077")
 }
 FREIGHT_RE = re.compile(r"\b(truck|freight|commercial vehicle|heavy vehicle|cargo|hazmat)", re.I)
 
@@ -278,6 +292,21 @@ def build_policy_law_crosswalk() -> tuple[list[dict], dict]:
         syn = reconcile_synthesis(syn, r, allowed, law_by_id, base_by_id, relink_log)
         is_ca = ("California" in allowed) or r["canonicalLocation"].endswith(", CA")
 
+        if mid in DIRECT_TIE_RELINK and syn["legal_relationship"] == "Directly Tied":
+            new_id, why = DIRECT_TIE_RELINK[mid]
+            old_id = syn.get("law_db_id", "")
+            new = law_by_id[new_id]
+            syn["law_db_id"] = new_id
+            if syn.get("context_law_db_id") in ("", old_id):
+                syn["context_law_db_id"] = new_id
+            syn["secondary_law_db_ids"] = [x for x in [old_id, *(syn.get("secondary_law_db_ids") or [])] if x and x != new_id]
+            syn["instrument_name"] = f"{new['citation']} \u2014 {new['title']}"
+            syn["matched_statute_or_ordinance"] = new["citation"]
+            syn["verification_status"] = f"Direct tie relinked 2026-12-16: {why}"
+            relink_log.append(dict(measure_id=mid, link="law_db_id", old_law_id=old_id,
+                                   old_citation=law_by_id.get(old_id, {}).get("citation", ""),
+                                   action="direct tie relinked", new_law_id=new_id, new_citation=new["citation"],
+                                   relationship_before="Directly Tied", relationship_after="Directly Tied", reason=why))
         if mid in DIRECT_TIE_OFF and syn["legal_relationship"] == "Directly Tied":
             syn["legal_relationship"] = "Potentially Associated"
             syn["verification_status"] = f"Direct tie removed 2026-12-16: {DIRECT_TIE_OFF[mid]}"

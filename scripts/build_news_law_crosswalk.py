@@ -63,6 +63,10 @@ INHERITED_TIE_OFF = {
 }
 # Takeaways rewritten from the item's own summary where the copied one did not describe it.
 TAKEAWAY_OVERRIDE = {
+    "N-005": ("Silver Lake's neighborhood council backed a westbound one-way section of Angus Street, a one-way "
+              "designation local authorities may adopt under CVC 21101, alongside safety improvements on Rowena Avenue."),
+    "N-012": ("Echo Park residents blamed navigation-app shortcuts for crashes on steep Baxter Street; a one-way "
+              "conversion (a local designation under CVC 21101) was among the options for a meeting with city officials."),
     "N-030": ("SFCTA's advisory committee was asked to fund design and outreach for San Francisco's existing "
               "Slow Streets (local-traffic streets designated under CVC 21101(f)) and Sanchez Street traffic calming."),
 }
