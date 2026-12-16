@@ -145,6 +145,10 @@ def load_synthesis_records() -> dict[str, dict]:
 VERIFIED_STATUSES = {"verified_official", "verified_amended", "verified_mirror"}
 BASE_LAW_DB = ROOT / "research_audit" / "current-law-review" / "law_database_base_2026-11-18.json"
 RELINK_LOG = AUDIT_DIR / "policy_crosswalk_relinks.csv"
+# Measures reviewed by hand where the nearest same-subclass law is not a real match.
+NO_RELINK = {
+    "PC_TRIAL_50_09": "no same-purpose Missouri law; work-zone fines are a weak match",
+}
 FREIGHT_RE = re.compile(r"\b(truck|freight|commercial vehicle|heavy vehicle|cargo|hazmat)", re.I)
 
 
@@ -169,12 +173,12 @@ def reconcile_synthesis(syn: dict, measure: dict, allowed: set[str], law_by_id: 
     rel = syn["legal_relationship"]
     law_id = str(syn.get("law_db_id") or "").strip()
 
-    def note(kind, old, new, action):
+    def note(kind, old, new, action, reason=""):
         old_rec = base_by_id.get(old, {})
         new_rec = law_by_id.get(new, {}) if new else {}
         log.append(dict(measure_id=mid, link=kind, old_law_id=old, old_citation=old_rec.get("citation", ""),
                         action=action, new_law_id=new or "", new_citation=new_rec.get("citation", ""),
-                        relationship_before=rel, relationship_after=syn["legal_relationship"]))
+                        relationship_before=rel, relationship_after=syn["legal_relationship"], reason=reason))
 
     if rel in ("Directly Tied", "Potentially Associated") and law_id and law_id not in law_by_id:
         old = base_by_id.get(law_id, {})
@@ -182,6 +186,8 @@ def reconcile_synthesis(syn: dict, measure: dict, allowed: set[str], law_by_id: 
                  if r["jurisdiction"] == old.get("jurisdiction") and r["jurisdiction"] in allowed
                  and r["category_code"] == old.get("category_code") and r["tier"] in (1, 2)
                  and r.get("verification_status") in VERIFIED_STATUSES]
+        if mid in NO_RELINK:
+            cands = []
         if cands:
             new = max(cands, key=lambda r: (_common_prefix(r["citation"], old.get("citation", "")), r["id"]))
             syn["law_db_id"] = new["id"]
@@ -191,7 +197,7 @@ def reconcile_synthesis(syn: dict, measure: dict, allowed: set[str], law_by_id: 
             syn["matched_statute_or_ordinance"] = new["citation"]
             syn["verification_status"] = (f"Relinked 2026-12-16: {old.get('citation', law_id)} was removed in the law review; "
                                           f"nearest verified same-subclass law in {new['jurisdiction']}")
-            note("law_db_id", law_id, new["id"], "relinked")
+            note("law_db_id", law_id, new["id"], "relinked", "nearest verified same-subclass law, same jurisdiction")
         else:
             syn["legal_relationship"] = "Unaddressed Gap"
             syn["law_db_id"] = ""
@@ -203,18 +209,19 @@ def reconcile_synthesis(syn: dict, measure: dict, allowed: set[str], law_by_id: 
             syn["instrument_name"] = (f"No verified current law of this subclass in {old.get('jurisdiction', 'the jurisdiction')} "
                                       f"(previously linked {old.get('citation', law_id)}, removed in the 2026-12 law review)")
             syn["verification_status"] = "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement"
-            note("law_db_id", law_id, "", "now Unaddressed Gap")
+            note("law_db_id", law_id, "", "now Unaddressed Gap",
+                 NO_RELINK.get(mid, "no verified same-subclass law in the same jurisdiction"))
     ctx = str(syn.get("context_law_db_id") or "").strip()
     if ctx and ctx not in law_by_id:
         syn["context_law_db_id"] = ""
-        note("context_law_db_id", ctx, "", "dropped")
+        note("context_law_db_id", ctx, "", "dropped", "law removed in the law review")
     kept = []
     for sid in syn.get("secondary_law_db_ids") or []:
         sid = str(sid).strip()
         if sid in law_by_id:
             kept.append(sid)
         elif sid:
-            note("secondary_law_db_ids", sid, "", "dropped")
+            note("secondary_law_db_ids", sid, "", "dropped", "law removed in the law review")
     syn["secondary_law_db_ids"] = kept
     return syn
 
@@ -364,7 +371,7 @@ def build_policy_law_crosswalk() -> tuple[list[dict], dict]:
 
     with RELINK_LOG.open("w", encoding="utf-8", newline="") as f:
         fields = ["measure_id", "link", "old_law_id", "old_citation", "action", "new_law_id", "new_citation",
-                  "relationship_before", "relationship_after"]
+                  "relationship_before", "relationship_after", "reason"]
         writer = csv.DictWriter(f, fieldnames=fields)
         writer.writeheader()
         writer.writerows(relink_log)

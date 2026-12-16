@@ -3,8 +3,8 @@
     "as_of": "2026-12-08",
     "total_measures": 260,
     "directly_tied": 44,
-    "potentially_associated": 102,
-    "unaddressed_gaps": 114,
+    "potentially_associated": 101,
+    "unaddressed_gaps": 115,
     "california_total": 54,
     "california_by_relationship": {
       "Unaddressed Gap": 30,
@@ -12,18 +12,18 @@
       "Potentially Associated": 18
     },
     "by_governance_layer": {
-      "Legal Void (Unregulated Phenomenon)": 114,
+      "Legal Void (Unregulated Phenomenon)": 115,
       "Tier 3: Connected Legal Frameworks": 83,
-      "Tier 2: Indirect Traffic Controls": 63
+      "Tier 2: Indirect Traffic Controls": 62
     },
     "by_gap_theme": {
       "Theme 6: Commercial Freight Routing & FAAAA Preemption": 5,
-      "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control": 97,
+      "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control": 98,
       "Theme 1: First Amendment & Police Crowdsourcing": 1,
       "Theme 4: Municipal Extraterritoriality & State Preemption": 1,
       "Theme 5: Platform Tort Liability Void & Section 230 Shield": 10
     },
-    "distinct_linked_law_db_instruments": 219
+    "distinct_linked_law_db_instruments": 218
   },
   "records": [
     {
@@ -1959,18 +1959,18 @@
       "article_title": "Sample Crowdsourcing for Operations Applications",
       "publisher": "FHWA: Federal Highway Administration",
       "source_and_jurisdiction": "FHWA: Federal Highway Administration (Missouri (State))",
-      "legal_relationship": "Potentially Associated",
-      "instrument_id": "SP-1210",
-      "law_db_id": "SP-1210",
-      "context_law_db_id": "SP-1210",
+      "legal_relationship": "Unaddressed Gap",
+      "instrument_id": "LEGAL-VOID",
+      "law_db_id": "",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "SP-1200",
         "FP-0019"
       ],
-      "instrument_name": "Mo. Rev. Stat. § 304.582 — 304.582 Fines for moving violations — fines for violations in work or construction ...",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "instrument_name": "No verified current law of this subclass in Missouri (previously linked Mo. Rev. Stat. § 304.894, removed in the 2026-12 law review)",
+      "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "Missouri's service patrol links emergency-light activation to an automated workflow relaying responder presence to Waze to protect roadside personnel in active emergency zones defined by Mo. Rev. Stat. §§ 304.890 and 304.894. While legally grounded in emergency-zone safety operations, the workflow relies on Waze to surface alerts to drivers without any statutory mandate binding the app.",
-      "verification_status": "Relinked 2026-12-16: Mo. Rev. Stat. § 304.894 was removed in the law review; nearest verified same-subclass law in Missouri",
+      "verification_status": "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement",
       "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc_5/docs/crowdsourcing_applications.pdf",
       "pdf": "",
       "publication_year": "2020",
@@ -1984,14 +1984,14 @@
       ],
       "category_code": "E4",
       "category_name": "Routing information correction and updating",
-      "matched_statute_or_ordinance": "Mo. Rev. Stat. § 304.582",
+      "matched_statute_or_ordinance": "Mo. Rev. Stat. § 304.894; Mo. Rev. Stat. § 304.890",
       "enabling_authority": "Mo. Rev. Stat. §§ 304.890, 304.894; 23 U.S.C. § 503 (ITS deployment)",
       "controlling_case_law": "N/A",
       "legal_feasibility_assessment": "Legally valid as an operational safety broadcast supporting Missouri's emergency-responder protection statute, while remaining non-binding on third-party platform presentation or detour weighting.",
       "relevance_to_ca_ab2015": "Demonstrates automated telematics-to-app responder alerts as a low-friction safety model for Caltrans AB 2015 emergency-response and highway-worker protection evaluations.",
       "factual_summary": "[Sample Crowdsourcing for Operations Applications] Connect service-patrol emergency lights to a workflow relaying responder status to Waze.",
       "is_california": "false",
-      "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)"
+      "legal_gap_theme": "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control"
     },
     {
       "corpus": "policy",
