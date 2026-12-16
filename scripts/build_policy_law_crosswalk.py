@@ -139,11 +139,93 @@ def load_synthesis_records() -> dict[str, dict]:
     return {r["measure_id"]: r for r in payload["records"]}
 
 
+# ---------------------------------------------------------------------------------------------
+# Reconcile with the reviewed law database (2026-12 law review removed out-of-scope and
+# not-yet-effective records). Fail-closed checks below stay; this only repairs dangling links.
+VERIFIED_STATUSES = {"verified_official", "verified_amended", "verified_mirror"}
+BASE_LAW_DB = ROOT / "research_audit" / "current-law-review" / "law_database_base_2026-11-18.json"
+RELINK_LOG = AUDIT_DIR / "policy_crosswalk_relinks.csv"
+FREIGHT_RE = re.compile(r"\b(truck|freight|commercial vehicle|heavy vehicle|cargo|hazmat)", re.I)
+
+
+def _common_prefix(a: str, b: str) -> int:
+    n = 0
+    for x, y in zip(a, b):
+        if x != y:
+            break
+        n += 1
+    return n
+
+
+def reconcile_synthesis(syn: dict, measure: dict, allowed: set[str], law_by_id: dict, base_by_id: dict,
+                        log: list[dict]) -> dict:
+    """Return a copy of one synthesis record whose law links all exist in the current database.
+
+    A removed primary law is replaced by a verified Tier 1-2 law of the same jurisdiction and
+    subclass (closest citation first); with no such law the measure becomes an Unaddressed Gap.
+    Removed context / secondary links are dropped. Every change is logged."""
+    syn = dict(syn)
+    mid = measure["id"]
+    rel = syn["legal_relationship"]
+    law_id = str(syn.get("law_db_id") or "").strip()
+
+    def note(kind, old, new, action):
+        old_rec = base_by_id.get(old, {})
+        new_rec = law_by_id.get(new, {}) if new else {}
+        log.append(dict(measure_id=mid, link=kind, old_law_id=old, old_citation=old_rec.get("citation", ""),
+                        action=action, new_law_id=new or "", new_citation=new_rec.get("citation", ""),
+                        relationship_before=rel, relationship_after=syn["legal_relationship"]))
+
+    if rel in ("Directly Tied", "Potentially Associated") and law_id and law_id not in law_by_id:
+        old = base_by_id.get(law_id, {})
+        cands = [r for r in law_by_id.values()
+                 if r["jurisdiction"] == old.get("jurisdiction") and r["jurisdiction"] in allowed
+                 and r["category_code"] == old.get("category_code") and r["tier"] in (1, 2)
+                 and r.get("verification_status") in VERIFIED_STATUSES]
+        if cands:
+            new = max(cands, key=lambda r: (_common_prefix(r["citation"], old.get("citation", "")), r["id"]))
+            syn["law_db_id"] = new["id"]
+            if syn.get("context_law_db_id") == law_id:
+                syn["context_law_db_id"] = new["id"]
+            syn["instrument_name"] = f"{new['citation']} \u2014 {new['title']}"
+            syn["matched_statute_or_ordinance"] = new["citation"]
+            syn["verification_status"] = (f"Relinked 2026-12-16: {old.get('citation', law_id)} was removed in the law review; "
+                                          f"nearest verified same-subclass law in {new['jurisdiction']}")
+            note("law_db_id", law_id, new["id"], "relinked")
+        else:
+            syn["legal_relationship"] = "Unaddressed Gap"
+            syn["law_db_id"] = ""
+            if syn.get("context_law_db_id") == law_id:
+                syn["context_law_db_id"] = ""
+            text = " ".join([measure.get("description", ""), measure.get("docTitle", "")])
+            syn["legal_gap_theme"] = ("Theme 6: Commercial Freight Routing & FAAAA Preemption" if FREIGHT_RE.search(text)
+                                      else "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control")
+            syn["instrument_name"] = (f"No verified current law of this subclass in {old.get('jurisdiction', 'the jurisdiction')} "
+                                      f"(previously linked {old.get('citation', law_id)}, removed in the 2026-12 law review)")
+            syn["verification_status"] = "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement"
+            note("law_db_id", law_id, "", "now Unaddressed Gap")
+    ctx = str(syn.get("context_law_db_id") or "").strip()
+    if ctx and ctx not in law_by_id:
+        syn["context_law_db_id"] = ""
+        note("context_law_db_id", ctx, "", "dropped")
+    kept = []
+    for sid in syn.get("secondary_law_db_ids") or []:
+        sid = str(sid).strip()
+        if sid in law_by_id:
+            kept.append(sid)
+        elif sid:
+            note("secondary_law_db_ids", sid, "", "dropped")
+    syn["secondary_law_db_ids"] = kept
+    return syn
+
+
 def build_policy_law_crosswalk() -> tuple[list[dict], dict]:
     synth_by_mid = load_synthesis_records()
 
     cl = json.loads((DOCS_DATA / "current_law_database.json").read_text(encoding="utf-8"))
     law_by_id = {r["id"]: r for r in cl["records"]}
+    base_by_id = {r["id"]: r for r in json.loads(BASE_LAW_DB.read_text(encoding="utf-8"))["records"]}
+    relink_log: list[dict] = []
 
     pmr = json.loads((DOCS_DATA / "policy_measure_review.json").read_text(encoding="utf-8"))
     code_name_map = {c["code"]: c["name"] for c in pmr["codes"]}
@@ -169,6 +251,7 @@ def build_policy_law_crosswalk() -> tuple[list[dict], dict]:
             raise KeyError(f"Missing crosswalk synthesis for active Policy measure {mid}")
 
         allowed = resolve_allowed_jurisdictions(r["canonicalLocation"], r.get("multiCityLocations", ""))
+        syn = reconcile_synthesis(syn, r, allowed, law_by_id, base_by_id, relink_log)
         is_ca = ("California" in allowed) or r["canonicalLocation"].endswith(", CA")
 
         rel = syn["legal_relationship"]
@@ -180,6 +263,7 @@ def build_policy_law_crosswalk() -> tuple[list[dict], dict]:
         sec_ids = [str(s).strip() for s in (syn.get("secondary_law_db_ids") or []) if str(s).strip()]
 
         # Enrich CA app-routing gaps with CA-0001 (AB 2015) and MA truck/routing gaps with SB-0069 (HD 4949)
+        # (both were removed in the 2026-12 law review as not yet effective; clean_sec_ids drops them)
         if is_ca and rel == "Unaddressed Gap" and "CA-0001" not in sec_ids and ctx_id != "CA-0001":
             sec_ids = (sec_ids + ["CA-0001"])[:2]
         if "Massachusetts" in allowed and rel == "Unaddressed Gap" and "SB-0069" not in sec_ids and ctx_id != "SB-0069":
@@ -277,6 +361,13 @@ def build_policy_law_crosswalk() -> tuple[list[dict], dict]:
         }
         crosswalk_rows.append(cw_row)
         by_measure_id[mid] = cw_row
+
+    with RELINK_LOG.open("w", encoding="utf-8", newline="") as f:
+        fields = ["measure_id", "link", "old_law_id", "old_citation", "action", "new_law_id", "new_citation",
+                  "relationship_before", "relationship_after"]
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(relink_log)
 
     # Export CSV
     csv_path = DOCS_DATA / "policy_to_law_crosswalk.csv"
