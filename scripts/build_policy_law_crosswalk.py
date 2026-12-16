@@ -148,6 +148,8 @@ RELINK_LOG = AUDIT_DIR / "policy_crosswalk_relinks.csv"
 # Measures reviewed by hand where the nearest same-subclass law is not a real match.
 NO_RELINK = {
     "PC_TRIAL_50_09": "no same-purpose Missouri law; work-zone fines are a weak match",
+    "PC_CAND_20261201_02": "OAR 734-020-0044 (bus shoulder lanes) does not govern transit trip-planner data; weak match",
+    "PC_CAND_20261201_12": "OAR 734-020-0044 (bus shoulder lanes) does not govern transit trip-planner data; weak match",
 }
 FREIGHT_RE = re.compile(r"\b(truck|freight|commercial vehicle|heavy vehicle|cargo|hazmat)", re.I)
 

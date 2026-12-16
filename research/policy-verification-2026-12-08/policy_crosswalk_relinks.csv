@@ -5,6 +5,7 @@ PILOT_MI_005,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); 
 PILOT_MI_008,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
 PILOT_MI_009,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Directly Tied,Directly Tied,law removed in the law review
 PC_TRIAL_25_01,context_law_db_id,TN-0064,Tenn. Comp. R. & Regs. 1340-08-01-.03,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_TRIAL_25_02,secondary_law_db_ids,SP-0635,625 ILCS 5/15-117,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
 PC_TRIAL_25_06,secondary_law_db_ids,SP-0404,Fla. Stat. § 337.11,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
 PC_TRIAL_25_07,context_law_db_id,FP-0047,49 U.S.C. § 105,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
 PC_TRIAL_25_10,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
@@ -30,7 +31,7 @@ PC_TRIAL_50_44,secondary_law_db_ids,FP-0047,49 U.S.C. § 105,dropped,,,Potential
 PC_TRIAL_50_48,law_db_id,FP-0015,23 U.S.C. § 151,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
 PC_TRIAL_50_48,secondary_law_db_ids,FP-0113,23 CFR § 680.110,dropped,,,Potentially Associated,Unaddressed Gap,law removed in the law review
 PC_TRIAL_50_49,secondary_law_db_ids,SP-1097,Mich. Comp. Laws § 257.611a,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
-PC_CAND_20261201_12,law_db_id,SP-1889,ORS 184.730,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
+PC_CAND_20261201_12,law_db_id,SP-1889,ORS 184.730,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,OAR 734-020-0044 (bus shoulder lanes) does not govern transit trip-planner data; weak match
 PC_CAND_20261201_17,secondary_law_db_ids,FP-0046,49 U.S.C. § 104,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
 PC_CAND_20261201_18,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
 PC_CAND_20261201_19,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
@@ -75,8 +76,9 @@ PC_CAND_20261201_108,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 20
 PC_CAND_20261201_109,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
 PC_CAND_20261201_111,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Directly Tied,Directly Tied,law removed in the law review
 PC_CAND_20261201_113,secondary_law_db_ids,TN-0064,Tenn. Comp. R. & Regs. 1340-08-01-.03,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_118,secondary_law_db_ids,SP-0635,625 ILCS 5/15-117,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
 PC_CAND_20261201_01,secondary_law_db_ids,TN-0064,Tenn. Comp. R. & Regs. 1340-08-01-.03,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
-PC_CAND_20261201_02,law_db_id,SP-1889,ORS 184.730,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
+PC_CAND_20261201_02,law_db_id,SP-1889,ORS 184.730,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,OAR 734-020-0044 (bus shoulder lanes) does not govern transit trip-planner data; weak match
 PC_CAND_20261201_06,law_db_id,SP-0524,Idaho Code § 50-901,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
 PC_CAND_20261201_07,context_law_db_id,FP-0053,49 U.S.C. § 20153,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
 PC_CAND_20261201_07,secondary_law_db_ids,FP-0053,49 U.S.C. § 20153,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
