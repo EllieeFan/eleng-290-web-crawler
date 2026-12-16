@@ -173,3 +173,15 @@ body nav.research-tabs a[aria-current="page"] { border-bottom-color:var(--gold)!
 .codebook-definitions dt { color:var(--blue); font-weight:700; }
 .codebook-definitions dd { margin:0; }
 @media(max-width:700px) { #full-codebook { grid-template-columns:1fr; } }
+.tier-overview-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; margin:28px 0 36px; }
+.tier-overview { padding:16px 0; border-top:3px solid; }
+.tier-overview h3 { margin-top:10px; font-size:17px; }
+.tier-overview > p:not(.eyebrow) { font-size:14px; line-height:1.6; }
+.tier-overview-list { margin:16px 0 0; font-size:13px; }
+.tier-overview-list > div { display:grid; grid-template-columns:150px 1fr; gap:8px; padding:6px 0; border-top:1px solid var(--rule); }
+.tier-overview-list dt { color:var(--muted); }
+.tier-overview-list dd { margin:0; }
+.tier-overview-label { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); margin:16px 0 6px; }
+.tier-overview-examples { margin:0; padding-left:18px; font-size:13px; line-height:1.5; }
+.tier-overview-cite { font-weight:600; }
+@media(max-width:900px) { .tier-overview-grid { grid-template-columns:1fr; gap:24px; } }

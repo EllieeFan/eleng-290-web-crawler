@@ -63,7 +63,8 @@ class CurrentLawPublicationTests(unittest.TestCase):
         self.assertNotIn('const CROSSWALK =', html)
         self.assertNotIn('cohort_', html)
         self.assertNotIn('3,832', html)
-        self.assertIn('id="full-codebook"', html)
+        self.assertNotIn('id="full-codebook"', html)
+        self.assertEqual(html.count('data-tier-overview='), 3)
         self.assertIn('data/current_law_database.csv', html)
         crosswalk = (ROOT / 'docs/crosswalk.html').read_text(encoding='utf-8')
         for anchor in ('id="cross-tbody"', 'id="kpi-tied-val"', 'id="gap-themes-grid"', 'crosswalk_app.js'):

@@ -83,6 +83,56 @@
     for (const tier of [1, 2, 3]) total.append(node('td', number(records.filter(r => r.tier === tier).length)));
     total.append(node('td', number(records.length))); body.append(total);
   }
+  const VERIFIED = new Set(['verified_official', 'verified_amended', 'verified_mirror']);
+  const STATUS_LABEL = {verified_official: 'official text', verified_amended: 'amended since crawl', verified_mirror: 'mirror', text_differs: 'text differs', fetch_failed: 'not retrieved', unverified: 'unverified'};
+  function counted(rows, key) {
+    const c = new Map();
+    for (const r of rows) c.set(r[key], (c.get(r[key]) || 0) + 1);
+    return [...c.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])));
+  }
+  function statRow(dl, label, value) {
+    const row = node('div'); row.append(node('dt', label), node('dd', value)); dl.append(row);
+  }
+  function tierOverview(data) {
+    for (const card of document.querySelectorAll('[data-tier-overview]')) {
+      const tier = Number(card.dataset.tierOverview);
+      const rows = data.records.filter(r => r.tier === tier);
+      const box = card.querySelector('.tier-overview-stats');
+      const dl = node('dl', null, 'tier-overview-list');
+      const federal = rows.filter(r => r.jurisdiction === 'Federal').length;
+      statRow(dl, 'Records', number(rows.length));
+      statRow(dl, 'Federal / state & D.C.', `${number(federal)} / ${number(rows.length - federal)}`);
+      statRow(dl, 'Jurisdictions', number(new Set(rows.map(r => r.jurisdiction)).size));
+      statRow(dl, 'Verification', counted(rows, 'verification_status').map(([k, v]) => `${number(v)} ${STATUS_LABEL[k] || k}`).join(' · '));
+      const cats = counted(rows, 'category_code');
+      statRow(dl, tier === 3 ? 'General (GEN) / connected (NONE)' : 'Top subclasses',
+        tier === 3 ? cats.map(([k, v]) => `${k} ${number(v)}`).join(' · ')
+                   : cats.slice(0, 5).map(([k, v]) => `${k} ${data.codebook[k]} (${number(v)})`).join(' · '));
+      statRow(dl, 'Top jurisdictions', counted(rows, 'jurisdiction').slice(0, 5).map(([k, v]) => `${k} (${number(v)})`).join(' · '));
+      box.append(dl);
+      // Representative records: verified official text, one per leading subclass, lowest ID first.
+      const picks = [];
+      for (const [code] of cats) {
+        const r = rows.filter(x => x.category_code === code && x.verification_status === 'verified_official')
+                      .sort((a, b) => a.id.localeCompare(b.id, 'en', {numeric: true}))
+                      .find(x => !picks.includes(x));
+        if (r) picks.push(r);
+        if (picks.length === 3) break;
+      }
+      for (const r of rows.filter(x => VERIFIED.has(x.verification_status)).sort((a, b) => a.id.localeCompare(b.id, 'en', {numeric: true}))) {
+        if (picks.length >= Math.min(3, rows.length)) break;
+        if (!picks.includes(r)) picks.push(r);
+      }
+      box.append(node('p', 'Representative records', 'tier-overview-label'));
+      const ul = node('ul', null, 'tier-overview-examples');
+      for (const r of picks) {
+        const li = node('li', null);
+        li.append(node('span', r.citation, 'tier-overview-cite'), node('span', ` — ${r.title}`));
+        ul.append(li);
+      }
+      box.append(ul);
+    }
+  }
   function lawPage(data) {
     const records = data.records; let currentPage = 0;
     el('law-total').textContent = number(records.length);
@@ -94,16 +144,7 @@
     });
     el('law-jurisdictions').textContent = number(Object.keys(data.counts.by_jurisdiction).length);
     el('law-categories').textContent = '6';
-    const families = {A:'Access and movement restrictions', B:'Physical traffic calming and street design', C:'Traffic control and operations', D:'Pricing and charges', E:'Routing and navigation', F:'Planning, data, and demand management'};
-    for (const [family, name] of Object.entries(families)) {
-      const section = node('section', null, 'codebook-family');
-      section.append(node('h3', `${family}. ${name}`));
-      const list = node('dl', null, 'codebook-definitions');
-      for (const [code, label] of Object.entries(data.codebook).filter(([code]) => code.startsWith(family))) {
-        const row = node('div'); row.append(node('dt', code), node('dd', label)); list.append(row);
-      }
-      section.append(list); el('full-codebook').append(section);
-    }
+    tierOverview(data);
     el('collection-description').textContent = `${number(records.length)} codified legal instruments systematically screened across federal statutes, federal regulations, all 50 states, and the District of Columbia organized under the three-tier governance framework.`;
     el('screening-summary').textContent = `This codified collection covers federal statutes, federal agency rules, all 50 states, and the District of Columbia, totaling ${number(records.length)} codified records organized under the three-tier governance framework and six-category codebook.`;
     for (const tier of [1, 2, 3]) el('tier-count-' + tier).textContent = number(data.counts.by_tier[tier]);
