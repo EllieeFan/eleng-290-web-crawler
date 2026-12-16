@@ -61,6 +61,11 @@ INHERITED_TIE_OFF = {
             "(obeying official traffic control devices) does not authorize or govern"
        for nid in ("N-003", "N-019", "N-020", "N-021")},
 }
+# Gap themes reassigned 2026-12-16 for gap items that still carried a placeholder theme
+# ("N/A (Covered...)" left from the old mapping, or "Pending Classification"); one reason per item.
+THEME_FILE = ROOT / "research_audit" / "current-law-review" / "news_gap_theme_reassignments.csv"
+THEME_OVERRIDE = ({r["news_id"]: r["new_theme"] for r in csv.DictReader(THEME_FILE.open(encoding="utf-8"))}
+                  if THEME_FILE.exists() else {})
 # Takeaways rewritten from the item's own summary where the copied one did not describe it.
 TAKEAWAY_OVERRIDE = {
     "N-005": ("Silver Lake's neighborhood council backed a westbound one-way section of Angus Street, a one-way "
@@ -237,6 +242,8 @@ def main() -> None:
             legacy_relationship=old["legal_relationship"],
             legacy_instrument_id=old.get("instrument_id", ""),
         )
+        if rel == "Unaddressed Gap" and old["news_id"] in THEME_OVERRIDE:
+            row["legal_gap_theme"] = THEME_OVERRIDE[old["news_id"]]
         if rel != "Unaddressed Gap":
             row["legal_gap_theme"] = "N/A (Covered by Statutory/Judicial Instrument)"
         rows.append(row)
