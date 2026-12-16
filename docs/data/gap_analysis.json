@@ -11,7 +11,7 @@
   "Unaddressed Gap": 186
  },
  "laws_total": 2422,
- "laws_matchable": 1393,
+ "laws_matchable": 1392,
  "verification": {
   "verified_official": 2299,
   "verified_amended": 61,
@@ -19,8 +19,8 @@
  },
  "tiers": {
   "1": 3,
-  "2": 1439,
-  "3": 980
+  "2": 1438,
+  "3": 981
  },
  "subclasses": [
   {
@@ -120,7 +120,7 @@
    "associated": 1,
    "tied": 3,
    "items": 5,
-   "verified_laws": 61
+   "verified_laws": 60
   },
   {
    "code": "B3",
@@ -612,7 +612,7 @@
   "law_count_by_code": {
    "A1": 33,
    "A2": 9,
-   "A3": 61,
+   "A3": 60,
    "A4": 105,
    "A5": 324,
    "B1": 99,

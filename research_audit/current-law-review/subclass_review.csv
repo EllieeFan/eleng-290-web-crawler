@@ -1942,7 +1942,7 @@ SP-1601,A5,GEN,keep,General roadway operation / traffic-control rule; no specifi
 SP-1602,A5,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
 SP-1603,D2,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
 SP-1604,D2,D2,keep,Confirmed: title-rule match agrees with current code (spot-checked)
-SP-1605,A3,A3,keep,Confirmed on re-review
+SP-1605,A3,GEN,recode,Round 4 (2026-12-16): agreement on highway route designation through municipalities; not a one-way/circulation restriction
 SP-1606,E2,GEN,keep,General roadway operation / traffic-control rule; no specific A-F intervention subclass
 SP-1607,E2,GEN,keep,General roadway operation / traffic-control rule; no specific A-F intervention subclass
 SP-1608,A3,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
