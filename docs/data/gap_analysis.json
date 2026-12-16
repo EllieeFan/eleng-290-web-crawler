@@ -11,17 +11,17 @@
   "Unaddressed Gap": 186
  },
  "laws_total": 2422,
- "laws_matchable": 1415,
+ "laws_matchable": 1425,
  "verification": {
-  "verified_official": 2336,
+  "verified_official": 2344,
   "verified_amended": 62,
-  "fetch_failed": 19,
-  "text_differs": 5
+  "verified_mirror": 10,
+  "text_differs": 6
  },
  "tiers": {
   "1": 3,
-  "2": 1438,
-  "3": 981
+  "2": 1436,
+  "3": 983
  },
  "subclasses": [
   {
@@ -40,7 +40,7 @@
    "associated": 1,
    "tied": 0,
    "items": 11,
-   "verified_laws": 312
+   "verified_laws": 313
   },
   {
    "code": "A1",
@@ -49,7 +49,7 @@
    "associated": 15,
    "tied": 4,
    "items": 28,
-   "verified_laws": 36
+   "verified_laws": 35
   },
   {
    "code": "None",
@@ -121,7 +121,7 @@
    "associated": 1,
    "tied": 3,
    "items": 5,
-   "verified_laws": 60
+   "verified_laws": 61
   },
   {
    "code": "B3",
@@ -148,7 +148,7 @@
    "associated": 35,
    "tied": 0,
    "items": 35,
-   "verified_laws": 329
+   "verified_laws": 333
   },
   {
    "code": "B1",
@@ -157,7 +157,7 @@
    "associated": 22,
    "tied": 0,
    "items": 22,
-   "verified_laws": 101
+   "verified_laws": 102
   },
   {
    "code": "A2",
@@ -175,7 +175,7 @@
    "associated": 4,
    "tied": 0,
    "items": 4,
-   "verified_laws": 143
+   "verified_laws": 142
   },
   {
    "code": "C5",
@@ -184,7 +184,7 @@
    "associated": 2,
    "tied": 0,
    "items": 2,
-   "verified_laws": 39
+   "verified_laws": 38
   },
   {
    "code": "D1",
@@ -611,12 +611,12 @@
  ],
  "facts": {
   "law_count_by_code": {
-   "A1": 36,
+   "A1": 35,
    "A2": 9,
-   "A3": 60,
-   "A4": 111,
-   "A5": 329,
-   "B1": 101,
+   "A3": 61,
+   "A4": 112,
+   "A5": 333,
+   "B1": 102,
    "B2": 8,
    "B3": 0,
    "B4": 3,
@@ -625,10 +625,10 @@
    "C1": 63,
    "C2": 18,
    "C3": 1,
-   "C4": 143,
-   "C5": 39,
+   "C4": 142,
+   "C5": 38,
    "D1": 0,
-   "D2": 312,
+   "D2": 313,
    "D3": 3,
    "D4": 1,
    "D5": 2,
@@ -642,10 +642,10 @@
    "F1": 0,
    "F2": 0,
    "F3": 6,
-   "F4": 41,
-   "F5": 11,
+   "F4": 42,
+   "F5": 12,
    "F6": 8,
-   "F7": 55,
+   "F7": 58,
    "GEN": 0,
    "NONE": 0
   },
@@ -665,6 +665,6 @@
   },
   "national_items": 80,
   "national_gaps": 54,
-  "unverified_laws": 24
+  "unverified_laws": 6
  }
 }

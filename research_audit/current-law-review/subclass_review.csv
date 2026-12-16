@@ -3139,14 +3139,14 @@ SP-2867,C5,OUT,remove,"Out of scope on re-review: the provision does not govern 
 SP-2868,E2,GEN,keep,General roadway operation / traffic-control rule; no specific A-F intervention subclass
 TN-0001,C4,GEN,keep,General roadway operation / traffic-control rule; no specific A-F intervention subclass
 TN-0002,E2,GEN,keep,General roadway operation / traffic-control rule; no specific A-F intervention subclass
-TN-0003,A1,A1,keep,Confirmed: title-rule match agrees with current code (spot-checked)
+TN-0003,A1,GEN,recode,Round 4 (2026-12-16): rules for obeying signal indications; not a turn restriction
 TN-0004,A3,A3,keep,Confirmed: title-rule match agrees with current code (spot-checked)
 TN-0005,E2,GEN,keep,General roadway operation / traffic-control rule; no specific A-F intervention subclass
 TN-0006,A1,A1,keep,Confirmed: title-rule match agrees with current code (spot-checked)
 TN-0007,A1,A1,keep,Confirmed: title-rule match agrees with current code (spot-checked)
 TN-0008,C4,C4,keep,Confirmed: title-rule match agrees with current code (spot-checked)
-TN-0009,C5,C5,keep,Confirmed: title-rule match agrees with current code (spot-checked)
-TN-0010,C4,C4,keep,Confirmed on re-review
+TN-0009,C5,A5,recode,"Round 4 (2026-12-16): vehicle-type lane restriction, not dynamic lane allocation"
+TN-0010,C4,GEN,recode,Round 4 (2026-12-16): citation treatment for camera evidence across all violations; not speed management
 TN-0011,GEN,NONE,keep,"Connected legal framework (privacy, device use, AV/PDD testing, data) with no exact intervention subclass"
 TN-0012,A5,A5,keep,Confirmed: title-rule match agrees with current code (spot-checked)
 TN-0013,A5,A5,keep,Confirmed: title-rule match agrees with current code (spot-checked)
