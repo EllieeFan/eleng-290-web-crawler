@@ -37,6 +37,10 @@ CACHE = pathlib.Path("/tmp/law_verify_cache")
 TODAY = dt.date.today().isoformat()
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+# LAW_HONEST_UA=1 identifies the verifier plainly instead (some state sites, e.g. rules.sos.ga.gov,
+# refuse the browser-like string but serve a plainly identified client).
+if __import__("os").environ.get("LAW_HONEST_UA"):
+    UA = "eleng-290-law-verifier/1.0 (+https://github.com/isabelleqian/eleng-290-web-crawler)"
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": UA, "Accept-Encoding": "gzip, deflate"})
 

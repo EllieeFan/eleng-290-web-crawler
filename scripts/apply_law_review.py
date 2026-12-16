@@ -148,6 +148,9 @@ def build() -> dict:
         if row["verification_status"] in ("verified_official", "verified_amended"):
             rec["current_status"] = "In force in the official current text reviewed"
             rec["source_currency"] = "Official legislative/regulatory text"
+        elif row["verification_status"] == "verified_mirror":
+            rec["current_status"] = "In force per a mirror of the official text (Cornell LII); official site not machine-readable"
+            rec["source_currency"] = "Cornell LII mirror of official CCR (Westlaw)"
         if rec["instrument_type"] == "Bill / Proposal":
             # Only enacted bills survive the ledger; label them as session laws.
             rec["instrument_type"] = "Enacted session law"

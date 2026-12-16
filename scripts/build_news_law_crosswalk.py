@@ -36,7 +36,7 @@ OUT_JSON = DATA / "news_to_law_crosswalk.json"
 BUNDLE = DATA / "news_site_bundle.js"
 LAW_DB = DATA / "current_law_database.json"
 
-VERIFIED = {"verified_official", "verified_amended"}
+VERIFIED = {"verified_official", "verified_amended", "verified_mirror"}  # verified_mirror: matched a mirror of the official text (kept distinct in counts)
 
 # Legacy crosswalk instrument ids -> law database ids (from docs/crosswalk_app.js).
 LEGACY_TO_LAW = {
@@ -202,7 +202,9 @@ def main() -> None:
             category_code=codes[0] if codes else "None",
             category_name=db["codebook"].get(codes[0], "") if codes else "No intervention subclass identified",
             geo_fence="; ".join(sorted(allowed)),
-            verification_status=("Law side verified against official current text" if main_law else
+            verification_status=(("Law side verified against a mirror of the official text (Cornell LII)"
+                                  if main_law.get("verification_status") == "verified_mirror" else
+                                  "Law side verified against official current text") if main_law else
                                  "No verified provision in geo-fence"),
             crosswalk_method="rules v2 (2026-12-15): text-coded subclasses, state+federal geo-fence, verified laws only",
             crosswalk_note=note,

@@ -19,6 +19,8 @@ from .common import (ROOT, FetchError, any_text, assess, compare, docx_text, fai
                      load_base, load_ledger, pdf_text, rendered, save, summarize)
 
 NON_OFFICIAL = {"www.law.cornell.edu"}
+# Official hosts that do not answer over HTTPS.
+HTTP_ONLY = {"reports.oah.state.nc.us"}
 # Hosts known to be unreachable from the verifier this run (comma-separated env var).
 SKIP_HOSTS = set(filter(None, __import__("os").environ.get("LAW_SKIP_HOSTS", "").split(",")))
 # Some publishers wrap the section in a known container; narrowing avoids nav noise.
@@ -43,7 +45,9 @@ def host(url: str) -> str:
 
 def rewrite(url: str) -> str:
     """Map a human-facing official URL to the official endpoint that actually carries the text."""
-    url = url.split("#")[0].replace("http://", "https://", 1)
+    url = url.split("#")[0]
+    if host(url) not in HTTP_ONLY:
+        url = url.replace("http://", "https://", 1)
     m = re.match(r"https://www\.palegis\.us/statutes/consolidated/view-statute\?txtType=HTM&ttl=(\d+)$", url)
     if m:  # the title page loads its text in an iframe
         return f"https://www.palegis.us/statutes/consolidated/view-statute?25&iFrame=true&txtType=HTM&ttl={m[1]}"
