@@ -1,0 +1,53 @@
+record_id,tier,category_code,reason
+SP-1541,1,E1,"Findings of NJ SAFER APP (P.L.2025, c.347), a law expressly regulating turn-by-turn navigation system operators; supporting provision of a Tier 1 instrument"
+CA-0014,2,F4,CEQA VMT transportation-impact metric is a transportation/land-use planning rule affecting road capacity decisions
+CA-0015,2,B1,CEQA exemption for slow-streets ordinances enables street closures/diverters
+CA-0017,3,NONE,"Privacy/location-data law: applies to app providers generally, not a routing intervention; no exact codebook subclass"
+CA-0018,3,NONE,"Privacy/location-data law: applies to app providers generally, not a routing intervention; no exact codebook subclass"
+TN-0018,3,NONE,"Privacy/location-data law: applies to app providers generally, not a routing intervention; no exact codebook subclass"
+CA-0019,3,NONE,"General unfair-competition/false-advertising law; connected framework only, no routing-specific subclass"
+CA-0020,3,NONE,Public-records law connected to government-platform data agreements; no exact routing subclass
+TN-0064,3,NONE,Public-records law connected to government-platform data agreements; no exact routing subclass
+CA-0021,3,NONE,"Transportation network company regulation; connected framework, not a routing intervention"
+CA-0044,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0046,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0047,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0048,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0050,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0051,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0052,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0053,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0054,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0055,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0056,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0057,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0059,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0060,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0063,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0065,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0066,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0067,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0068,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0070,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0071,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0072,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0074,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0075,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+CA-0076,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+DC-0001,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+DC-0002,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+DC-0007,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+DC-0008,3,NONE,"Autonomous-vehicle / delivery-device testing and permit rule; connected framework, not a government-platform pilot (F2)"
+SP-1921,2,B2,67 Pa. Code § 212.9 governs traffic-calming devices (vertical calming)
+SP-2195,3,GEN,General home-rule municipal authority; no specific intervention subclass
+DC-0033,remove,,Out of research scope: street-railway subway use / terminal company lighting payments / utility accommodation in rights-of-way
+DC-0041,remove,,Out of research scope: street-railway subway use / terminal company lighting payments / utility accommodation in rights-of-way
+TN-0040,remove,,Out of research scope: street-railway subway use / terminal company lighting payments / utility accommodation in rights-of-way
+FP-0142,remove,,OSHA sawmill workplace rule; not a road or routing provision
+FP-0143,remove,,OSHA telecommunications workplace rule; not a road or routing provision
+FP-0003,remove,,Watershed land-management unit; not a road or routing provision
+FP-0147,3,NONE,OSHA construction incorporation by reference; connected (work-zone signage) only
+FP-0148,3,NONE,OSHA construction accident-prevention signs; connected (work-zone signage) only
+FP-0151,3,NONE,OSHA construction special conditions; connected only
+FP-0160,3,NONE,Fiscal recovery fund eligible uses; connected funding framework only
+FP-0039,3,NONE,Energy Policy Act definitions; connected only

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Law ↔ News Gap Analysis · ELENG 290</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="stylesheet" href="editorial.css?v=20261118-4">
+  <script src="data/gap_analysis_bundle.js?v=20261216-1" defer></script>
+  <script src="law_gap_analysis.js?v=20261216-1" defer></script>
+</head>
+<body class="bg-[#141816] text-slate-100 antialiased min-h-screen px-4 py-6 md:px-8 font-sans">
+
+  <!-- UNIFIED NAVIGATION HEADER -->
+  <header class="max-w-7xl mx-auto mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-5">
+    <div>
+      <p class="text-xs uppercase tracking-wide text-blue-400 font-semibold">ELENG 290 · Where News Meets (Missing) Law</p>
+      <h1 class="text-3xl font-serif font-semibold tracking-tight text-white mt-1">Law ↔ News Gap Analysis</h1>
+      <p class="text-sm text-slate-400 mt-2 max-w-3xl">
+        Which navigation-app traffic problems reported in the news are already governed by verified current law, and where the law is silent.
+        Built from <span data-k="news_total">—</span> verified News records and the <span data-k="laws_total">—</span>-record U.S. Law Database.
+      </p>
+    </div>
+    <nav aria-label="Site navigation" class="site-navigation">
+      <a href="index.html" class="site-navigation-link">Overview Map</a>
+      <a href="news_database.html" class="site-navigation-link">News Database</a>
+      <a href="policy_database.html" class="site-navigation-link">Policy Database</a>
+      <a href="law_database.html" class="site-navigation-link">U.S. Law Database</a>
+      <a href="crosswalk.html" class="site-navigation-link">Measure ↔ Law Crosswalk</a>
+      <a href="law_gap_analysis.html" class="site-navigation-link" aria-current="page">Law ↔ News Gaps</a>
+    </nav>
+  </header>
+
+  <p id="gap-load-status" role="status" class="max-w-7xl mx-auto text-xs text-slate-400 mb-4">Loading gap analysis…</p>
+
+  <!-- KPI TILES -->
+  <section aria-label="Key figures" class="max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-3 mb-3">
+    <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5">
+      <div class="text-[11px] text-slate-400 uppercase font-semibold">News Items</div>
+      <div class="text-2xl font-bold text-white mt-1" data-k="news_total">—</div>
+      <div class="text-[10px] text-slate-500 mt-0.5">Verified articles in the crosswalk</div>
+    </div>
+    <div class="bg-slate-900/90 border border-emerald-900/60 rounded-xl p-3.5">
+      <div class="text-[11px] text-emerald-400 uppercase font-semibold">1. Directly Tied</div>
+      <div class="text-2xl font-bold text-emerald-300 mt-1" data-k="rel.Directly Tied">—</div>
+      <div class="text-[10px] text-emerald-500/80 mt-0.5">A verified law expressly covers it</div>
+    </div>
+    <div class="bg-slate-900/90 border border-blue-900/60 rounded-xl p-3.5">
+      <div class="text-[11px] text-blue-400 uppercase font-semibold">2. Potentially Associated</div>
+      <div class="text-2xl font-bold text-blue-300 mt-1" data-k="rel.Potentially Associated">—</div>
+      <div class="text-[10px] text-blue-500/80 mt-0.5">Same-subclass law in the same jurisdiction</div>
+    </div>
+    <div class="bg-slate-900/90 border border-amber-900/60 rounded-xl p-3.5">
+      <div class="text-[11px] text-amber-400 uppercase font-semibold">3. Unaddressed Gap</div>
+      <div class="text-2xl font-bold text-amber-300 mt-1" data-k="rel.Unaddressed Gap">—</div>
+      <div class="text-[10px] text-amber-500/80 mt-0.5">No matching verified law</div>
+    </div>
+  </section>
+  <section aria-label="Law database verification" class="max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-6">
+    <a href="law_database.html" class="bg-slate-900/90 border border-purple-900/60 rounded-xl p-3.5 block hover:border-purple-500 transition no-underline">
+      <div class="text-[11px] text-purple-400 uppercase font-semibold">Laws in Database</div>
+      <div class="text-2xl font-bold text-purple-300 mt-1" data-k="laws_total">—</div>
+      <div class="text-[10px] text-purple-500/80 mt-0.5">Open the U.S. Law Database ↗</div>
+    </a>
+    <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5">
+      <div class="text-[11px] text-slate-400 uppercase font-semibold">Verified · Official</div>
+      <div class="text-2xl font-bold text-white mt-1" data-k="ver.verified_official">—</div>
+      <div class="text-[10px] text-slate-500 mt-0.5">Matches official current text</div>
+    </div>
+    <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5">
+      <div class="text-[11px] text-slate-400 uppercase font-semibold">Verified · Amended</div>
+      <div class="text-2xl font-bold text-white mt-1" data-k="ver.verified_amended">—</div>
+      <div class="text-[10px] text-slate-500 mt-0.5">In force, wording since changed</div>
+    </div>
+    <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5">
+      <div class="text-[11px] text-slate-400 uppercase font-semibold">Verified · Mirror</div>
+      <div class="text-2xl font-bold text-white mt-1" data-k="ver.verified_mirror">—</div>
+      <div class="text-[10px] text-slate-500 mt-0.5">Matched a mirror of the official text</div>
+    </div>
+    <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5">
+      <div class="text-[11px] text-slate-400 uppercase font-semibold">Text Differs</div>
+      <div class="text-2xl font-bold text-slate-300 mt-1" data-k="ver.text_differs">—</div>
+      <div class="text-[10px] text-slate-500 mt-0.5">Needs manual review</div>
+    </div>
+    <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5">
+      <div class="text-[11px] text-slate-400 uppercase font-semibold">Fetch Failed</div>
+      <div class="text-2xl font-bold text-slate-300 mt-1" data-k="ver.fetch_failed">—</div>
+      <div class="text-[10px] text-slate-500 mt-0.5">Official site blocked or unavailable</div>
+    </div>
+  </section>
+
+  <!-- KEY CONCLUSIONS -->
+  <section class="max-w-7xl mx-auto mb-6 bg-slate-900/90 border border-amber-900/40 rounded-2xl p-5 shadow-2xl">
+    <div class="flex items-center gap-2 border-b border-slate-800 pb-4 mb-4">
+      <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase bg-amber-950 text-amber-300 border border-amber-800/80">Findings</span>
+      <h2 class="text-lg md:text-xl font-bold text-white tracking-tight">Key conclusions</h2>
+    </div>
+    <ol class="grid grid-cols-1 lg:grid-cols-2 gap-3.5 text-sm text-slate-300 leading-relaxed list-none p-0 m-0">
+      <li class="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
+        <h3 class="text-sm font-semibold text-amber-300 mb-1">(a) Gaps concentrate in navigation-app behaviour</h3>
+        <p>Route guidance and routing criteria (E3) holds <strong class="text-white"><span data-k="sub.E3.gap">—</span></strong> of the
+        <span data-k="rel.Unaddressed Gap">—</span> gap items, and the database has <strong class="text-white"><span data-k="laws.E3">—</span></strong> verified current laws in that subclass.
+        Government–platform data exchange and coordination (F1 / F2) has <span data-k="laws.F1">—</span> and <span data-k="laws.F2">—</span> laws respectively.</p>
+      </li>
+      <li class="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
+        <h3 class="text-sm font-semibold text-emerald-300 mb-1">(b) Physical traffic management is broadly covered</h3>
+        <p>The measures cities use on the street are well grounded in state law: vehicle or trip-purpose restrictions (A5, <span data-k="laws.A5">—</span> laws),
+        closures and diverters (B1, <span data-k="laws.B1">—</span>), speed management (C4, <span data-k="laws.C4">—</span>), tolling (D2, <span data-k="laws.D2">—</span>),
+        one-way circulation (A3, <span data-k="laws.A3">—</span>) and signal control (C1, <span data-k="laws.C1">—</span>).</p>
+      </li>
+      <li class="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
+        <h3 class="text-sm font-semibold text-blue-300 mb-1">(c) One state regulates navigation apps directly</h3>
+        <p>The only verified laws aimed at navigation apps are New Jersey's SAFER APP provisions:
+        <span id="nav-law-list" class="text-white">—</span>. The Attorney General may order an app operator to reroute traffic during an emergency traffic condition, with fines of
+        $1,000–5,000 per day for non-compliance (effective <span id="nav-law-effective">—</span>). This is ex-post enforcement, not an ex-ante standard for how routes are chosen.</p>
+      </li>
+      <li class="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
+        <h3 class="text-sm font-semibold text-amber-300 mb-1">(d) Geography explains part of the gap</h3>
+        <p>For turn restrictions (A1), <span data-k="geo.A1.state_gaps_without_state_law">—</span> of <span data-k="geo.A1.state_gaps">—</span> state-located gap items sit in states with no verified A1 law of their own;
+        the other <span data-k="geo.A1.national_gaps">—</span> A1 gaps, and <span data-k="geo.D2.national_gaps">—</span> of <span data-k="geo.D2.gaps">—</span> tolling (D2) gaps, are national or multi-city stories.
+        Overall, <span data-k="facts.national_items">—</span> news items have no single state, so they can only match federal law (<span data-k="facts.national_gaps">—</span> of them are gaps).</p>
+      </li>
+      <li class="bg-slate-950/60 border border-slate-800 rounded-xl p-4 lg:col-span-2">
+        <h3 class="text-sm font-semibold text-purple-300 mb-1">(e) What to improve</h3>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><strong>Routing standards:</strong> no law sets criteria for how apps route traffic onto local streets (E3).</li>
+          <li><strong>Mandatory data feeds:</strong> closures and restrictions reach apps through voluntary agreements, not a legal duty (F1 / F2).</li>
+          <li><strong>Correction duties:</strong> nothing requires apps to fix routing errors once reported (E4, <span data-k="laws.E4">—</span> laws).</li>
+          <li><strong>Traffic-calming authority:</strong> vertical, horizontal, intersection and surface calming (B2 / B3 / B4 / B6) have only
+            <span data-k="laws.B2">—</span>, <span data-k="laws.B3">—</span>, <span data-k="laws.B4">—</span> and <span data-k="laws.B6">—</span> verified laws.</li>
+          <li><strong>Finish the law review:</strong> <span data-k="facts.unverified_laws">—</span> law records are still unverified (text differs or official site blocked).</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <!-- CHART -->
+  <section class="max-w-7xl mx-auto mb-6 bg-slate-900/90 border border-slate-800 rounded-2xl p-5">
+    <h2 class="text-lg font-bold text-white tracking-tight">Gap items by subclass</h2>
+    <p class="text-xs text-slate-400 mt-1 mb-3">Unaddressed Gap news items, grouped by the item's primary intervention subclass. Route guidance (E3) highlighted.</p>
+    <div id="gap-chart" role="img" aria-label="Horizontal bar chart of gap items by subclass"></div>
+  </section>
+
+  <!-- TABLE 1: BY SUBCLASS -->
+  <section class="max-w-7xl mx-auto mb-6">
+    <h2 class="text-lg font-bold text-white tracking-tight mb-2">By subclass</h2>
+    <div class="overflow-x-auto border border-slate-800 rounded-xl bg-slate-950 shadow-2xl">
+      <table class="w-full text-left text-xs">
+        <thead class="bg-slate-900 text-slate-400 uppercase font-medium border-b border-slate-800">
+          <tr>
+            <th class="py-3 px-3.5">Code</th>
+            <th class="py-3 px-3.5 min-w-[260px]">Subclass</th>
+            <th class="py-3 px-3.5 text-right text-amber-400">Gap</th>
+            <th class="py-3 px-3.5 text-right text-blue-400">Associated</th>
+            <th class="py-3 px-3.5 text-right text-emerald-400">Directly Tied</th>
+            <th class="py-3 px-3.5 text-right">Verified current laws</th>
+          </tr>
+        </thead>
+        <tbody id="sub-tbody" class="divide-y divide-slate-800/80"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TABLE 2: BY STATE -->
+  <section class="max-w-7xl mx-auto mb-6">
+    <h2 class="text-lg font-bold text-white tracking-tight mb-2">By state</h2>
+    <p class="text-xs text-slate-400 mb-2">An item is counted once for each state in its geo-fence; items with no single state are grouped as national / multi-state.</p>
+    <div class="overflow-x-auto border border-slate-800 rounded-xl bg-slate-950 shadow-2xl">
+      <table class="w-full text-left text-xs">
+        <thead class="bg-slate-900 text-slate-400 uppercase font-medium border-b border-slate-800">
+          <tr>
+            <th class="py-3 px-3.5 min-w-[200px]">State</th>
+            <th class="py-3 px-3.5 text-right text-emerald-400">Directly Tied</th>
+            <th class="py-3 px-3.5 text-right text-blue-400">Associated</th>
+            <th class="py-3 px-3.5 text-right text-amber-400">Gap</th>
+            <th class="py-3 px-3.5 text-right">Items</th>
+          </tr>
+        </thead>
+        <tbody id="state-tbody" class="divide-y divide-slate-800/80"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TABLE 3: DIRECTLY TIED EXAMPLES -->
+  <section class="max-w-7xl mx-auto mb-6">
+    <h2 class="text-lg font-bold text-white tracking-tight mb-2">Directly Tied examples</h2>
+    <div class="overflow-x-auto border border-slate-800 rounded-xl bg-slate-950 shadow-2xl">
+      <table class="w-full text-left text-xs">
+        <thead class="bg-slate-900 text-slate-400 uppercase font-medium border-b border-slate-800">
+          <tr>
+            <th class="py-3 px-3.5 min-w-[320px]">News item</th>
+            <th class="py-3 px-3.5">State</th>
+            <th class="py-3 px-3.5">Code</th>
+            <th class="py-3 px-3.5 min-w-[260px]">Law</th>
+          </tr>
+        </thead>
+        <tbody id="tied-tbody" class="divide-y divide-slate-800/80"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- METHOD & LIMITS -->
+  <section class="max-w-7xl mx-auto mb-12 bg-slate-900/90 border border-slate-800 rounded-2xl p-5 text-xs text-slate-400 leading-relaxed">
+    <h2 class="text-sm font-bold text-white mb-2">Method &amp; limits</h2>
+    <p>Each news item is matched to law by intervention subclass and jurisdiction: laws of the item's own state plus federal law. Only verified
+    law records count (official, amended or mirror-verified), and Tier 3 connected frameworks are excluded because they carry no intervention subclass.
+    "Verified current laws" in the subclass table counts Tier 1–2 verified records, excluding omnibus session laws. This is a coverage map, not a legal reading:
+    a gap means no matching record in this database, not that no law could ever apply.
+    Data: <a class="text-blue-300 underline" href="data/gap_analysis.json">gap_analysis.json</a> ·
+    <a class="text-blue-300 underline" href="data/news_to_law_crosswalk.csv">News ↔ Law CSV</a> ·
+    <a class="text-blue-300 underline" href="data/current_law_database.csv">U.S. Law Database CSV</a>.
+    Law database as of <span data-k="law_as_of">—</span>.</p>
+  </section>
+
+</body>
+</html>

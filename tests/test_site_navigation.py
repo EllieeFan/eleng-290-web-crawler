@@ -12,6 +12,7 @@ LINKS = [
     ("policy_database.html", "Policy Database"),
     ("law_database.html", "U.S. Law Database"),
     ("crosswalk.html", "Measure ↔ Law Crosswalk"),
+    ("law_gap_analysis.html", "Law ↔ News Gaps"),
 ]
 ARCHIVE = "news_database_archive.html"
 

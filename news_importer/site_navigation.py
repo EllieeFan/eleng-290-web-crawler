@@ -10,8 +10,15 @@ NAV_LINKS = (
     ("policy_database.html", "Policy Database"),
     ("law_database.html", "U.S. Law Database"),
     ("crosswalk.html", "Measure ↔ Law Crosswalk"),
+    ("law_gap_analysis.html", "Law ↔ News Gaps"),
 )
 ARCHIVE_PAGE = "news_database_archive.html"
+# Sub-pages that carry the shared navigation, with the top-level page they highlight.
+SUB_PAGES = {
+    "policy_crosswalk.html": "crosswalk.html",
+    "policy_database_archive.html": "policy_database.html",
+    "policy_measure_review.html": "policy_database.html",
+}
 
 
 def render_site_navigation(page: str, indent: str = "") -> str:
@@ -31,7 +38,7 @@ def render_site_navigation(page: str, indent: str = "") -> str:
 
 
 def sync_published_navigation(docs: Path) -> None:
-    for page in [*(href for href, _ in NAV_LINKS), ARCHIVE_PAGE]:
+    for page in [*(href for href, _ in NAV_LINKS), ARCHIVE_PAGE, *SUB_PAGES]:
         path = docs / page
         with path.open(encoding="utf-8", newline="") as stream:
             html = stream.read()
@@ -39,7 +46,7 @@ def sync_published_navigation(docs: Path) -> None:
         if nav is None:
             raise ValueError(f"No site navigation found in {path}")
         indent = nav[1]
-        rendered = indent + render_site_navigation(page, indent)
+        rendered = indent + render_site_navigation(SUB_PAGES.get(page, page), indent)
         if "\r\n" in html:
             rendered = rendered.replace("\n", "\r\n")
         if rendered != nav[0]:

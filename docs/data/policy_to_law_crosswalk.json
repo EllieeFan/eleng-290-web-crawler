@@ -2,28 +2,28 @@
   "summary": {
     "as_of": "2026-12-08",
     "total_measures": 260,
-    "directly_tied": 46,
-    "potentially_associated": 108,
-    "unaddressed_gaps": 106,
+    "directly_tied": 44,
+    "potentially_associated": 101,
+    "unaddressed_gaps": 115,
     "california_total": 54,
     "california_by_relationship": {
-      "Unaddressed Gap": 29,
+      "Unaddressed Gap": 30,
       "Directly Tied": 6,
-      "Potentially Associated": 19
+      "Potentially Associated": 18
     },
     "by_governance_layer": {
-      "Legal Void (Unregulated Phenomenon)": 106,
-      "Tier 2: Indirect Traffic Controls": 152,
-      "Tier 3: Connected Legal Frameworks": 2
+      "Legal Void (Unregulated Phenomenon)": 115,
+      "Tier 3: Connected Legal Frameworks": 83,
+      "Tier 2: Indirect Traffic Controls": 62
     },
     "by_gap_theme": {
-      "Theme 6: Commercial Freight Routing & FAAAA Preemption": 4,
-      "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control": 90,
+      "Theme 6: Commercial Freight Routing & FAAAA Preemption": 5,
+      "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control": 98,
       "Theme 1: First Amendment & Police Crowdsourcing": 1,
       "Theme 4: Municipal Extraterritoriality & State Preemption": 1,
       "Theme 5: Platform Tort Liability Void & Section 230 Shield": 10
     },
-    "distinct_linked_law_db_instruments": 245
+    "distinct_linked_law_db_instruments": 218
   },
   "records": [
     {
@@ -97,7 +97,7 @@
         "SP-2531"
       ],
       "instrument_name": "RCW 46.61.050 — Obedience to and Required Traffic Control Devices",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue's permanent weekday 4–7 p.m. turn restrictions at 128th Ave SE/SE 32nd St and 128th Ave SE/SE 30th St directly exercise municipal traffic-control authority to install enforceable regulatory signage that drivers must obey under RCW 46.61.050. Because the physical turn bans govern motorist conduct regardless of app display, they remain legally binding even if Waze or Google Maps lags in updating map restrictions.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/2019/Woodridge-July-2019-Postcard.pdf",
@@ -140,7 +140,6 @@
       "law_db_id": "",
       "context_law_db_id": "SP-0867",
       "secondary_law_db_ids": [
-        "SP-0877",
         "FP-0019"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -188,7 +187,6 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0020",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0023"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -236,8 +234,7 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0023",
       "secondary_law_db_ids": [
-        "CA-0019",
-        "CA-0001"
+        "CA-0019"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
@@ -377,8 +374,7 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0009",
       "secondary_law_db_ids": [
-        "CA-0023",
-        "CA-0001"
+        "CA-0023"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
@@ -423,11 +419,9 @@
       "instrument_id": "CA-0023",
       "law_db_id": "CA-0023",
       "context_law_db_id": "CA-0010",
-      "secondary_law_db_ids": [
-        "CA-0001"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Cal. Veh. Code § 21100 — Local Rules and Traffic Regulations",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Fremont's decision to delay traffic signal timing at the first major intersection off I-680 directly exercises municipal authority to regulate traffic via official traffic-control signals under Cal. Veh. Code § 21100 and CA MUTCD standards (Cal. Veh. Code § 21400). By increasing travel-time impedance on the off-ramp corridor, the city indirectly shifts navigation-app ETA calculations without regulating platforms directly.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/2021/routes-of-health-final-report.pdf",
@@ -515,7 +509,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "MOU-WAZE-CC",
       "law_db_id": "",
-      "context_law_db_id": "TN-0064",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "TN-0002",
         "FP-0019"
@@ -615,7 +609,7 @@
         "FP-0190"
       ],
       "instrument_name": "23 U.S.C. § 503 — Research and Technology Development and Deployment",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The National Park Service's publication of open ferry GTFS transit data in Boston—ingested by Google Maps for island trip directions—exemplifies federal transportation-technology and traveler-information deployment under 23 U.S.C. § 503. Rather than compelling routing weights, the agency uses standardized, vendor-neutral open-data publishing so consumer platforms accurately surface public ferry options.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://rosap.ntl.bts.gov/view/dot/12454/dot_12454_DS1.pdf",
@@ -754,7 +748,6 @@
       "law_db_id": "",
       "context_law_db_id": "SP-0357",
       "secondary_law_db_ids": [
-        "SP-0404",
         "FP-0119"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -799,7 +792,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "FP-0047",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "FP-0099"
       ],
@@ -941,11 +934,10 @@
       "law_db_id": "SP-0939",
       "context_law_db_id": "SP-0932",
       "secondary_law_db_ids": [
-        "SB-0069",
         "FP-0019"
       ],
       "instrument_name": "Mass. Gen. Laws ch. 85, sec. 2 — Traffic Signs or Devices; Erection and Maintenance",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "MassDOT's installation of tunnel navigation beacons with Waze to maintain positioning continuity where GPS signals drop exercises state highway-operations and tunnel-management authority under Mass. Gen. Laws ch. 85, sec. 2 and ch. 6C, sec. 13. While this hardware deployment supports uninterrupted turn-by-turn guidance inside tunnels, it does not legally compel platform routing weights—a gap later targeted by proposed Massachusetts legislation (HD 4949, SB-0069).",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/48365290/massachusetts-department-of-transportation-highway-division-updates/49264042/view/",
@@ -1176,12 +1168,12 @@
       "legal_relationship": "Potentially Associated",
       "instrument_id": "FP-0019",
       "law_db_id": "FP-0019",
-      "context_law_db_id": "FP-0046",
+      "context_law_db_id": "FP-0019",
       "secondary_law_db_ids": [
         "FP-0004"
       ],
       "instrument_name": "Federal Transportation Research & Technology Deployment Authority (23 U.S.C. § 503)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "USDOT publishes authoritative National Address Database (NAD) releases under federal transportation technology and data-deployment authority (23 U.S.C. § 503; 49 U.S.C. § 104), which Google voluntarily ingests into Google Maps. Because federal law governs USDOT's open-data publication rather than private mapmakers' ingestion duties, platform uptake remains discretionary.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/21629564/national-address-database-update/22529753/view/",
@@ -1227,7 +1219,7 @@
         "FP-0004"
       ],
       "instrument_name": "Federal Transportation Research & Technology Deployment Authority (23 U.S.C. § 503)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Integrating DOE/NREL's FASTSim and RouteE vehicle-energy models into Google Maps eco-routing aligns with federal transportation R&D and carbon-reduction policy (23 U.S.C. §§ 503, 175) without imposing any statutory routing mandate on Google. Google retains unilateral algorithmic discretion over when to suggest fuel-efficient routes versus fastest-time routes.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www1.eere.energy.gov/vehiclesandfuels/downloads/2025_AMR/EEMS112_Gonder_2025_o.pdf#page=14",
@@ -1274,7 +1266,7 @@
         "FP-0101"
       ],
       "instrument_name": "New York Vehicle and Traffic Law § 153 — Official Traffic Control Devices",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The White Plains Transportation Commission's consideration of no-through-traffic signs on the Prescott corridor in response to Waze cut-through traffic directly implicates official traffic-control device authority under N.Y. VAT Law § 153 and federal MUTCD uniformity standards (23 CFR §§ 655.601, 655.604). Any enacted signage governs drivers physically on the roadway and does not directly compel Waze to update its routing graph unless the restriction is mapped.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.cityofwhiteplains.com/AgendaCenter/ViewFile/Minutes/_06162021-1634",
@@ -1503,7 +1495,6 @@
       "law_db_id": "CA-0011",
       "context_law_db_id": "CA-0023",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0020"
       ],
       "instrument_name": "California Vehicle Code § 21101 — Local Street Closure Authority",
@@ -1549,7 +1540,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "CA-0020",
         "CA-0022"
@@ -1598,8 +1589,7 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0020",
       "secondary_law_db_ids": [
-        "CA-0011",
-        "CA-0001"
+        "CA-0011"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
@@ -1645,11 +1635,9 @@
       "instrument_id": "FP-0054",
       "law_db_id": "FP-0054",
       "context_law_db_id": "SP-0939",
-      "secondary_law_db_ids": [
-        "SB-0069"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Federal Highway-Rail Grade Crossing Safety Technology Statute (49 U.S.C. § 20161)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "MassDOT's project goal to publish LiDAR-derived low-clearance railroad grade-crossing geometry for navigation developers fits within federal highway-rail crossing safety-technology policy (49 U.S.C. § 20161) and state traffic-warning authority (Mass. Gen. Laws ch. 85, sec. 2). Publishing authoritative open clearance data enables app integration without currently compelling private platforms to ingest it—a gap later targeted by proposed Massachusetts bill HD 4949 (SB-0069).",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/47395279/rail-and-transit-report/48294036/view/",
@@ -1743,7 +1731,7 @@
         "SP-0562"
       ],
       "instrument_name": "Illinois County Highway Traffic Control Authority (605 ILCS 5/5-101.10)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Lake County DOT's retiming of traffic signals during crash closures using crowdsourced travel times directly exercises county authority to maintain and operate traffic-control devices under 605 ILCS 5/5-101.10 in conformance with the Illinois MUTCD (625 ILCS 5/11-301) and state signal-implementation rules (92 Ill. Adm. Code 544.60). Crowdsourced speed data functions purely as a diagnostic input to public signal-timing authority.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/64026147/crowdsourcing-for-operations/64923851/view/",
@@ -1971,18 +1959,18 @@
       "article_title": "Sample Crowdsourcing for Operations Applications",
       "publisher": "FHWA: Federal Highway Administration",
       "source_and_jurisdiction": "FHWA: Federal Highway Administration (Missouri (State))",
-      "legal_relationship": "Potentially Associated",
-      "instrument_id": "SP-1214",
-      "law_db_id": "SP-1214",
-      "context_law_db_id": "SP-1213",
+      "legal_relationship": "Unaddressed Gap",
+      "instrument_id": "LEGAL-VOID",
+      "law_db_id": "",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "SP-1200",
         "FP-0019"
       ],
-      "instrument_name": "Mo. Rev. Stat. § 304.894 & § 304.890 — Active Emergency Responder Protection & Automated Status Relay",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "instrument_name": "No verified current law of this subclass in Missouri (previously linked Mo. Rev. Stat. § 304.894, removed in the 2026-12 law review)",
+      "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "Missouri's service patrol links emergency-light activation to an automated workflow relaying responder presence to Waze to protect roadside personnel in active emergency zones defined by Mo. Rev. Stat. §§ 304.890 and 304.894. While legally grounded in emergency-zone safety operations, the workflow relies on Waze to surface alerts to drivers without any statutory mandate binding the app.",
-      "verification_status": "Verified against current_law_database & FHWA EDC-5 primary policy document",
+      "verification_status": "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement",
       "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc_5/docs/crowdsourcing_applications.pdf",
       "pdf": "",
       "publication_year": "2020",
@@ -2003,7 +1991,7 @@
       "relevance_to_ca_ab2015": "Demonstrates automated telematics-to-app responder alerts as a low-friction safety model for Caltrans AB 2015 emergency-response and highway-worker protection evaluations.",
       "factual_summary": "[Sample Crowdsourcing for Operations Applications] Connect service-patrol emergency lights to a workflow relaying responder status to Waze.",
       "is_california": "false",
-      "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)"
+      "legal_gap_theme": "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control"
     },
     {
       "corpus": "policy",
@@ -2028,7 +2016,7 @@
         "SP-1247"
       ],
       "instrument_name": "Mont. Code Ann. § 61-8-206 & Mont. Admin. R. 18.6.420 — Local Traffic Control & Visitor Wayfinding Signage",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Belgrade's destination marketing plan proposes researching and hiring a firm for physical visitor wayfinding signage after drivers followed outdated Google Maps directions. Physical directional signs on public rights-of-way must comply with Montana's local traffic-control and MUTCD/TODS standards (Mont. Code Ann. § 61-8-206; Mont. Admin. R. 18.6.420), which compensate for—but cannot compel updates to—proprietary app maps.",
       "verification_status": "Verified against current_law_database & FY24 Belgrade DMO Plan",
       "url": "https://commerce.mt.gov/_shared/brand/Regions-CVBs/docs/Marketing-Plans/FY24-Marketing-Plans/June-2023/008-Belgrad-FY24-DMO-Plan.pdf#page=7",
@@ -2071,8 +2059,7 @@
       "law_db_id": "",
       "context_law_db_id": "SP-0939",
       "secondary_law_db_ids": [
-        "SP-0946",
-        "SB-0069"
+        "SP-0946"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate (Milton Route 28 Peak-Period Restrictions)",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
@@ -2122,7 +2109,7 @@
         "SP-0570"
       ],
       "instrument_name": "625 ILCS 5/11-208 & 625 ILCS 5/15-116 — Municipal Permit Routing Workflow Using Google Maps",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Joliet exercises its local highway-permitting authority under 625 ILCS 5/11-208 and Illinois truck-route/weight statutes (625 ILCS 5/15-111, 15-116) by requiring oversize/overweight permit applicants to submit a route map generated in Google Maps. Because consumer Google Maps does not encode bridge weight ratings or vertical clearances, the map serves only as an applicant visualization aid subject to municipal engineering review.",
       "verification_status": "Verified against current_law_database & City of Joliet permit guidance",
       "url": "https://www.joliet.gov/files/assets/city/v/1/residents/documents/permits-and-forms/using-google-maps.pdf",
@@ -2164,11 +2151,9 @@
       "instrument_id": "CA-0023",
       "law_db_id": "CA-0023",
       "context_law_db_id": "CA-0011",
-      "secondary_law_db_ids": [
-        "CA-0001"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Cal. Veh. Code § 21100 & § 21101 — Event Traffic Notice Directing Residents to Waze",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Santa Rosa exercises local traffic-control and special-event authority under Cal. Veh. Code §§ 21100 and 21101 when managing IRONMAN race-day closures, while advising downtown residents and businesses to use Waze for real-time navigation. The city relies on traveler adoption of Waze's live closure updates without any binding legal power over Waze's event detour routing.",
       "verification_status": "Verified against current_law_database & City of Santa Rosa event notice",
       "url": "https://www.srcity.org/DocumentCenter/View/23952/Downtown-Notification",
@@ -2353,7 +2338,6 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0006",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0011"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate (Berkeley Designated Bike Routes)",
@@ -2451,7 +2435,7 @@
         "FP-0019"
       ],
       "instrument_name": "Wis. Stat. § 349.065 — Local Traffic Control & Live Incident Sharing via Waze",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Madison staff use a Waze-based tool to share live incident information with travelers alongside municipal authority under Wis. Stat. § 349.065 to warn, guide, and inform traffic and Wis. Stat. § 86.06 for road closures. The digital feed augments official traveler warnings without giving Madison enforceable authority over Waze's routing choices.",
       "verification_status": "Verified against current_law_database & Greater Madison MPO RTP",
       "url": "https://www.greatermadisonmpo.org/planning/documents/FullPlan-ConnectRTP-web.pdf",
@@ -2543,7 +2527,6 @@
       "law_db_id": "CA-0009",
       "context_law_db_id": "CA-0009",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0011"
       ],
       "instrument_name": "Cal. Gov. Code § 65302(b) (AB 1358) — General Plan Circulation Element Monitoring & Provider Outreach",
@@ -2643,7 +2626,7 @@
         "SP-2416"
       ],
       "instrument_name": "Va. Code Ann. § 46.2-830 & § 46.2-870 — Radar Speed Display Signs for App-Driven Diversion",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Fairfax County's Board of Supervisors moved to investigate procuring additional pole-mounted radar speed displays to counter speeding linked to app-driven traffic diversion. Passive radar speed feedback displays are official traffic-control/warning devices governed by Virginia's uniform traffic-control and speed-limit statutes (Va. Code Ann. §§ 46.2-830, 46.2-870), rather than automated citation cameras restricted under § 46.2-882.1.",
       "verification_status": "Verified against current_law_database & Fairfax County Board Summary of Actions",
       "url": "https://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/assets/meeting-materials/2018/board/july31-board-summary.pdf",
@@ -2824,8 +2807,7 @@
       "law_db_id": "",
       "context_law_db_id": "SP-0939",
       "secondary_law_db_ids": [
-        "SP-0946",
-        "SB-0069"
+        "SP-0946"
       ],
       "instrument_name": "Unaddressed Statutory Void — Resident-Only Cut-Through Street Restrictions Preempted / Unauthorized (Dorchester)",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
@@ -2923,7 +2905,7 @@
         "FP-0005"
       ],
       "instrument_name": "Mass. Gen. Laws ch. 85, sec. 2 — Traffic Signs and Signal Devices (Go Boston 2030 Signal Coordination)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Go Boston 2030 proposes combining crowdsourced Waze feeds with live traffic cameras so the Boston Transportation Department can dynamically coordinate municipal traffic signals. Signal timing and control hardware remain directly governed by Mass. Gen. Laws ch. 85, sec. 2 and federal MUTCD standards (23 CFR § 655.601), while incoming Waze probe data serves as an operational input rather than a statutory platform obligation.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.boston.gov/sites/default/files/file/document_files/2017/03/go_boston_2030_-_7_projects_and_policies_spreads_1.pdf",
@@ -2964,7 +2946,7 @@
       "legal_relationship": "Potentially Associated",
       "instrument_id": "CA-0009",
       "law_db_id": "CA-0009",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "CA-0009",
       "secondary_law_db_ids": [
         "CA-0014",
         "CA-0020"
@@ -3018,7 +3000,7 @@
         "FP-0119"
       ],
       "instrument_name": "23 U.S.C. § 503 — Federal Highway Research and Technology Development and Deployment",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The national pedestrian and bicycle strategic agenda proposes coordinating with private vendors to use crowdsourced pedestrian and bicycle safety and user data to identify travel patterns, aligning with federal transportation research and safety-data deployment authority under 23 U.S.C. § 503 and 23 CFR § 924.5. This represents agency-side data procurement and multimodal safety analytics rather than any statutory regulation of private routing algorithms.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://rosap.ntl.bts.gov/view/dot/50795/dot_50795_DS1.pdf",
@@ -3065,7 +3047,7 @@
         "SP-1070"
       ],
       "instrument_name": "Mich. Comp. Laws § 250.62 — MDOT Trunk Line Highway Authority & ITS Traveler-Information APIs",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Michigan DOT's 2018 ITS Strategic Plan proposes pursuing API agreements with traveler-information providers, including navigation platforms, to deliver state-highway condition data to motorists under MDOT's trunk-line management and contracting powers (Mich. Comp. Laws § 250.62) and federal ITS deployment authority (23 U.S.C. § 503). While MDOT can standardize and expose authoritative traveler-information feeds, it cannot compel commercial navigation apps to ingest or prioritize those feeds in route calculations.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/TSMO/ITS/MDOT-ITS-Strategic-Plan.pdf?hash=D63BDB398576A20F98523E07A55D9F0E&rev=6783dae4925f450f8d2f1d9f830e9207",
@@ -3302,7 +3284,7 @@
         "SP-1647"
       ],
       "instrument_name": "49 U.S.C. § 20161 — Highway-Rail Grade Crossing Safety Technology (LIRR–Waze Pilot)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The Long Island Rail Road collaborated with Waze in Suffolk County to integrate official rail-crossing warnings into Waze alerts, aligning with federal grade-crossing safety technology goals (49 U.S.C. § 20161) and New York DOT transportation safety authority (N.Y. TRA Law § 14). Because 49 U.S.C. § 20161 regulates rail carriers and crossing-warning suppliers rather than navigation apps, the digital crossing warning collaboration remains voluntary.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-01/Waze-A.pdf",
@@ -3346,11 +3328,10 @@
       "law_db_id": "FP-0054",
       "context_law_db_id": "SP-0440",
       "secondary_law_db_ids": [
-        "FP-0094",
-        "FP-0277"
+        "FP-0094"
       ],
       "instrument_name": "49 U.S.C. § 20161 — Highway-Rail Grade Crossing Safety Technology (Norfolk Southern–Waze Georgia Pilot)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Norfolk Southern and Waze collaborated on rail-crossing warning alerts across Georgia under a USDOT-evaluated rail-safety pilot, operating alongside federal grade-crossing technology and design rules (49 U.S.C. § 20161, 23 CFR § 646.214) and Georgia DOT roadway safety standards (Ga. Comp. R. & Regs. r. 672-14-.09). Participation by both the freight rail operator and Waze is purely contractual and voluntary rather than statutorily mandated.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-01/Waze-A.pdf",
@@ -3393,11 +3374,10 @@
       "law_db_id": "FP-0054",
       "context_law_db_id": "FP-0019",
       "secondary_law_db_ids": [
-        "FP-0094",
-        "FP-0278"
+        "FP-0094"
       ],
       "instrument_name": "49 U.S.C. § 20161 — Highway-Rail Grade Crossing Safety Technology (National Waze Alert Rollout)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Waze's 2020 national rollout of highway-rail grade-crossing alerts leverages public rail-crossing inventory data studied by USDOT under federal grade-crossing safety technology and research frameworks (49 U.S.C. § 20161, 23 U.S.C. § 503). Because federal rail-crossing regulations (e.g., 49 CFR § 234.275) govern railroads and highway authorities rather than software platforms, national in-app alert deployment remains self-directed and unmandated.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-01/Waze-A.pdf",
@@ -3439,13 +3419,13 @@
       "legal_relationship": "Potentially Associated",
       "instrument_id": "CA-0023",
       "law_db_id": "CA-0023",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "CA-0023",
       "secondary_law_db_ids": [
         "CA-0009",
         "CA-0010"
       ],
       "instrument_name": "Cal. Veh. Code § 21100 — Local Traffic Rules and Street Design Data Sharing (Berkeley San Pablo Ave)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "A Berkeley commission discussion proposes transmitting new San Pablo Avenue corridor street designs to navigation apps so providers can update turn-by-turn directions, pairing municipal traffic-regulation authority (Cal. Veh. Code § 21100) and Complete Streets planning (Cal. Gov. Code § 65302(b)) with proactive map-data outreach. While Berkeley controls the physical street design, no California statute obligates private platforms to ingest or promptly reflect local design submissions.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://berkeleyca.gov/sites/default/files/legislative-body-meeting-minutes/2023-07-20%20Minutes%20DRAFT%20and%20attachment.pdf",
@@ -3581,11 +3561,9 @@
       "instrument_id": "SP-0939",
       "law_db_id": "SP-0939",
       "context_law_db_id": "FP-0099",
-      "secondary_law_db_ids": [
-        "SB-0069"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Mass. Gen. Laws ch. 85, sec. 2 — Highway Wayfinding & Emergency-Department Address Standardization",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Massachusetts DPH recommends assigning unique emergency-department (ED) addresses for GPS navigation where a hospital's main street address routes patients to a non-ED entrance, complementing roadway wayfinding signage under Mass. Gen. Laws ch. 85, sec. 2 and 23 CFR § 655.601. While state and hospital authorities can publish distinct ED street addresses, Massachusetts lacks an enacted statutory mandate (unlike pending heavy-vehicle bill HD 4949) requiring GPS apps to update POI geocodes.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.mass.gov/doc/december-15-2021-report-on-safe-patient-access-to-emergency-departments-pdf/download",
@@ -3627,11 +3605,9 @@
       "instrument_id": "FP-0019",
       "law_db_id": "FP-0019",
       "context_law_db_id": "FP-0087",
-      "secondary_law_db_ids": [
-        "FP-0047"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "23 U.S.C. § 503 — Intelligent Transportation Systems Research & Safety Alert Integration (Move Over)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "An AAA Foundation focus-group recommendation proposes adding Slow Down, Move Over legal instructions to existing Waze and Google Maps stopped-vehicle alerts, aligning with federal ITS safety research and roadside worker-protection frameworks under 23 U.S.C. § 503 and 23 CFR § 630.1106. Because federal highway-safety and NHTSA authorities (49 U.S.C. § 105) do not regulate private app user-interface prompts, any alert-copy change depends on voluntary platform adoption.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://content.presspage.com/uploads/2983/73691d63-0a08-45c4-9013-246b9c1c82a4/aaaftsslowdownmoveovertechnicalreportfinal.pdf?10000=",
@@ -3678,7 +3654,7 @@
         "FP-0099"
       ],
       "instrument_name": "S.D. Codified Laws § 31-28-5 — Uniform Traffic Control & SD511 Closure Feed Transmission",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "South Dakota DOT enabled county and tribal authorities to enter road closures and no-travel advisories into SD511 for automated transmission to navigation providers, extending its uniform traffic-control and public-highway information operations (S.D. Codified Laws §§ 31-28-5, 31-12A-25.1) alongside federal ITS technology deployment (23 U.S.C. § 503). Publishing a vendor-neutral SD511 closure feed supplies authoritative restriction data without asserting legal power over third-party routing algorithms.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://dot.sd.gov/media/8ae5fc4f/SDDOT_Annual_Report_2024.pdf",
@@ -3726,7 +3702,7 @@
         "FP-0019"
       ],
       "instrument_name": "75 Pa.C.S. § 3111.1 & 74 Pa.C.S. § 8107 — Pennsylvania Turnpike Hazard Warnings & Digital Incident Alerts",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The Pennsylvania Turnpike Commission deployed digital incident alerts disseminated through Waze under its statutory turnpike-operations authority (74 Pa.C.S. § 8107, 75 Pa.C.S. § 8916) and Pennsylvania's hazardous-condition traffic-warning framework (75 Pa.C.S. § 3111.1). This agency-side incident-alerting feed complements physical hazard signage and advance warnings, though Waze dissemination relies on voluntary platform integration.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.ghsa.org/sites/default/files/2025-03/Pedestrian%20Traffic%20Fatalities%20by%20State%20-%202021%20Preliminary%20Data%20%28January-December%29.pdf",
@@ -3765,18 +3741,17 @@
       "article_title": "District of Columbia Plan for Electric Vehicle Infrastructure Deployment",
       "publisher": "FHWA: Federal Highway Administration",
       "source_and_jurisdiction": "FHWA: Federal Highway Administration (Washington, DC)",
-      "legal_relationship": "Potentially Associated",
-      "instrument_id": "FP-0015",
-      "law_db_id": "FP-0015",
+      "legal_relationship": "Unaddressed Gap",
+      "instrument_id": "LEGAL-VOID",
+      "law_db_id": "",
       "context_law_db_id": "DC-0005",
       "secondary_law_db_ids": [
-        "FP-0113",
         "DC-0010"
       ],
-      "instrument_name": "23 U.S.C. § 151 — National EV Charging Corridors & Open Station-Data Publication (DC NEVI Plan)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "instrument_name": "No verified current law of this subclass in Federal (previously linked 23 U.S.C. § 151, removed in the 2026-12 law review)",
+      "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "DDOT's federally approved EV Infrastructure Deployment Plan schedules the free release of public charging-station data to third parties including Google and Waze, directly advancing federal alternative-fuel corridor information policies (23 U.S.C. § 151) alongside DDOT's public-right-of-way information publication mandate (D.C. Code § 50-1951.04). This represents vendor-neutral open-data publication rather than a binding directive governing how apps rank or route to chargers.",
-      "verification_status": "Verified against current_law_database & primary policy document",
+      "verification_status": "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement",
       "url": "https://policycommons.net/artifacts/57194942/district-of-columbia-plan-for-electric-vehicle-infrastructure-deployment/58093162/view/?search=Waze",
       "pdf": "",
       "publication_year": "2022",
@@ -3796,7 +3771,7 @@
       "relevance_to_ca_ab2015": "Shows for AB 2015 how federal infrastructure programs (NEVI) incentivize standardized open APIs for navigation apps as an alternative to bespoke, non-transparent bilateral MOUs.",
       "factual_summary": "[District of Columbia Plan for Electric Vehicle Infrastructure Deployment] Plan free release of charging-station data to third parties including Google and Waze.",
       "is_california": "false",
-      "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)"
+      "legal_gap_theme": "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control"
     },
     {
       "corpus": "policy",
@@ -3817,8 +3792,7 @@
       "law_db_id": "SP-1064",
       "context_law_db_id": "SP-1064",
       "secondary_law_db_ids": [
-        "SP-1070",
-        "SP-1097"
+        "SP-1070"
       ],
       "instrument_name": "Michigan Highway Closure & County Traffic Control Authority (Mich. Comp. Laws §§ 247.291, 257.609)",
       "governance_layer": "Tier 2: Indirect Traffic Controls",
@@ -3868,7 +3842,7 @@
         "FP-0019"
       ],
       "instrument_name": "Kentucky State-Maintained Highway Traffic Regulation Authority (KRS § 189.231)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The Kentucky Transportation Cabinet (KYTC) publishes Waze-sourced incident reports on Kentucky's official 511 web and mobile traveler-information channels under its state highway operations and traffic-regulation authority (KRS § 189.231). While KYTC controls what appears on state 511 channels, Kentucky law confers no reciprocal authority over Waze's routing weights or continued feed availability.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://rosap.ntl.bts.gov/view/dot/31979/dot_31979_DS1.pdf",
@@ -3915,7 +3889,7 @@
         "FP-0019"
       ],
       "instrument_name": "Arizona Local Traffic Control & Parking Regulation Authority (A.R.S. §§ 28-643, 28-874)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Scottsdale's proposed Old Town smart parking pilot—potentially integrating navigation-app parking assistance—rests on municipal authority to manage local traffic control and parking under A.R.S. §§ 28-643 and 28-874. However, Arizona statutes do not require third-party navigation apps to display municipal curb-availability feeds or steer cruising vehicles to designated Old Town lots.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/performance-management/smart-city/scottsdale-smart-city-strategic-roadmap.pdf?sfvrsn=40335d78_1",
@@ -4000,18 +3974,18 @@
       "article_title": "A New Way to Go: The Transportation Apps and Vehicle-Sharing Tools that Are Giving More Americans the Freedom to Drive …",
       "publisher": "TPIN: The Public Interest Network",
       "source_and_jurisdiction": "TPIN: The Public Interest Network (Portland, OR)",
-      "legal_relationship": "Potentially Associated",
-      "instrument_id": "SP-1889",
-      "law_db_id": "SP-1889",
-      "context_law_db_id": "SP-1889",
+      "legal_relationship": "Unaddressed Gap",
+      "instrument_id": "LEGAL-VOID",
+      "law_db_id": "",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "SP-1836",
         "FP-0019"
       ],
-      "instrument_name": "Oregon Public Transportation Development Program Authority (ORS 184.730)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "instrument_name": "No verified current law of this subclass in Oregon (previously linked ORS 184.730, removed in the 2026-12 law review)",
+      "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "TriMet's deployment of an open-source multimodal trip planner in the Portland region operates as an agency-side public transit and traveler-information initiative consistent with Oregon's public transportation development framework (ORS 184.730) and multimodal planning rules (OAR 660-012-0810). Offering a public open-source planner improves multimodal transparency without regulating commercial routing apps.",
-      "verification_status": "Verified against current_law_database & primary policy document",
+      "verification_status": "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement",
       "url": "https://policycommons.net/artifacts/57268594/a-new-way-to-go/58166812/view/?search=TriMet",
       "pdf": "",
       "publication_year": "2013",
@@ -4031,7 +4005,7 @@
       "relevance_to_ca_ab2015": "Offers California AB 2015 a public-option benchmark showing how regional transit agencies can deploy open-source multimodal routing tools while leaving private navigation app algorithms unaddressed.",
       "factual_summary": "[A New Way to Go: The Transportation Apps and Vehicle-Sharing Tools that Are Giving More Americans the Freedom to Drive …] TriMet made an open-source multimodal trip planner available, as reported in the 2013 PIRG report.",
       "is_california": "false",
-      "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)"
+      "legal_gap_theme": "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control"
     },
     {
       "corpus": "policy",
@@ -4099,8 +4073,7 @@
       "law_db_id": "",
       "context_law_db_id": "FP-0019",
       "secondary_law_db_ids": [
-        "FP-0004",
-        "FP-0046"
+        "FP-0004"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
@@ -4146,7 +4119,6 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0011",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0019"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
@@ -4191,7 +4163,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "CA-0011",
         "CA-0019"
@@ -4240,11 +4212,10 @@
       "law_db_id": "SP-1154",
       "context_law_db_id": "SP-1154",
       "secondary_law_db_ids": [
-        "SP-1140",
         "FP-0087"
       ],
       "instrument_name": "Minnesota Traffic Control Device & MnDOT Data Authority (Minn. Stat. §§ 169.06, 13.72)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "MnDOT's pilot integrating real-time lane-closure messages from connected maintenance arrow boards into state 511 traveler-information notices operates squarely within Minnesota's traffic-control device (Minn. Stat. § 169.06), MnDOT data (Minn. Stat. § 13.72), and federal work-zone management (23 CFR § 630.1106) authorities. Publishing authoritative state 511 lane-closure feeds improves data quality without binding private navigation apps.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://ops.fhwa.dot.gov/publications/fhwahop19050/index.htm",
@@ -4291,7 +4262,7 @@
         "FP-0019"
       ],
       "instrument_name": "Tennessee Controlled-Access Highway & Traffic Control Authority (Tenn. Code Ann. § 54-16-101 et seq.)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The proposal that TDOT use real-time Waze reports to disseminate incidents, stop-and-go congestion, and work-zone alerts falls within TDOT's highway operations and traveler-information role alongside Tenn. Code Ann. § 54-16-101 et seq. and state MUTCD rules (1680-03-01-.02). While TDOT may broadcast alerts on state channels, sourcing Waze data still relies on voluntary platform sharing.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://rosap.ntl.bts.gov/view/dot/66932/dot_66932_DS1.pdf",
@@ -4332,7 +4303,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "MOU-WAZE-CC",
       "law_db_id": "",
-      "context_law_db_id": "TN-0064",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "TN-0001",
         "TN-0017"
@@ -4381,7 +4352,6 @@
       "law_db_id": "",
       "context_law_db_id": "SP-0357",
       "secondary_law_db_ids": [
-        "SP-0404",
         "FP-0019"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -4569,7 +4539,6 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0020",
       "secondary_law_db_ids": [
-        "CA-0001",
         "FP-0019"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -4663,7 +4632,6 @@
       "law_db_id": "",
       "context_law_db_id": "SP-0939",
       "secondary_law_db_ids": [
-        "SB-0069",
         "FP-0019"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -4755,7 +4723,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "MOU-WAZE-CC",
       "law_db_id": "",
-      "context_law_db_id": "SP-2432",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "SP-2428",
         "FP-0019"
@@ -4849,7 +4817,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "MOU-WAZE-CC",
       "law_db_id": "",
-      "context_law_db_id": "SP-0481",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "SP-0472",
         "FP-0019"
@@ -4897,10 +4865,7 @@
       "instrument_id": "MOU-WAZE-CC",
       "law_db_id": "",
       "context_law_db_id": "SP-1308",
-      "secondary_law_db_ids": [
-        "SP-1320",
-        "FP-0095"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "North Carolina DOT shared roadway and emergency-management GIS dashboard data with Google and Waze to surface closures during emergencies, relying on voluntary platform ingestion rather than statutory mandate. While N.C. Gen. Stat. § 166A-19.31 requires local emergency road closures to be reported to NCDOT and § 136-18 grants broad highway management powers, private navigation apps remain legally free to decide when and how to ingest those feeds.",
@@ -4943,7 +4908,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "MOU-WAZE-CC",
       "law_db_id": "",
-      "context_law_db_id": "SP-2084",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "SP-2071",
         "FP-0019"
@@ -5039,9 +5004,7 @@
       "instrument_id": "CA-0009",
       "law_db_id": "CA-0009",
       "context_law_db_id": "CA-0014",
-      "secondary_law_db_ids": [
-        "CA-0001"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Cal. Gov. Code § 65302(b) & AB 1358 — General Plan Circulation Element and Complete Streets Act",
       "governance_layer": "Tier 2: Indirect Traffic Controls",
       "key_takeaway_and_relevance": "Redwood City's 2017 draft transportation plan flags routing-app cut-through traffic and proposes neighborhood traffic calming under California's general plan circulation-element framework (Cal. Gov. Code § 65302(b)) and CEQA VMT review (Cal. Pub. Res. Code § 21099). Because the plan proposes future traffic-calming studies rather than enacting specific CVC barriers or binding platform rules, it remains an indirect planning measure.",
@@ -5225,11 +5188,9 @@
       "instrument_id": "CA-0014",
       "law_db_id": "CA-0014",
       "context_law_db_id": "CA-0009",
-      "secondary_law_db_ids": [
-        "CA-0001"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Cal. Pub. Res. Code § 21099 (SB 743) — CEQA Transportation Impact & Local Mobility Analysis",
-      "governance_layer": "Tier 3: Connected Legal Frameworks",
+      "governance_layer": "Tier 2: Indirect Traffic Controls",
       "key_takeaway_and_relevance": "Pasadena DOT's proposed Local Mobility Analysis update adds neighborhood intrusion and app-directed cut-through analysis to development review, operating within California's post-SB 743 CEQA transportation impact framework (Cal. Pub. Res. Code § 21099) and general plan authority (Cal. Gov. Code § 65302(b)). This equips city planners to require project-level mitigation for diverted traffic without claiming legal authority over navigation apps.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.cityofpasadena.net/commissions/wp-content/uploads/sites/31/2021-12-08-Planning-Commission-4.-Transportation-Impact-Study-Guidelines-Update.pdf#page=5",
@@ -5267,17 +5228,17 @@
       "article_title": "Clean Freight Corridors Implementation Considerations",
       "publisher": "NYMTC: New York Metropolitan Transportation Council",
       "source_and_jurisdiction": "NYMTC: New York Metropolitan Transportation Council (New York City, NY)",
-      "legal_relationship": "Potentially Associated",
-      "instrument_id": "FP-0015",
-      "law_db_id": "FP-0015",
+      "legal_relationship": "Unaddressed Gap",
+      "instrument_id": "LEGAL-VOID",
+      "law_db_id": "",
       "context_law_db_id": "SP-1661",
       "secondary_law_db_ids": [
         "SP-1689"
       ],
-      "instrument_name": "23 U.S.C. § 151 — National Alternative-Fuel Corridors & Regional Freight Planning",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "instrument_name": "No verified current law of this subclass in Federal (previously linked 23 U.S.C. § 151, removed in the 2026-12 law review)",
+      "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "NYMTC's regional clean-freight study proposes exploring navigation-app integration to guide truckers toward clean-fuel stations, aligning with federal alternative-fuel corridor designation and traveler-information authority under 23 U.S.C. § 151 and NYSDOT planning powers under N.Y. Transp. Law § 14. While agencies can publish clean-fuel station location data for voluntary ingestion, federal and New York statutes impose no duty on private apps to prioritize clean-freight routing.",
-      "verification_status": "Verified against current_law_database & primary policy document",
+      "verification_status": "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement",
       "url": "https://www.nymtc.org/sites/default/files/rfp/Task%205D%20Tech%20Memo.pdf",
       "pdf": "",
       "publication_year": "2022",
@@ -5297,7 +5258,7 @@
       "relevance_to_ca_ab2015": "Informs AB 2015's consideration of positive incentive/facility-data integration (such as clean-fuel freight stations) alongside restrictive local-street routing policies.",
       "factual_summary": "[Clean Freight Corridors Implementation Considerations] The regional planning study proposed exploring integration with navigation apps to direct truck drivers to appropriate clean-fuel stations.",
       "is_california": "false",
-      "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)"
+      "legal_gap_theme": "Theme 6: Commercial Freight Routing & FAAAA Preemption"
     },
     {
       "corpus": "policy",
@@ -5318,7 +5279,6 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0009",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0014"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
@@ -5364,10 +5324,7 @@
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
       "context_law_db_id": "CA-0014",
-      "secondary_law_db_ids": [
-        "CA-0001",
-        "FP-0095"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "Santa Clarita's Wiley Canyon wildfire evacuation plan directs evacuees to follow official authorities and avoid app routing that could lead toward wildfire, reflecting an unaddressed statutory and liability gap. Neither CEQA development-review mitigation nor California traffic statutes require navigation platforms to ingest live evacuation-zone closures or accept tort responsibility for hazardous wildfire detours.",
@@ -5410,7 +5367,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "CA-0009",
         "CA-0014"
@@ -5462,7 +5419,7 @@
         "SP-1001"
       ],
       "instrument_name": "Md. Code, Transportation § 25-102 — Local Authority Traffic Regulation & One-Way Designation",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Baltimore DOT presented one-way street restrictions as an option to manage diversion during the Harford Road bridge replacement. Under Md. Code, Transportation § 25-102(a)(4), local authorities possess express statutory authority in the reasonable exercise of police power to designate one-way highways and post conforming directional signage under §§ 21-308 and 25-106.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/31697395/harford-road-bridge-replacement/32597209/view/",
@@ -5554,7 +5511,7 @@
         "SP-1001"
       ],
       "instrument_name": "Md. Code, Transportation § 25-102 — Local Authority Turn & Traffic Control Restrictions",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Baltimore DOT presented time-specific turn restrictions to curb neighborhood diversion during the Harford Road bridge replacement. Md. Code, Transportation § 25-102 and § 25-106 authorize local authorities to regulate traffic and place conforming control devices, while § 21-202(b) requires drivers to obey posted turn prohibitions.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/31697395/harford-road-bridge-replacement/32597209/view/",
@@ -5643,7 +5600,6 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0019",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0023"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
@@ -5738,7 +5694,6 @@
       "law_db_id": "CA-0009",
       "context_law_db_id": "CA-0009",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0014"
       ],
       "instrument_name": "General Plan Circulation Element & Complete Streets Act — Cal. Gov. Code § 65302(b) (AB 1358)",
@@ -5927,8 +5882,7 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0023",
       "secondary_law_db_ids": [
-        "CA-0006",
-        "CA-0001"
+        "CA-0006"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
@@ -5978,7 +5932,7 @@
         "FP-0099"
       ],
       "instrument_name": "Washington Model Traffic Ordinance — Traffic Engineer Authority (WAC 308-330-265)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue installed right-turn-only signage at SE 16th Street and 108th Avenue SE under its 2018 traffic mitigation pilot, directly exercising municipal traffic-engineer authority under WAC 308-330-265 and creating binding driver compliance duties under RCW 46.61.050. Because the turn prohibition is an official MUTCD-compliant traffic control device (RCW 47.36.030; 23 CFR § 655.601), it operates immediately on motorists regardless of whether routing apps update turn penalties.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/10802364/from/11680119/view/?search=Waze",
@@ -6068,7 +6022,6 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0023",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0020"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
@@ -6110,17 +6063,17 @@
       "article_title": "Los Gatos Transportation & Parking Commission Agenda - August 13, 2015",
       "publisher": "Town of Los Gatos, California",
       "source_and_jurisdiction": "Town of Los Gatos, California (Los Gatos, CA)",
-      "legal_relationship": "Potentially Associated",
-      "instrument_id": "CA-0001",
-      "law_db_id": "CA-0001",
+      "legal_relationship": "Unaddressed Gap",
+      "instrument_id": "LEGAL-VOID",
+      "law_db_id": "",
       "context_law_db_id": "CA-0023",
       "secondary_law_db_ids": [
         "CA-0009"
       ],
-      "instrument_name": "California AB 2015 — Third-Party Routing App Study and Report (Cal. Stats. 2026, Ch. 207; Sts. & Hy. Code § 155.8)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "instrument_name": "No verified current law of this subclass in California (previously linked Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8, removed in the 2026-12 law review)",
+      "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "In August 2015, the Los Gatos Transportation & Parking Commission placed an examination of Waze's Highway 17 cut-through directions on its public agenda under local traffic-monitoring authority (Cal. Veh. Code § 21100; Gov. Code § 65302(b)). This municipal diagnostic inquiry directly anticipates the state-level routing-impact study framework later codified by California AB 2015 (Cal. Sts. & Hy. Code § 155.8), while imposing no direct obligation on Waze.",
-      "verification_status": "Verified against current_law_database & primary policy document",
+      "verification_status": "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement",
       "url": "https://www.losgatosca.gov/AgendaCenter/ViewFile/Agenda/08132015-533",
       "pdf": "",
       "publication_year": "2015",
@@ -6140,7 +6093,7 @@
       "relevance_to_ca_ab2015": "Demonstrates longstanding local demand for the exact state-local empirical evaluation of highway-to-local-street app diversion now mandated by AB 2015 (Cal. Sts. & Hy. Code § 155.8).",
       "factual_summary": "[Los Gatos Transportation & Parking Commission Agenda - August 13, 2015] The Los Gatos commission put examination of Waze's directions on its agenda as part of the Highway 17 cut-through discussion.",
       "is_california": "true",
-      "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)"
+      "legal_gap_theme": "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control"
     },
     {
       "corpus": "policy",
@@ -6305,7 +6258,7 @@
         "FP-0103"
       ],
       "instrument_name": "Massachusetts Traffic Signs and Signal Systems Statute — Mass. Gen. Laws ch. 85, sec. 2",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Boston's Go Boston 2030 plan proposes coordinating municipal traffic signals using third-party feeds such as Waze alongside live traffic cameras. Traffic signal timing and mechanical signal systems are directly governed by Mass. Gen. Laws ch. 85, sec. 2 and federal MUTCD standards (23 CFR § 655.601), allowing Boston to adjust arterial signal capacity dynamically in response to real-time congestion without regulating Waze itself.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.boston.gov/sites/default/files/document-file-03-2017/go_boston_2030_-_full_report_to_view.pdf",
@@ -6587,7 +6540,7 @@
         "FP-0004"
       ],
       "instrument_name": "Federal Highway Research and Technology Development and Deployment — 23 U.S.C. § 503",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Under USDOT's ITS4US deployment program (23 U.S.C. § 503) and Georgia multimodal planning goals (Ga. Comp. R. & Regs. r. 110-12-6-.04), the Atlanta Regional Commission's ATL RIDES project proposed applying accessibility-specific impedance values to pedestrian network links for personalized routing. Because this governs a public agency's own multimodal trip planner rather than private consumer navigation apps, it exercises federal-local ITS deployment authority without binding third-party platforms.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://rosap.ntl.bts.gov/view/dot/60126/dot_60126_DS1.pdf",
@@ -6677,7 +6630,6 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0020",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0023"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -6724,8 +6676,7 @@
       "law_db_id": "CA-0022",
       "context_law_db_id": "CA-0023",
       "secondary_law_db_ids": [
-        "CA-0003",
-        "CA-0001"
+        "CA-0003"
       ],
       "instrument_name": "Turn and Through-Traffic Restrictions (Cal. Veh. Code §§ 22101, 22113)",
       "governance_layer": "Tier 2: Indirect Traffic Controls",
@@ -6817,11 +6768,10 @@
       "law_db_id": "SP-2021",
       "context_law_db_id": "SP-1972",
       "secondary_law_db_ids": [
-        "SP-1990",
-        "FP-0095"
+        "SP-1990"
       ],
       "instrument_name": "PennDOT & Local Highway Authority (75 Pa.C.S. § 6109) and Street Closings/Detours (73 Pa.C.S. § 5511)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Following documented emergency misrouting caused by stale roadway data, Pennsylvania and its county partners exchanged authoritative GIS roadway updates for local and NG911 dispatch use under state and local highway-operations authority (75 Pa.C.S. § 6109; 73 Pa.C.S. § 5511). While this intergovernmental exchange strengthens authoritative public-safety mapping, it does not legally compel commercial consumer navigation apps to synchronize with county GIS updates.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/programs/information-technology/documents/geoboard_2025annualreport.pdf#page=9",
@@ -6867,7 +6817,7 @@
         "FP-0019"
       ],
       "instrument_name": "Parking Pricing & Highway Device Agreements (Va. Code Ann. § 33.2-321) & Parking Facility Applicability (Va. Code Ann. § 46.2-101)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Arlington County's proposed ordinance amendment distributing real-time parking prices and availability via a public API for third-party trip planners leverages local parking-pricing and highway-device authority (Va. Code Ann. §§ 33.2-321, 46.2-101). By publishing open, vendor-neutral curb-pricing data rather than contracting exclusively with one app, the county informs trip planners without legally compelling their routing weights.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/transportation/documents/parkingmeter_performanceparking_-ordinance-rta-board-report-final-published.pdf",
@@ -6910,7 +6860,6 @@
       "law_db_id": "",
       "context_law_db_id": "SP-0939",
       "secondary_law_db_ids": [
-        "SB-0069",
         "SP-0946"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -7002,12 +6951,12 @@
       "legal_relationship": "Potentially Associated",
       "instrument_id": "FP-0019",
       "law_db_id": "FP-0019",
-      "context_law_db_id": "SP-2432",
+      "context_law_db_id": "FP-0019",
       "secondary_law_db_ids": [
         "FP-0115"
       ],
       "instrument_name": "Federal Transportation Research and Technology Deployment (23 U.S.C. § 503) & Vermont Agency of Transportation Duties (19 V.S.A. § 10)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Google Maps' deployment of Continuous Stops support for Vermont fixed-route flag-stop transit itineraries builds on public-agency GTFS-Flex open-data publication supported by federal transit-innovation and state DOT duties (23 U.S.C. § 503; 19 V.S.A. § 10). However, neither Vermont nor federal law mandates that private itinerary platforms support GTFS-Flex extensions, leaving rural flag-stop visibility dependent on platform product decisions.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/26766024/gtfs-flex/27665899/view/",
@@ -7189,10 +7138,9 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
-        "CA-0011",
-        "FP-0095"
+        "CA-0011"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
@@ -7236,7 +7184,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "CA-0020",
         "CA-0023"
@@ -7289,7 +7237,7 @@
         "FB-0007"
       ],
       "instrument_name": "South Dakota Standard Traffic Control Devices (S.D. Codified Laws § 31-28-5) & Tribal Transportation Facility Restrictions (25 CFR § 170.114)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "South Dakota's workflow enabling authorized county and tribal staff to enter road closures and no-travel advisories directly into SD511 operationalizes state traffic-control and tribal transportation facility governance (S.D. Codified Laws § 31-28-5; 25 CFR § 170.114) into an authoritative public traveler-information feed. While SD511 supplies canonical closure data for third-party ingestion, it does not legally bind private routing apps to honor county or tribal advisories.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/27785624/tribal-transportation-program-ttp-bipartisan-infrastructure-law-bil-overview/28685477/view/",
@@ -7335,7 +7283,7 @@
         "SP-2234"
       ],
       "instrument_name": "Texas Traffic Control Devices Authority (Tex. Transportation Code § 224.1543) & Federal ITS Deployment (23 U.S.C. § 503)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The DFW Airport mobility roadmap's recommendation to build an airport data portal and information-release standards for coordinating with Google and other navigation providers reflects agency-side traffic and ITS data governance (Tex. Transportation Code § 224.1543; 23 U.S.C. § 503). It establishes structured authoritative data publication rather than asserting statutory power to dictate third-party routing logic.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.nlr.gov/docs/fy23osti/82470.pdf",
@@ -7376,12 +7324,12 @@
       "legal_relationship": "Potentially Associated",
       "instrument_id": "FP-0019",
       "law_db_id": "FP-0019",
-      "context_law_db_id": "TN-0064",
+      "context_law_db_id": "FP-0019",
       "secondary_law_db_ids": [
         "FP-0115"
       ],
       "instrument_name": "Federal Transportation Technology Deployment (23 U.S.C. § 503) & Public Transportation Definitions (23 CFR § 810.4)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Jackson City Council's agenda item to consider a Trillium bid to implement Google Maps transit integration represents municipal procurement of vendor-assisted GTFS feed publication within the federal transit-technology framework (23 U.S.C. § 503; 23 CFR § 810.4). The city contracts for standardized transit-data publishing without possessing legal authority to mandate Google Maps' routing presentation.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/51486047/jackson-city-council-meeting-agenda/52384700/view/",
@@ -7422,7 +7370,7 @@
       "legal_relationship": "Potentially Associated",
       "instrument_id": "CA-0009",
       "law_db_id": "CA-0009",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "CA-0009",
       "secondary_law_db_ids": [
         "CA-0014",
         "CA-0024"
@@ -7470,11 +7418,9 @@
       "instrument_id": "SP-0939",
       "law_db_id": "SP-0939",
       "context_law_db_id": "SP-0946",
-      "secondary_law_db_ids": [
-        "SB-0069"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Traffic Signs and Regulations (Mass. Gen. Laws ch. 85, § 2) & Special Vehicle Regulations (Mass. Gen. Laws ch. 90, § 18)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "A Boston City Councilor's proposal for East Fens traffic calming and a Boston Transportation Department site walk in response to Waze-driven cut-through traffic invokes municipal roadway-engineering and traffic-regulation powers (Mass. Gen. Laws ch. 85, § 2; ch. 90, § 18). Physical traffic calming slows cut-through speeds locally without asserting direct legal authority over Waze's routing algorithm (a gap later addressed in proposed bill HD 4949).",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.boston.gov/sites/default/files/file/2021/05/5.14%20FY22%20WS%20BTD%20PWD%20Question%20List%20FINAL.docx_.pdf",
@@ -7517,7 +7463,6 @@
       "law_db_id": "",
       "context_law_db_id": "SP-0939",
       "secondary_law_db_ids": [
-        "SB-0069",
         "FP-0019"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -7656,11 +7601,10 @@
       "law_db_id": "SP-0939",
       "context_law_db_id": "FP-0103",
       "secondary_law_db_ids": [
-        "FP-0005",
-        "SP-0935"
+        "FP-0005"
       ],
       "instrument_name": "Mass. Gen. Laws ch. 85, § 2 — Traffic Signs, Signal Systems, and Control Devices Authority",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Boston Traffic Management Center's retiming of intersection traffic signals—using Waze congestion telemetry to diagnose bottlenecks and evaluate post-timing jam reductions—is a direct exercise of municipal traffic-signal control governed by Mass. Gen. Laws ch. 85, § 2 and federal MUTCD/signalization standards (23 CFR § 655.607). While Waze data informs signal engineering, the legal control resides entirely in the city's signal timing rather than any mandate on Waze.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.transportation.gov/sites/dot.gov/files/docs/MA%20Boston.pdf#page=28",
@@ -7701,7 +7645,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "CA-0011",
         "CA-0019"
@@ -7748,7 +7692,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "CA-0011",
         "CA-0019"
@@ -7795,7 +7739,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "CA-0011",
         "CA-0019"
@@ -7842,7 +7786,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "CA-0011",
         "CA-0019"
@@ -7937,9 +7881,7 @@
       "instrument_id": "CA-0012",
       "law_db_id": "CA-0012",
       "context_law_db_id": "CA-0023",
-      "secondary_law_db_ids": [
-        "CA-0001"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Cal. Veh. Code §§ 22358, 22358.6–22358.8 (AB 43) — Speed Limit Setting & Enforcement Authority",
       "governance_layer": "Tier 2: Indirect Traffic Controls",
       "key_takeaway_and_relevance": "San Mateo's Baywood Neighborhood plan proposing targeted police speed enforcement and radar monitoring near Aragon High School operates directly under California's local speed-zone and traffic-enforcement framework (Cal. Veh. Code §§ 22358 and 21100). Because San Mateo is outside the six-city AB 645 automated speed-camera pilot (CA-0007), enforcement relies on officer-operated radar subject to engineering and traffic survey requirements.",
@@ -7987,7 +7929,7 @@
         "FP-0019"
       ],
       "instrument_name": "N.Y. Transp. Law § 14 — NYSDOT Comprehensive Corridor Planning and Operations Authority",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The New York State Assembly's 2021 I-684/I-84 Hudson Valley corridor study recommends real-time traveler information systems to curb freeway-to-local-road diversion under state transportation planning and traffic-device powers (N.Y. Transp. Law § 14; N.Y. Veh. & Traf. Law § 153). As an agency-side traveler-information strategy, it encourages voluntary driver compliance on arterial/interstate corridors without mandating third-party app routing changes.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/58814451/interstate-684-i-684-interstate-84-i-84-transportation-corridor-study-findings-report/59712581/view/?search=diversion",
@@ -8030,7 +7972,6 @@
       "law_db_id": "",
       "context_law_db_id": "TN-0017",
       "secondary_law_db_ids": [
-        "TN-0064",
         "FP-0019"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -8080,7 +8021,7 @@
         "SP-2545"
       ],
       "instrument_name": "Wash. Rev. Code § 46.61.050 — Obedience to Official Traffic Control Devices",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue's documented local-access-only signage operates under Washington's statutory duty requiring drivers to obey official traffic control devices (RCW 46.61.050) and uniform MUTCD sign standards (WAC 468-95-010; RCW 47.36.030). However, because Washington statutes bind road users rather than software platforms, GPS services continued routing cut-through traffic onto the neighborhood streets despite the posted signs.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/10444919/may-11-neighborhood-traffic-mitigation-committee-meeting-1/11349964/view/",
@@ -8126,7 +8067,7 @@
         "FP-0014"
       ],
       "instrument_name": "Fla. Stat. § 316.008 — Municipal Police Power over Street Traffic & Physical Calming",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Fort Lauderdale's FY 2022 capital design specifying raised intersections along Riverland Road to counter GPS-era cut-through traffic rests squarely on municipal street-regulation police power under Fla. Stat. § 316.008 and MUTCD pavement-marking/signage rules (Fla. Admin. Code r. 14-15.010). Vertical traffic calming reduces physical travel speeds on local streets so shortest-time navigation algorithms naturally de-prioritize the corridor without platform regulation.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://fortlauderdale-redesign.prod.govaccess.org/home/showpublisheddocument/90097/638851449325400000#page=63",
@@ -8265,7 +8206,7 @@
         "SP-2498"
       ],
       "instrument_name": "Wash. Admin. Code § 468-95-010 — Adoption of FHWA MUTCD (11th Edition)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue's planned deployment of radar speed feedback signs in the Woodridge commuter cut-through project is a behavioral traveler-information intervention governed by Washington's MUTCD standards (WAC 468-95-010), local speed-limit authority (RCW 46.61.415), and municipal traffic-engineer oversight (WAC 308-330-260). Feedback signs target driver speed compliance directly without regulating navigation-app routing weights.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-TC1Presentation.pdf",
@@ -8312,7 +8253,7 @@
         "SP-2540"
       ],
       "instrument_name": "Wash. Rev. Code § 47.36.030 — Uniform Traffic Control Device & Sign Specifications",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue's forthcoming residential-area warning signs in the Woodridge cut-through project fall under Washington's uniform traffic-control sign standards (RCW 47.36.030; WAC 468-95-010) administered by the city traffic engineer (WAC 308-330-260). Informational residential-area signage cues drivers to neighborhood context but exerts no legal compulsion over third-party GPS routing algorithms.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-TC1Presentation.pdf",
@@ -8355,7 +8296,6 @@
       "law_db_id": "",
       "context_law_db_id": "FP-0019",
       "secondary_law_db_ids": [
-        "TN-0064",
         "SP-2559"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -8397,17 +8337,17 @@
       "article_title": "A Consortium Approach to Transit Data Interoperability",
       "publisher": "RMI: Rocky Mountain Institute",
       "source_and_jurisdiction": "RMI: Rocky Mountain Institute (Portland, OR)",
-      "legal_relationship": "Potentially Associated",
-      "instrument_id": "SP-1889",
-      "law_db_id": "SP-1889",
+      "legal_relationship": "Unaddressed Gap",
+      "instrument_id": "LEGAL-VOID",
+      "law_db_id": "",
       "context_law_db_id": "FP-0019",
       "secondary_law_db_ids": [
         "FP-0115"
       ],
-      "instrument_name": "Or. Rev. Stat. § 184.730 — Public Transportation Development Program Authority",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "instrument_name": "No verified current law of this subclass in Oregon (previously linked ORS 184.730, removed in the 2026-12 law review)",
+      "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "TriMet and Google's 2006 creation of GTFS in Portland established an authoritative, vendor-neutral open-data transit schedule specification under Oregon's public-transportation operations framework (ORS 184.730) and federal surface-transportation technology policy (23 U.S.C. § 503). Publishing standardized agency GTFS feeds enables multimodal route planners to ingest fixed-route transit options voluntarily without asserting regulatory compulsion over private app algorithms.",
-      "verification_status": "Verified against current_law_database & primary policy document",
+      "verification_status": "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement",
       "url": "https://rmi.org/app/uploads/2017/03/consortium_approach_to_ITD_report2016.pdf#page=9",
       "pdf": "",
       "publication_year": "2006",
@@ -8427,7 +8367,7 @@
       "relevance_to_ca_ab2015": "Offers the foundational open-data standardization lesson for AB 2015: publishing canonical, vendor-neutral geospatial feeds (analogous to GTFS for Slow Streets and closures) maximizes multi-app interoperability.",
       "factual_summary": "[A Consortium Approach to Transit Data Interoperability] Google and TriMet established GTFS to allow fixed-route public transit information to be imported into route planners such as Google Maps.",
       "is_california": "false",
-      "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)"
+      "legal_gap_theme": "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control"
     },
     {
       "corpus": "policy",
@@ -8451,7 +8391,7 @@
         "FP-0011"
       ],
       "instrument_name": "23 U.S.C. § 503 — Surface Transportation Research and Technology Deployment Authority",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Madison Metro Transit's 2011 public release of bus schedule and stop data for integration into Google Maps trip planning exemplifies agency-side open-data publication consistent with federal transportation technology deployment (23 U.S.C. § 503) and local traffic-information duties (Wis. Stat. § 349.065). Making official transit feeds publicly accessible promotes mode shift without imposing binding algorithmic obligations on Google Maps.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.cityofmadison.com/metro/documents/annual-reports/2011.pdf#page=4",
@@ -8497,7 +8437,7 @@
         "FP-0004"
       ],
       "instrument_name": "Michigan Vehicle Code — Local Authority Traffic Regulation and Signage (Mich. Comp. Laws § 257.606)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Under Mich. Comp. Laws §§ 257.606 and 257.610, Ann Arbor exercises municipal street-management and traveler-information authority to publish an official four-entrance park access guide correcting unreliable third-party app directions to Veterans Memorial Park. Because the guide relies on public-facing informational wayfinding rather than a statutory routing-data mandate, third-party apps remain free to misroute park visitors until map databases are voluntarily updated.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.a2gov.org/media/35gd0psx/vetsparkingguide.pdf#page=1",
@@ -8535,17 +8475,17 @@
       "article_title": "Meridian Parks and Recreation Master Plan: Executive Summary",
       "publisher": "City of Meridian, Idaho",
       "source_and_jurisdiction": "City of Meridian, Idaho (Meridian, ID)",
-      "legal_relationship": "Potentially Associated",
-      "instrument_id": "SP-0524",
-      "law_db_id": "SP-0524",
-      "context_law_db_id": "SP-0524",
+      "legal_relationship": "Unaddressed Gap",
+      "instrument_id": "LEGAL-VOID",
+      "law_db_id": "",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "FP-0004"
       ],
-      "instrument_name": "Idaho Municipal Ordinance Authority (Idaho Code § 50-901)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "instrument_name": "No verified current law of this subclass in Idaho (previously linked Idaho Code § 50-901, removed in the 2026-12 law review)",
+      "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "Meridian's Parks and Recreation Master Plan proposes a short-term municipal wayfinding app initiative—identifying AllTrails as a potential partner—under general municipal planning and ordinance authority (Idaho Code § 50-901). Any integration with AllTrails remains purely contractual and voluntary because Idaho statutes impose no obligation on private trail or routing platforms to ingest or prioritize city-curated pathway feeds.",
-      "verification_status": "Verified against current_law_database & primary policy document",
+      "verification_status": "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement",
       "url": "https://t.meridiancity.org/media/gopgwwfh/meridian-parks-and-recreation-master-plan-2023-update.pdf",
       "pdf": "",
       "publication_year": "2023",
@@ -8565,7 +8505,7 @@
       "relevance_to_ca_ab2015": "Illustrates for AB 2015 how local agencies proactively partner with specialized wayfinding apps (e.g., for non-motorized pathways) rather than relying on general vehicular routing algorithms.",
       "factual_summary": "[Meridian Parks and Recreation Master Plan: Executive Summary] Meridian proposed adding a park and pathway wayfinding app and identified AllTrails as a potential partner.",
       "is_california": "false",
-      "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)"
+      "legal_gap_theme": "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control"
     },
     {
       "corpus": "policy",
@@ -8584,12 +8524,12 @@
       "legal_relationship": "Potentially Associated",
       "instrument_id": "FP-0054",
       "law_db_id": "FP-0054",
-      "context_law_db_id": "FP-0053",
+      "context_law_db_id": "FP-0054",
       "secondary_law_db_ids": [
         "FP-0019"
       ],
       "instrument_name": "Federal Highway-Rail Grade Crossing Safety Technology Authority (49 U.S.C. § 20161)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "USDOT/FTA's exploratory report documents Waze deploying driver proximity warnings near freight and passenger rail grade crossings alongside federal authority to foster new crossing-warning technologies (49 U.S.C. § 20161) and transportation technology research (23 U.S.C. § 503). While aligned with federal grade-crossing safety goals, Waze's in-app alerts are platform-initiated rather than compelled by federal railroad-crossing regulations.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.transit.dot.gov/sites/fta.dot.gov/files/2022-05/FTA-Report-No-0216.pdf",
@@ -8635,7 +8575,7 @@
         "SP-2545"
       ],
       "instrument_name": "Washington Obedience to Official Traffic Control Devices (RCW 46.61.050)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue's three-month South Bellevue pilot imposes binding evening-commute turn prohibitions at 108th Ave SE / SE 16th St and Bellevue Way / SE 16th St during East Link construction, directly governed by driver obedience mandates under RCW 46.61.050 and local Model Traffic Ordinance authority under WAC 308-330-270. Pairing the signed restrictions with traffic monitoring tests whether Google Maps and Waze shift diverted commuters to 104th Ave SE.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/10012030/jensen-marie/10917075/",
@@ -8678,9 +8618,7 @@
       "instrument_id": "CA-0009",
       "law_db_id": "CA-0009",
       "context_law_db_id": "CA-0014",
-      "secondary_law_db_ids": [
-        "CA-0001"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "California General Plan Circulation Element & Complete Streets Act (Cal. Gov. Code § 65302(b); AB 1358)",
       "governance_layer": "Tier 2: Indirect Traffic Controls",
       "key_takeaway_and_relevance": "Citrus Heights and Fehr & Peers exercised municipal circulation-planning authority under Cal. Gov. Code § 65302(b) to analyze four months of 2018 StreetLight mobile-GPS origin-destination data quantifying non-local cut-through traffic diverted from I-80 onto Old Auburn Road by Waze and Google Maps. This diagnostic study creates the evidentiary baseline for corridor redesign without asserting regulatory control over navigation-app algorithms.",
@@ -8778,7 +8716,7 @@
         "SP-2545"
       ],
       "instrument_name": "Washington Obedience to Official Traffic Control Devices (RCW 46.61.050)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue's planned 3-month weekday 4–7 p.m. movement restriction on southbound 108th Ave SE at SE 16th St (with transit and bicycle exemptions) relies on statutory traffic-control authority under RCW 46.61.050 and WAC 308-330-270. Rather than prohibiting all non-resident access, it creates a police-enforceable regulatory movement restriction that navigation apps are expected to encode.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/10027097/july-6-2017-neighborhood-traffic-mitigation-committee-meeting-9/10932141/",
@@ -8826,7 +8764,7 @@
         "SP-2500"
       ],
       "instrument_name": "Washington Obedience to Official Traffic Control Devices (RCW 46.61.050)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue Transportation Department's proposed 3-to-6-month evening left-turn prohibition from southbound 128th Ave SE onto eastbound SE 32nd St (and contingent SE 30th St restriction) invokes city traffic-engineer and local traffic-control powers under WAC 308-330-265 and RCW 46.61.050. By sequencing a contingent companion restriction at SE 30th St, staff anticipate routing-app spillover onto adjacent Woodridge streets.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/Woodridge2017-TC3Summary.pdf",
@@ -8920,8 +8858,7 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0002",
       "secondary_law_db_ids": [
-        "FP-0108",
-        "CA-0001"
+        "FP-0108"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
@@ -8968,11 +8905,9 @@
       "instrument_id": "SP-2540",
       "law_db_id": "SP-2540",
       "context_law_db_id": "SP-2500",
-      "secondary_law_db_ids": [
-        "SP-2497"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Washington Obedience to Official Traffic Control Devices (RCW 46.61.050)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue operationalized and actively enforced weekday 4–7 p.m. turn restrictions at 128th Ave SE and SE 32nd St under RCW 46.61.050 and WAC 308-330-270, issuing 194 police citations across 22 enforcement visits alongside before-and-after turning counts. Notably, staff recommended keeping the 4–7 p.m. schedule rather than trimming it to 6:30 p.m. because third-party routing apps had already encoded the 4–7 p.m. restriction.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/10470894/woodridge-neighborhood-traffic-committee-meeting-4-summary/11375939/",
@@ -9017,8 +8952,7 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0009",
       "secondary_law_db_ids": [
-        "CA-0020",
-        "CA-0001"
+        "CA-0020"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
@@ -9069,7 +9003,7 @@
         "SP-2545"
       ],
       "instrument_name": "Washington Obedience to Official Traffic Control Devices (RCW 46.61.050)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue's proposed Bellecrest evening-commute turn-restriction pilot ahead of 112th Ave SE East Link lane closures relies directly on local authority to install enforceable time-based turn prohibitions under RCW 46.61.050 and WAC 308-330-270. Staff explicitly leverage police enforceability as the legal mechanism that compels Google Maps and Waze to drop cut-through turns from peak-hour routing.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/10621233/neighborhood-traffic-mitigation-meeting-9/11528637/",
@@ -9165,7 +9099,7 @@
         "SP-2545"
       ],
       "instrument_name": "Washington Obedience to Official Traffic Control Devices (RCW 46.61.050)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue's six-month Woodridge pilot installs two police-enforced weekday 4–7 p.m. turn bans from southbound 128th Ave SE onto SE 32nd St and SE 30th St (exempting buses and bicycles) directly under RCW 46.61.050 and WAC 308-330-270. By making the restriction legally binding on motorists and coordinating volunteer/city monitoring, Bellevue expects Waze and Google Maps to remove those residential turns during peak hours.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/10804334/woodridge-neighborhood-traffic-changes/11682089/",
@@ -9214,7 +9148,7 @@
         "SP-2499"
       ],
       "instrument_name": "Washington Traffic Control Devices — Municipal Sign Standards (RCW 47.36.030)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Although West Bellevue deployed 'Local Access Signs' during East Link construction, Bellevue transportation staff applied municipal engineering policy under RCW 47.36.030 and WAC 308-330-265 to discourage their use in Woodridge because advisory signs are difficult for police to enforce under RCW 46.61.050 and do not alter navigation-app routing. This institutional screening pivots local planning away from non-regulatory signage toward legally enforceable controls.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/10810622/woodridge-neighborhood-traffic-committee-meeting-2-summary/11688377/",
@@ -9354,7 +9288,7 @@
         "SP-2499"
       ],
       "instrument_name": "Washington Traffic Control Devices — Municipal Sign Standards (RCW 47.36.030)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "In screening candidate cut-through mitigation tools under municipal traffic-engineering planning authority (RCW 47.36.030; WAC 308-330-265), Bellevue's Woodridge Traffic Committee explicitly adopted 'impact on third-party navigation-app routing' as a formal evaluation criterion and downgraded 'Local Access Only' signs accordingly. This planning practice recognizes that statutory road controls must be legible to routing-app map logic to curb algorithmic diversion.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/11064169/woodridge-neighborhood-traffic-committee-meeting-2/11942978/",
@@ -9401,7 +9335,7 @@
         "SP-1661"
       ],
       "instrument_name": "New York Traffic Regulations on Restricted & Work-Zone Highways (N.Y. VAT Law § 1625)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Under New York restricted-highway and state transportation authority (N.Y. VAT Law § 1625; N.Y. TRA Law § 14) and federal work-zone safety management policy (23 CFR § 630.1106), NITTEC agencies, NYSTA, and Erie County deployed iCone ConnectedTech IoT devices that automatically stream live lane-closure and work-zone feeds to Waze and Google Maps. This agency-side connected work-zone architecture pushes authoritative restriction data to platforms without claiming power to dictate platform routing algorithms.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/11685930/connecting-work-zones-in-western-new-york/12577156/",
@@ -9449,7 +9383,7 @@
         "FP-0011"
       ],
       "instrument_name": "Research and Technology Development and Deployment (23 U.S.C. § 503); Work Zone Safety Management (23 CFR § 630.1106)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "USDOT's launch of the voluntary Work Zone Data Exchange (WZDx) specification and inclusion of data-standard adoption language in federal BUILD grants exemplify agency-side open-data publication under federal ITS research and work-zone safety authority (23 U.S.C. § 503; 23 CFR § 630.1106). While it standardizes how public infrastructure owners expose work-zone closures, it imposes no binding duty on consumer navigation platforms to ingest or honor the feeds.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/11696345/work-zone-data-exchange-workshop-a-summary-report/12587571/",
@@ -9589,12 +9523,12 @@
       "legal_relationship": "Potentially Associated",
       "instrument_id": "FP-0019",
       "law_db_id": "FP-0019",
-      "context_law_db_id": "FP-0047",
+      "context_law_db_id": "FP-0019",
       "secondary_law_db_ids": [
         "FP-0014"
       ],
       "instrument_name": "Research and Technology Development and Deployment (23 U.S.C. § 503); NHTSA Safety Authority (49 U.S.C. § 105)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The EDC RFI suggestion for Digital Alerting and Collision Prevention Services proposes broadcasting responder and roadside-worker hazard alerts (analogous to HAAS Alert) to supplement emergency lights and sirens and support State Move Over laws. Under 23 U.S.C. §§ 148 and 503, USDOT may fund and deploy vendor-neutral roadside safety alert feeds, though display inside third-party navigation apps remains non-mandatory.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.fhwa.dot.gov/innovation/stic/summary_of_responses_to_edc_call_for_suggestions.pdf",
@@ -9686,12 +9620,12 @@
       "legal_relationship": "Potentially Associated",
       "instrument_id": "FP-0019",
       "law_db_id": "FP-0019",
-      "context_law_db_id": "FP-0047",
+      "context_law_db_id": "FP-0019",
       "secondary_law_db_ids": [
         "FP-0014"
       ],
       "instrument_name": "Research and Technology Development and Deployment (23 U.S.C. § 503); NHTSA Safety Authority (49 U.S.C. § 105)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "This compiled 2017/2019 EDC RFI entry proposes transmitting digital emergency-response alerts to drivers' existing navigation apps and in-vehicle displays to bolster compliance with State Move Over laws. Federal safety and ITS deployment authorities (23 U.S.C. §§ 148, 503; 49 U.S.C. § 105) support agency-side digital alert broadcasting, while leaving actual in-app rendering to private platform and automaker discretion.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.fhwa.dot.gov/innovation/stic/summary_of_responses_to_edc_call_for_suggestions.pdf",
@@ -9734,12 +9668,12 @@
       "legal_relationship": "Potentially Associated",
       "instrument_id": "SP-1154",
       "law_db_id": "SP-1154",
-      "context_law_db_id": "SP-1140",
+      "context_law_db_id": "SP-1154",
       "secondary_law_db_ids": [
         "SP-1143"
       ],
       "instrument_name": "Minnesota Uniform Traffic Control Devices & Traveler Information Authority (Minn. Stat. § 169.06; § 13.72)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "MnDOT and MNIT built a non-proprietary open data pool combining traffic, weather alerts, road sensors, and PSAs for simultaneous consumption by digital road signs, municipalities, media, Garmin, and Google/Waze. Operating under state traffic-signage and MnDOT data statutes (Minn. Stat. §§ 169.06, 13.72), this vendor-neutral public feed avoids exclusive platform lock-in while lacking authority to dictate app routing logic.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/11848013/weather-alert-data-integration-with/12741543/",
@@ -9929,7 +9863,7 @@
       "legal_relationship": "Unaddressed Gap",
       "instrument_id": "LEGAL-VOID",
       "law_db_id": "",
-      "context_law_db_id": "CA-0001",
+      "context_law_db_id": "",
       "secondary_law_db_ids": [
         "CA-0023",
         "CA-0020"
@@ -10077,7 +10011,6 @@
       "law_db_id": "",
       "context_law_db_id": "CA-0020",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0008"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -10125,8 +10058,7 @@
       "law_db_id": "CA-0009",
       "context_law_db_id": "CA-0023",
       "secondary_law_db_ids": [
-        "CA-0002",
-        "CA-0001"
+        "CA-0002"
       ],
       "instrument_name": "General Plan Circulation Element and Complete Streets Act (Cal. Gov. Code § 65302(b); AB 1358)",
       "governance_layer": "Tier 2: Indirect Traffic Controls",
@@ -10169,18 +10101,18 @@
       "article_title": "City of Alexandria Smart Mobility Projects",
       "publisher": "City of Alexandria, Virginia",
       "source_and_jurisdiction": "City of Alexandria, Virginia (Alexandria, VA)",
-      "legal_relationship": "Directly Tied",
-      "instrument_id": "SP-2377",
-      "law_db_id": "SP-2377",
+      "legal_relationship": "Unaddressed Gap",
+      "instrument_id": "LEGAL-VOID",
+      "law_db_id": "",
       "context_law_db_id": "SP-2361",
       "secondary_law_db_ids": [
         "SP-2378",
         "FP-0011"
       ],
-      "instrument_name": "Virginia Transportation District Signal Control Authority (Va. Code Ann. § 33.2-1919); Uniform Traffic Control Devices (Va. Code Ann. § 46.2-830)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "instrument_name": "No verified current law of this subclass in Virginia (previously linked Va. Code Ann. § 33.2-1919, removed in the 2026-12 law review)",
+      "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "Alexandria's VDOT Smart Scale-funded Traffic Adaptive Signal Control CIP directly exercises public signal-control authority under Va. Code Ann. §§ 33.2-1919 and 46.2-830 to dynamically adjust arterial signal timing on Van Dorn and Duke Streets and curb app-driven neighborhood cut-throughs. While adaptive signalization itself is fully governed by state highway law, the project's secondary goal of integrating with third-party navigation apps remains non-binding.",
-      "verification_status": "Verified against current_law_database & primary policy document",
+      "verification_status": "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement",
       "url": "https://www.alexandriava.gov/sites/default/files/2025-06/10.04_smart_mobility.pdf",
       "pdf": "policy-originals/Alexandria_Smart_Mobility_2025.pdf",
       "publication_year": "2025",
@@ -10201,7 +10133,7 @@
       "relevance_to_ca_ab2015": "Offers AB 2015 a supply-side operational strategy: using real-time adaptive arterial signal timing to neutralize the travel-time differential that prompts navigation apps to divert commuters onto side streets.",
       "factual_summary": "[City of Alexandria Smart Mobility Projects] The City of Alexandria's Smart Mobility Capital Improvement Program funds a two-phase Traffic Adaptive Signal Control project (with VDOT Smart Scale funding, implementing Phase I on Van Dorn Street and Duke Street and Phase II citywide) to adjust signals in real time in response to daily navigation-app-driven traffic changes, reduce arterial delays and neighborhood cut-through incentives, and seek integration with navigation apps and other data sources.",
       "is_california": "false",
-      "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)"
+      "legal_gap_theme": "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control"
     },
     {
       "corpus": "policy",
@@ -10271,8 +10203,7 @@
       "law_db_id": "SP-0946",
       "context_law_db_id": "SP-0939",
       "secondary_law_db_ids": [
-        "SP-0944",
-        "SB-0069"
+        "SP-0944"
       ],
       "instrument_name": "Massachusetts Municipal Special Traffic Regulations (Mass. Gen. Laws ch. 90, § 18); Traffic Signs and Devices (ch. 85, § 2)",
       "governance_layer": "Tier 2: Indirect Traffic Controls",
@@ -10374,7 +10305,7 @@
         "SP-2500"
       ],
       "instrument_name": "Washington Obedience to Traffic Control Devices & Local Traffic Engineer Authority (RCW 46.61.050; WAC 308-330-265)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue Transportation Department enacted enforceable 3–7 pm peak-hour turn restrictions and access-limiting regulatory signage on residential streets under Washington's traffic-control framework (RCW 46.61.050; WAC 308-330-265). Rather than relying on non-binding requests, binding physical signage made cut-through turns unlawful for drivers and induced Google Maps and Waze to remove those peak-hour routes from app recommendations.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/2463283/routes-of-health-appendix-b/3485149/",
@@ -10422,7 +10353,7 @@
         "FP-0084"
       ],
       "instrument_name": "Massachusetts Highway Traffic Control & Work-Zone Communication Authority — Mass. Gen. Laws ch. 85, § 2",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "MassDOT and MBTA exercised state highway traffic-control and work-zone management authority (Mass. Gen. Laws ch. 85, § 2; 23 CFR § 630.1106) to plan multi-channel construction notifications to Waze, Google Maps, and Apple Maps alongside VMS boards and wayfinding signage for 2019–2021 projects. Because notifications are outbound traveler advisories rather than binding routing directives, platform ingestion and detour compliance remain voluntary.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/26616771/construction-coordination-and-management-planning-for-2019-2021/27516646/",
@@ -10513,9 +10444,7 @@
       "instrument_id": "MOU-WAZE-CC",
       "law_db_id": "",
       "context_law_db_id": "CA-0020",
-      "secondary_law_db_ids": [
-        "CA-0001"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
       "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "Los Angeles County Public Works' piloted partnership with Waze to deliver regional traffic safety information relies on a non-binding bilateral platform agreement subject to California Public Records Act disclosure (Cal. Gov. Code § 7920.000 et seq.). While facilitating two-way incident and safety messaging, the partnership confers no enforceable authority over Waze's routing algorithms or street-weight assignments.",
@@ -10614,7 +10543,7 @@
         "FP-0019"
       ],
       "instrument_name": "Massachusetts Municipal Traffic Control & Diversion-Monitoring Authority — Mass. Gen. Laws ch. 85, § 2",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Under municipal roadway management and traffic-engineering authority (Mass. Gen. Laws ch. 85, § 2; ch. 90, § 18), Boston conducted an empirical before-and-after diversion study of its Centre Street redesign using 5-minute Waze alternate-route snapshots (rising from 0.3% pre-construction to 3.3% post-construction) alongside INRIX and StreetLight counts. The monitoring informs local street design without asserting regulatory authority over Waze's routing engine.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.boston.gov/sites/default/files/file/2024/05/Centre%20Street%20Post-Construction%20Report-%20May%2028%2C%202024_1.pdf",
@@ -10797,13 +10726,13 @@
       "legal_relationship": "Directly Tied",
       "instrument_id": "SP-2361",
       "law_db_id": "SP-2361",
-      "context_law_db_id": "SP-2377",
+      "context_law_db_id": "SP-2361",
       "secondary_law_db_ids": [
         "FP-0005",
         "FP-0103"
       ],
       "instrument_name": "Virginia Uniform Traffic Control Devices & Signal Regulation Authority — Va. Code Ann. § 46.2-830",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "In its Approved FY 2022–FY 2031 CIP, Alexandria funded a two-phase Traffic Adaptive Signal Control deployment governed by Virginia's uniform traffic-control-device statute (Va. Code Ann. § 46.2-830) and federal signal standards (23 U.S.C. § 109) to counter navigation-app-driven traffic shifts on arterials. While signal hardware and timing optimization are squarely within city authority, the CIP's goal to 'seek integration with navigation apps' remains non-binding.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/3467523/exa-approved-al-n/4268062/",
@@ -10850,7 +10779,7 @@
         "FP-0110"
       ],
       "instrument_name": "New York City Traffic Regulation & Authoritative Open-Data Publication Authority — N.Y. Veh. & Traf. Law § 1642",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Exercising its statutory authority over NYC truck-route rules under N.Y. Veh. & Traf. Law § 1642, NYC DOT actively publishes the official NYC Truck Route Map in machine-readable spatial dataset formats to counteract consumer apps (Google Maps, Waze) that omit truck restrictions. Publishing open spatial data provides an authoritative baseline for developer ingestion without legally compelling consumer apps to adopt commercial truck-routing layers.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/3522348/delivering-new-york-a-smart-truck-management-plan-for-new-york-city/4323635/",
@@ -10895,7 +10824,6 @@
       "law_db_id": "",
       "context_law_db_id": "SP-1689",
       "secondary_law_db_ids": [
-        "SP-1653",
         "FP-0108"
       ],
       "instrument_name": "Unaddressed Statutory Void — No Platform Routing Mandate",
@@ -10943,12 +10871,12 @@
       "legal_relationship": "Directly Tied",
       "instrument_id": "SP-2361",
       "law_db_id": "SP-2361",
-      "context_law_db_id": "SP-2377",
+      "context_law_db_id": "SP-2361",
       "secondary_law_db_ids": [
         "FP-0005"
       ],
       "instrument_name": "Virginia Uniform Traffic Control Devices & Signal Regulation Authority — Va. Code Ann. § 46.2-830",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Alexandria's Proposed FY 2024–FY 2033 Smart Mobility CIP updates the city's two-phase Traffic Adaptive Signal Control program under Va. Code Ann. § 46.2-830 to deploy real-time sensors, adaptive signal hardware, and AI-assisted timing in response to daily app-induced traffic shifts. While local signal timing is firmly governed by state traffic-control law, the proposed integration with navigation-app feeds remains dependent on voluntary platform cooperation.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/3889081/smart-mobility/4695466/",
@@ -10992,8 +10920,7 @@
       "law_db_id": "CA-0022",
       "context_law_db_id": "CA-0023",
       "secondary_law_db_ids": [
-        "CA-0010",
-        "CA-0001"
+        "CA-0010"
       ],
       "instrument_name": "California Vehicle Code §§ 22101 & 22113 — Local Turn Prohibitions",
       "governance_layer": "Tier 2: Indirect Traffic Controls",
@@ -11043,7 +10970,6 @@
       "law_db_id": "",
       "context_law_db_id": "SP-0939",
       "secondary_law_db_ids": [
-        "SB-0069",
         "FP-0087"
       ],
       "instrument_name": "Waze Connected Citizens / Waze for Cities Voluntary MOU (Non-Binding)",
@@ -11094,11 +11020,10 @@
       "law_db_id": "FP-0084",
       "context_law_db_id": "CA-0020",
       "secondary_law_db_ids": [
-        "CA-0001",
         "FP-0087"
       ],
       "instrument_name": "Federal Work Zone Safety & Mobility Regulation — 23 CFR § 630.1002",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "For full weeknight closures of Interstate 5 in Santa Clarita, Caltrans and the North Los Angeles County Transportation Coalition JPA incorporated Google Maps and Waze closure notifications into their work-zone traffic management plan alongside official detour wayfinding signage under 23 CFR § 630.1002. Coordinating closure display across apps supplements federal-aid temporary traffic control without asserting compulsory authority over app detour selection.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/4696193/a-joint-powers-authority/5520824/",
@@ -11145,7 +11070,7 @@
         "SP-2241"
       ],
       "instrument_name": "Texas Home-Rule Municipal Road & Traffic-Calming Authority — Tex. Transp. Code § 311.001",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "At a December 2025 College Station City Council public hearing on a Castle Rock Parkway PDD amendment, a resident proposed replacing street trees with speed bumps and reviewing the thoroughfare plan and zoning to counter app-routed neighborhood cut-throughs—a request Council did not adopt in Ordinance No. 2025-4651. Texas home-rule municipal control over streets, traffic calming, and public-comment standards is governed by Tex. Transp. Code § 311.001, which reaches roadway design rather than navigation apps.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://blog.cstx.gov/wp-content/uploads/2025/12/01_08_2026-Regular-Agenda-Packet-City-Council.pdf",
@@ -11192,7 +11117,7 @@
         "SP-1647"
       ],
       "instrument_name": "New York City Open-Street & Delivery Access Planning Framework — N.Y. Veh. & Traf. Law § 1642",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The Alliance for Paseo Park's December 2024 roadmap urges NYC DOT to study delivery access, establish side-street loading zones, and coordinate with delivery and navigation apps along Queens' 34th Avenue Open Street to resolve confusion over car-free plazas and 5-mph diverter-controlled blocks. Any subsequent NYC DOT loading-zone and curb rules would rest on N.Y. Veh. & Traf. Law § 1642 and complete-street authority (N.Y. High. Law § 331), while app coordination remains advisory.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://revsonfoundation.org/wp-content/uploads/2025/07/2025_PaseoParkFinalReport-WebInteractive-LowResolution.pdf",
@@ -11237,7 +11162,6 @@
       "law_db_id": "CA-0009",
       "context_law_db_id": "CA-0002",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0023"
       ],
       "instrument_name": "California General Plan Circulation Element Authority — Cal. Gov. Code § 65302(b) (AB 1358)",
@@ -11290,7 +11214,7 @@
         "FP-0087"
       ],
       "instrument_name": "Iowa Municipal Primary-Extension & MUTCD Work-Zone Closure Authority — Iowa Admin. Code r. 761—150.1",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Davenport paired an enforceable municipal Street Closure and Lane Reduction Policy—requiring advance permit filings (3 business days planned, 8 a.m. next day emergency) backed by $100–$300 fines—with regional Bi-State/Quad Cities Waze integration to broadcast accurate closures to motorists and emergency responders. Under Iowa's highway obstruction and MUTCD framework (Iowa Admin. Code r. 761—150.1; Iowa Code § 313.21), permit rules bind work-zone contractors while Waze integration supplies traveler information without controlling app routing weights.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/52450209/memorandum/53348779/",
@@ -11333,12 +11257,12 @@
       "legal_relationship": "Directly Tied",
       "instrument_id": "SP-2361",
       "law_db_id": "SP-2361",
-      "context_law_db_id": "SP-2377",
+      "context_law_db_id": "SP-2361",
       "secondary_law_db_ids": [
         "FP-0005"
       ],
       "instrument_name": "Virginia Uniform Traffic Control Devices & Signal Regulation Authority — Va. Code Ann. § 46.2-830",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Alexandria's FY 2025–FY 2034 Smart Mobility Initiatives CIP continues multi-year funding for two-phase Traffic Adaptive Signal Control under Va. Code Ann. § 46.2-830 to detect and counter daily navigation-app-driven traffic fluctuations and reduce residential cut-through incentives. Local signal hardware and adaptive timing are fully governed by state traffic-control law, whereas the ongoing goal to 'seek to integrate' with navigation apps remains cooperative.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/53346122/city-of-alexandria-capital-improvement-program/54244583/",
@@ -11478,11 +11402,10 @@
       "law_db_id": "FP-0054",
       "context_law_db_id": "FP-0054",
       "secondary_law_db_ids": [
-        "FP-0053",
         "FP-0019"
       ],
       "instrument_name": "Fostering Introduction of New Technology to Improve Safety at Highway-Rail Grade Crossings (49 U.S.C. § 20161) & NTSB Safety Recommendation H-16-16",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Prompted by a fatal Oxnard truck-train collision involving a navigation app lacking crossing alerts, NTSB Recommendation H-16-16 urges NACIS members to integrate authoritative Federal Railroad Administration grade-crossing GIS data into consumer and commercial mapping apps. While grounded in federal grade-crossing safety technology authority (49 U.S.C. § 20161), NTSB recommendations are purely advisory and impose no binding ingestion mandate on app developers.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.ntsb.gov/safety/safety-recs/recletters/H-16-016.pdf",
@@ -11526,7 +11449,6 @@
       "law_db_id": "CA-0020",
       "context_law_db_id": "CA-0009",
       "secondary_law_db_ids": [
-        "CA-0001",
         "CA-0014"
       ],
       "instrument_name": "California Public Records Act (CPRA) — Government-Platform Data Agreements (Cal. Gov. Code § 7920.000 et seq.) & Chula Vista Smart City Strategic Action Plan (Objective 2.3)",
@@ -11666,18 +11588,18 @@
       "article_title": "Approved FY 2024 - FY 2033 Capital Improvement Program",
       "publisher": "City of Alexandria, Virginia",
       "source_and_jurisdiction": "City of Alexandria, Virginia (Alexandria, VA)",
-      "legal_relationship": "Directly Tied",
-      "instrument_id": "SP-2377",
-      "law_db_id": "SP-2377",
+      "legal_relationship": "Unaddressed Gap",
+      "instrument_id": "LEGAL-VOID",
+      "law_db_id": "",
       "context_law_db_id": "SP-2361",
       "secondary_law_db_ids": [
         "FP-0005",
         "SP-2378"
       ],
-      "instrument_name": "Virginia Traffic Signal & Control Authority (Va. Code Ann. § 33.2-1919; Va. Code Ann. § 46.2-830) & Alexandria FY 2024–2033 CIP",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "instrument_name": "No verified current law of this subclass in Virginia (previously linked Va. Code Ann. § 33.2-1919, removed in the 2026-12 law review)",
+      "governance_layer": "Legal Void (Unregulated Phenomenon)",
       "key_takeaway_and_relevance": "Alexandria funded a two-phase Traffic Adaptive Signal Control deployment explicitly because navigation apps rendered fixed time-of-day signal plans obsolete, aiming to reduce arterial delays that incentivize neighborhood cut-throughs. Signal timing and sensorized traffic-control infrastructure fall squarely within Virginia's statutory traffic-signal and uniform device authority (Va. Code Ann. §§ 33.2-1919, 46.2-830), though prospective AI/app integration remains non-binding on platforms.",
-      "verification_status": "Verified against current_law_database & primary policy document",
+      "verification_status": "Re-coded 2026-12-16: linked law removed in the law review; no same-subclass replacement",
       "url": "https://policycommons.net/artifacts/58032939/approved-fy-2024/58931128/",
       "pdf": "",
       "publication_year": "2023",
@@ -11699,7 +11621,7 @@
       "relevance_to_ca_ab2015": "Demonstrates an infrastructure-first countermeasure—upgrading arterial signal responsiveness so algorithmic travel-time differentials no longer reward residential cut-throughs—a key supply-side benchmark for AB 2015's statewide congestion study.",
       "factual_summary": "[Approved FY 2024 - FY 2033 Capital Improvement Program] In its Approved FY 2024-FY 2033 Capital Improvement Program ('Traffic Adaptive Signal Control'), the City of Alexandria funded a two-phase deployment of real-time traffic sensors and adaptive signal control—explicitly responding to traffic navigation apps rendering fixed time-of-day signal plans obsolete—to eliminate arterial delays, reduce incentives to cut through neighborhoods, and seek future integration with navigation apps and artificial intelligence.",
       "is_california": "false",
-      "legal_gap_theme": "N/A (Covered by Statutory/Judicial Instrument)"
+      "legal_gap_theme": "Theme 2: Voluntary MOUs vs. Enforceable Algorithmic Control"
     },
     {
       "corpus": "policy",
@@ -11822,7 +11744,7 @@
         "FP-0087"
       ],
       "instrument_name": "South Dakota Uniform Traffic Control Devices & Work-Zone Safety Authority (S.D. Codified Laws § 31-28-5; S.D. Admin. R. 70:04:05:11)",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The joint SDDOT–AGC work group proposed integrating work-zone field devices (such as iCone smart cones) with navigation apps to push live flagger and work-zone alerts. Exercised under state work-zone traffic-control and federal work-zone safety management authority (S.D. Codified Laws § 31-28-5; 23 CFR § 630.1106), this candidate connected-work-zone deployment broadcasts agency/contractor field telemetry without asserting legal power to compel platform alert display.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://dot.sd.gov/media/tzeilqe1/agc-dot-webinar-dec-4-2025.pdf",
@@ -11916,9 +11838,7 @@
       "instrument_id": "CA-0011",
       "law_db_id": "CA-0011",
       "context_law_db_id": "CA-0023",
-      "secondary_law_db_ids": [
-        "CA-0001"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "California Local Street Closure & Event Authority (Cal. Veh. Code § 21101) & Santa Rosa IRONMAN 70.3 Event Notification",
       "governance_layer": "Tier 2: Indirect Traffic Controls",
       "key_takeaway_and_relevance": "Santa Rosa's bilingual IRONMAN 70.3 neighborhood notifications publicized permitted race-day closures authorized under Cal. Veh. Code §§ 21100–21101 and directed residents and motorists to live closure detours integrated with Waze. While the City lawfully controls physical event closures, publishing traveler notices and Waze-linked detour links exercises operational communication authority without binding third-party routing engines.",
@@ -12014,7 +11934,7 @@
         "FP-0087"
       ],
       "instrument_name": "Indiana Highway Worksite Traffic Control Authority (Ind. Code § 9-21-8-41; Ind. Code § 9-21-4-7) & INDOT Recurring Special Provision 801-T-236",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "INDOT Recurring Special Provision 801-T-236 contractually obligates highway work-zone contractors to equip 'Protect the Queue' trucks with HAAS Alert transmitters that push live queue warnings to Waze only while actively warning traffic. Exercised via state procurement and work-zone safety statutes (Ind. Code §§ 9-21-8-41, 9-21-4-7), the rule binds contractors rather than regulating Waze's platform algorithm directly.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://www.in.gov/dot/div/contracts/standards/rsp/sep25/800/801-T-236%20250901.pdf",
@@ -12061,7 +11981,7 @@
         "SP-1329"
       ],
       "instrument_name": "North Carolina Municipal Street Control Authority (N.C. Gen. Stat. § 160A-296) & Winston-Salem HAAS Alert Safety Cloud Deployment",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Winston-Salem Fire Department equipped seven fire apparatus (expanding to twelve) with HAAS Alert Safety Cloud transponders to deliver real-time 'slow down and move over' digital alerts via compatible navigation apps and vehicle infotainment screens. Under municipal street-safety authority (N.C. Gen. Stat. § 160A-296), the City controls its own fleet telemetry broadcast while relying on commercial integrations between HAAS Alert and downstream apps.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/62781824/winston-salem-fire-department-annual-report-2025/63679641/",
@@ -12156,11 +12076,9 @@
       "instrument_id": "FP-0019",
       "law_db_id": "FP-0019",
       "context_law_db_id": "FP-0017",
-      "secondary_law_db_ids": [
-        "FP-0015"
-      ],
+      "secondary_law_db_ids": [],
       "instrument_name": "Federal Transportation Research & Technology Deployment (23 U.S.C. § 503) & U.S. DOE/NREL EEMS Google Maps Eco-Routing Partnership",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Under DOE's EEMS program, NREL partnered with Google to embed its RouteE and FASTSim vehicle energy models into Google Maps, deploying nationwide fuel- and emissions-saving eco-routing across powertrains. Consistent with federal transportation technology and emissions-reduction frameworks (23 U.S.C. §§ 503, 175), this federal research collaboration shapes routing choices via voluntary algorithmic model integration rather than regulatory mandate.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/62894977/overview/63792776/",
@@ -12208,7 +12126,7 @@
         "FP-0019"
       ],
       "instrument_name": "Michigan Local Authority Traffic Regulation (Mich. Comp. Laws § 257.606) & City of Troy HAAS Alert Safety Cloud Contract",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "The City of Troy contracted with HAAS Alert across 24 fire apparatus (recommending a five-year renewal at $9,950/year in June 2025) to push real-time emergency-scene slow-down, move-over, and reroute alerts via Waze and Apple Maps. Grounded in Michigan's local street-regulation and traffic-safety authority (Mich. Comp. Laws §§ 257.606, 257.610), the municipal subscription governs City fleet broadcasts without binding app providers by statute.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/63416436/city-council-agenda-item/64314193/",
@@ -12258,7 +12176,7 @@
         "SP-2531"
       ],
       "instrument_name": "Washington Obedience to Official Traffic Control Devices (RCW 46.61.050) & City of Bellevue Woodridge Turn Restrictions",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "Bellevue enacted police-enforced weekday peak-hour (4–7 p.m.) turn restrictions at 128th Ave. SE/SE 32nd St. and 128th Ave. SE/SE 30th St. (exempting buses and cyclists) to curb Woodridge commuter cut-throughs, verifying via volume counts that Waze and Google Maps updated to stop routing through the restricted turns. Because posted turn prohibitions are directly binding on drivers under RCW 46.61.050 and WAC 308-330-265, apps adjusted routes to avoid recommending unlawful maneuvers.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/9959911/woodridge-traffic-safety-improvement-project/10864844/",
@@ -12309,7 +12227,7 @@
         "SP-2592"
       ],
       "instrument_name": "Washington Obedience to Official Traffic Control Devices (RCW 46.61.050) & City of Bellevue South Bellevue Turn-Restriction Pilot",
-      "governance_layer": "Tier 2: Indirect Traffic Controls",
+      "governance_layer": "Tier 3: Connected Legal Frameworks",
       "key_takeaway_and_relevance": "To prevent East Link light-rail construction spillover into Surrey Downs and Bellecrest, Bellevue deployed enforceable weekday 4–7 p.m. turn restrictions with signs and flashing beacons at SE 16th St & 108th Ave SE and SE 16th St & Bellevue Way (exempting transit and bikes), backed by police enforcement and volume monitoring. Anchored directly in RCW 46.61.050 and WAC 308-330-265, the pilot uses binding roadway controls so apps mirror the legal prohibition rather than relying on voluntary routing requests.",
       "verification_status": "Verified against current_law_database & primary policy document",
       "url": "https://policycommons.net/artifacts/9997632/pilot-project-to-discourage-evening-commuter-traffic-in-south-bellevue-due-to-east-link-construction/10902677/",

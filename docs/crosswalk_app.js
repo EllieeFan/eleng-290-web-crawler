@@ -42,7 +42,7 @@
   function prepareNewsRow(r) {
     const nid = r.news_id || r["\ufeffnews_id"] || "";
     const rawInst = String(r.instrument_id || "").trim();
-    const mappedLawId = NEWS_LEGACY_TO_LAW_DB[rawInst] || (/^(CA|DC|TN|FP|FB|SP|SB)-\d{4}$/.test(rawInst) ? rawInst : "");
+    const mappedLawId = NEWS_LEGACY_TO_LAW_DB[rawInst] || (/^(CA|DC|TN|NJ|FP|FB|SP|SB)-\d{4}$/.test(rawInst) ? rawInst : "");
     const tierInfo = normalizeTier(r.governance_layer, r.legal_relationship);
     return {
       ...r,
@@ -575,7 +575,7 @@
     if (activeCorpus === "policy") {
       if (pageTitleEl) pageTitleEl.textContent = "Policy ↔ Law Crosswalk";
       if (pageDescEl) {
-        pageDescEl.innerHTML = `Geo-fenced instance-level crosswalk connecting <strong>${total} dual-audited Policy measure instances</strong> to the <strong>3,832-record U.S. Law Database</strong> (Three-Tier framework) and appellate precedent: <strong>${tied} Directly Tied</strong>, <strong>${assoc} Potentially Associated</strong>, and <strong>${gaps} Unaddressed Legal Gaps</strong>.`;
+        pageDescEl.innerHTML = `Geo-fenced instance-level crosswalk connecting <strong>${total} dual-audited Policy measure instances</strong> to the <strong>U.S. Law Database</strong> (Three-Tier framework) and appellate precedent: <strong>${tied} Directly Tied</strong>, <strong>${assoc} Potentially Associated</strong>, and <strong>${gaps} Unaddressed Legal Gaps</strong>.`;
       }
       if (kpiTotalTitle) kpiTotalTitle.textContent = "Active Policy Measures";
       if (csvBar) csvBar.innerHTML = `<a class="text-blue-300 underline font-medium" href="data/policy_to_law_crosswalk.csv">Download Policy ↔ Law CSV (260)</a> · <a class="text-blue-300 underline" href="data/policy_to_law_crosswalk.json">JSON</a> · <a class="text-blue-300 underline" href="policy_measure_review.html">Policy Measure DB</a>`;

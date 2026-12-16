@@ -1,0 +1,111 @@
+measure_id,link,old_law_id,old_citation,action,new_law_id,new_citation,relationship_before,relationship_after,reason
+PILOT_MI_003,secondary_law_db_ids,SP-0877,KRS § 39A.100,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PILOT_MI_004,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PILOT_MI_005,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PILOT_MI_008,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PILOT_MI_009,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Directly Tied,Directly Tied,law removed in the law review
+PC_TRIAL_25_01,context_law_db_id,TN-0064,Tenn. Comp. R. & Regs. 1340-08-01-.03,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_TRIAL_25_06,secondary_law_db_ids,SP-0404,Fla. Stat. § 337.11,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_TRIAL_25_07,context_law_db_id,FP-0047,49 U.S.C. § 105,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_TRIAL_25_10,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_25_15,context_law_db_id,FP-0046,49 U.S.C. § 104,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_25_15,secondary_law_db_ids,FP-0046,49 U.S.C. § 104,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_25_22,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_25_23,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_TRIAL_25_24,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_TRIAL_25_25,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_50_09,law_db_id,SP-1214,Mo. Rev. Stat. § 304.894,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no same-purpose Missouri law; work-zone fines are a weak match
+PC_TRIAL_50_09,context_law_db_id,SP-1213,Mo. Rev. Stat. § 304.890,dropped,,,Potentially Associated,Unaddressed Gap,law removed in the law review
+PC_TRIAL_50_11,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_TRIAL_50_13,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_50_17,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_TRIAL_50_21,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_50_27,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_TRIAL_50_30,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_50_38,secondary_law_db_ids,FP-0277,49 CFR § 234.5,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_50_39,secondary_law_db_ids,FP-0278,49 CFR § 234.275,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_50_40,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_50_43,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_50_44,secondary_law_db_ids,FP-0047,49 U.S.C. § 105,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_TRIAL_50_48,law_db_id,FP-0015,23 U.S.C. § 151,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
+PC_TRIAL_50_48,secondary_law_db_ids,FP-0113,23 CFR § 680.110,dropped,,,Potentially Associated,Unaddressed Gap,law removed in the law review
+PC_TRIAL_50_49,secondary_law_db_ids,SP-1097,Mich. Comp. Laws § 257.611a,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_12,law_db_id,SP-1889,ORS 184.730,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
+PC_CAND_20261201_17,secondary_law_db_ids,FP-0046,49 U.S.C. § 104,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_18,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_19,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_20,secondary_law_db_ids,SP-1140,Minn. Stat. § 13.72,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_22,context_law_db_id,TN-0064,Tenn. Comp. R. & Regs. 1340-08-01-.03,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_23,secondary_law_db_ids,SP-0404,Fla. Stat. § 337.11,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_27,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_29,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_31,context_law_db_id,SP-2432,19 V.S.A. § 10,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_33,context_law_db_id,SP-0481,Iowa Code § 306.16,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_34,secondary_law_db_ids,SP-1320,N.C. Gen. Stat. § 166A-19.31,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_34,secondary_law_db_ids,FP-0095,23 CFR § 650.105,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_35,context_law_db_id,SP-2084,S.C. Code Ann. § 56-5-70,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_38,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_44,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_46,law_db_id,FP-0015,23 U.S.C. § 151,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
+PC_CAND_20261201_47,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_48,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_48,secondary_law_db_ids,FP-0095,23 CFR § 650.105,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_49,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_54,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_56,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_60,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_63,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_64,law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
+PC_CAND_20261201_79,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_80,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Directly Tied,Directly Tied,law removed in the law review
+PC_CAND_20261201_82,secondary_law_db_ids,FP-0095,23 CFR § 650.105,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_84,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_87,context_law_db_id,SP-2432,19 V.S.A. § 10,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_91,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_91,secondary_law_db_ids,FP-0095,23 CFR § 650.105,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_92,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_95,context_law_db_id,TN-0064,Tenn. Comp. R. & Regs. 1340-08-01-.03,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_98,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_101,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_102,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_105,secondary_law_db_ids,SP-0935,"Mass. Gen. Laws ch. 44, sec. 6",dropped,,,Directly Tied,Directly Tied,law removed in the law review
+PC_CAND_20261201_106,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_107,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_108,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_109,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_111,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Directly Tied,Directly Tied,law removed in the law review
+PC_CAND_20261201_113,secondary_law_db_ids,TN-0064,Tenn. Comp. R. & Regs. 1340-08-01-.03,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_01,secondary_law_db_ids,TN-0064,Tenn. Comp. R. & Regs. 1340-08-01-.03,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_CAND_20261201_02,law_db_id,SP-1889,ORS 184.730,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
+PC_CAND_20261201_06,law_db_id,SP-0524,Idaho Code § 50-901,now Unaddressed Gap,,,Potentially Associated,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
+PC_CAND_20261201_07,context_law_db_id,FP-0053,49 U.S.C. § 20153,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_CAND_20261201_07,secondary_law_db_ids,FP-0053,49 U.S.C. § 20153,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_002,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_007,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_AG_20261208_008,secondary_law_db_ids,SP-2497,WAC 308-104-160,dropped,,,Directly Tied,Directly Tied,law removed in the law review
+PC_AG_20261208_009,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_AG_20261208_021,context_law_db_id,FP-0047,49 U.S.C. § 105,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_021,secondary_law_db_ids,FP-0047,49 U.S.C. § 105,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_023,context_law_db_id,FP-0047,49 U.S.C. § 105,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_023,secondary_law_db_ids,FP-0047,49 U.S.C. § 105,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_024,context_law_db_id,SP-1140,Minn. Stat. § 13.72,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_024,secondary_law_db_ids,SP-1140,Minn. Stat. § 13.72,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_028,context_law_db_id,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_AG_20261208_031,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_AG_20261208_032,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_033,law_db_id,SP-2377,Va. Code Ann. § 33.2-1919,now Unaddressed Gap,,,Directly Tied,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
+PC_AG_20261208_035,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Directly Tied,Directly Tied,law removed in the law review
+PC_AG_20261208_040,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_AG_20261208_046,context_law_db_id,SP-2377,Va. Code Ann. § 33.2-1919,dropped,,,Directly Tied,Directly Tied,law removed in the law review
+PC_AG_20261208_048,secondary_law_db_ids,SP-1653,N.Y. HAY Law § 234,dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_AG_20261208_049,context_law_db_id,SP-2377,Va. Code Ann. § 33.2-1919,dropped,,,Directly Tied,Directly Tied,law removed in the law review
+PC_AG_20261208_050,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Directly Tied,Directly Tied,law removed in the law review
+PC_AG_20261208_051,secondary_law_db_ids,SB-0069,HD 4949 (194th Legislature (2025-2026)),dropped,,,Unaddressed Gap,Unaddressed Gap,law removed in the law review
+PC_AG_20261208_052,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_055,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_057,context_law_db_id,SP-2377,Va. Code Ann. § 33.2-1919,dropped,,,Directly Tied,Directly Tied,law removed in the law review
+PC_AG_20261208_060,secondary_law_db_ids,FP-0053,49 U.S.C. § 20153,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_061,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_064,law_db_id,SP-2377,Va. Code Ann. § 33.2-1919,now Unaddressed Gap,,,Directly Tied,Unaddressed Gap,no verified same-subclass law in the same jurisdiction
+PC_AG_20261208_069,secondary_law_db_ids,CA-0001,"Cal. Stats. 2026, Ch. 207 (AB 2015); adds Sts. & Hy. Code § 155.8",dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
+PC_AG_20261208_074,secondary_law_db_ids,FP-0015,23 U.S.C. § 151,dropped,,,Potentially Associated,Potentially Associated,law removed in the law review
