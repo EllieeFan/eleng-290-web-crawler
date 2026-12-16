@@ -446,7 +446,7 @@ FP-0301,A5,A5,keep,Confirmed on re-review
 FP-0302,A5,A5,keep,Confirmed on re-review
 FP-0303,F3,A5,keep,Re-coded on re-review to A5 (Vehicle- or trip-purpose-based access restrictions) based on the operative text
 FP-0304,E2,A5,keep,Re-coded on re-review to A5 (Vehicle- or trip-purpose-based access restrictions) based on the operative text
-SB-0003,C4,C4,keep,Confirmed on re-review
+SB-0003,C4,GEN,recode,Round 4 (2026-12-16): criminalizes speed contests/sideshows; expressly not speed-limit management
 SB-0006,A5,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
 SB-0013,C4,GEN,keep,General roadway operation / traffic-control rule; no specific A-F intervention subclass
 SB-0060,C4,GEN,keep,General roadway operation / traffic-control rule; no specific A-F intervention subclass
@@ -1579,7 +1579,7 @@ SP-1221,E2,OUT,remove,"Out of scope on re-review: the provision does not govern 
 SP-1222,A1,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
 SP-1226,A4,A4,keep,Confirmed: title-rule match agrees with current code (spot-checked)
 SP-1227,F7,F7,keep,Confirmed: title-rule match agrees with current code (spot-checked)
-SP-1229,E2,F7,keep,Re-coded on re-review to F7 (Development and subdivision design requirements) based on the operative text
+SP-1229,E2,GEN,recode,"Round 4 (2026-12-16): permittee duties for building highway approaches; general roadway construction/permit rule, not a development design requirement"
 SP-1230,C1,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
 SP-1231,C1,OUT,remove,"Out of scope on re-review: the provision does not govern road traffic, routing or a codebook intervention (e.g. tax, health, licensing, utilities, vessel/bridge openings, vehicle equipment)"
 SP-1232,E2,GEN,keep,General roadway operation / traffic-control rule; no specific A-F intervention subclass

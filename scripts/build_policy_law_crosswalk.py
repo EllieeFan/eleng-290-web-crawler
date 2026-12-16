@@ -151,6 +151,21 @@ NO_RELINK = {
     "PC_CAND_20261201_02": "OAR 734-020-0044 (bus shoulder lanes) does not govern transit trip-planner data; weak match",
     "PC_CAND_20261201_12": "OAR 734-020-0044 (bus shoulder lanes) does not govern transit trip-planner data; weak match",
 }
+# Direct ties inherited from the synthesis records, audited 2026-12-16 against each measure's own
+# text: kept only where the measure is the action the linked law authorizes or governs. The rest
+# become Potentially Associated (the law stays as the same-jurisdiction context link).
+DIRECT_TIE_OFF = {
+    "PC_TRIAL_25_17": "N.Y. VAT Law 153 only defines traffic control devices; it does not authorize no-through-traffic signs",
+    "PC_TRIAL_25_18": "diverters closing through paths are not one-way, safety-zone or turn designations under ORS 810.130",
+    "PC_TRIAL_25_19": "M.G.L. c. 90 s. 18 covers speed regulations and vehicle bans on a way, not turn restrictions",
+    "PC_TRIAL_50_25": "measure names unspecified access restrictions, not a one-way or turn designation under ORS 810.130",
+    "PC_TRIAL_50_28": "C.R.S. 42-4-901 says how drivers must turn; it does not authorize or set turn prohibitions",
+    "PC_TRIAL_50_34": "suggested speed enforcement; RCW 46.61.415 governs setting local speed limits",
+    "PC_CAND_20261201_111": "targeted enforcement and radar monitoring; CVC 22358 governs setting local speed limits",
+    "PC_CAND_20261201_116": "raised intersections are traffic calming; Fla. Stat. 316.008 lists no such power",
+    "PC_AG_20261208_035": "road diet, signal retiming and speed humps; M.G.L. c. 90 s. 18 covers speed regulations and vehicle bans",
+    "PC_AG_20261208_043": "speed humps; M.G.L. c. 90 s. 18 covers speed regulations and vehicle bans",
+}
 FREIGHT_RE = re.compile(r"\b(truck|freight|commercial vehicle|heavy vehicle|cargo|hazmat)", re.I)
 
 
@@ -263,6 +278,15 @@ def build_policy_law_crosswalk() -> tuple[list[dict], dict]:
         syn = reconcile_synthesis(syn, r, allowed, law_by_id, base_by_id, relink_log)
         is_ca = ("California" in allowed) or r["canonicalLocation"].endswith(", CA")
 
+        if mid in DIRECT_TIE_OFF and syn["legal_relationship"] == "Directly Tied":
+            syn["legal_relationship"] = "Potentially Associated"
+            syn["verification_status"] = f"Direct tie removed 2026-12-16: {DIRECT_TIE_OFF[mid]}"
+            relink_log.append(dict(measure_id=mid, link="law_db_id", old_law_id=syn.get("law_db_id", ""),
+                                   old_citation=law_by_id.get(syn.get("law_db_id", ""), {}).get("citation", ""),
+                                   action="direct tie removed", new_law_id=syn.get("law_db_id", ""),
+                                   new_citation=law_by_id.get(syn.get("law_db_id", ""), {}).get("citation", ""),
+                                   relationship_before="Directly Tied", relationship_after="Potentially Associated",
+                                   reason=DIRECT_TIE_OFF[mid]))
         rel = syn["legal_relationship"]
         if rel not in ("Directly Tied", "Potentially Associated", "Unaddressed Gap"):
             raise ValueError(f"Invalid legal_relationship on {mid}: {rel}")

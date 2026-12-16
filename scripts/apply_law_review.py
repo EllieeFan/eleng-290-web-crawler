@@ -145,6 +145,8 @@ def build() -> dict:
         if ev and ev.get("current_citation"):
             # Section renumbered in the official source; keep the old number in the citation text.
             rec["citation"] = ev["current_citation"]
+        if ev and ev.get("current_title"):
+            rec["title"] = ev["current_title"]
         if ev and (ev.get("replaces_placeholder_evidence") or row["verification_status"] == "verified_amended"):
             # The archive held only a citation placeholder; use the official text instead.
             rec["operative_evidence"] = ev["excerpt"]

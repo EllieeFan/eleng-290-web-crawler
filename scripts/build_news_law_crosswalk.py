@@ -48,6 +48,25 @@ LEGACY_TO_LAW = {
     "CA-AB2015": "CA-0001", "CT-HB5071": "SB-0008", "CT-HB6709": "SB-0011", "MA-HD4949": "SB-0069",
 }
 
+# Inherited direct ties audited 2026-12-16: the old mapping copied one tie (and one takeaway) to every
+# article of a place. Where the article itself does not mention the law, its program or the action the
+# law authorizes, the tie is turned off and the normal subclass + jurisdiction rules label the item.
+INHERITED_TIE_OFF = {
+    **{nid: "inherited tie from old mapping; article does not mention Slow Streets or AB 773/CVC 21101(f)"
+       for nid in ("N-029", "N-157")},
+    **{nid: "inherited tie from old mapping; article is about a routing/data-sharing pilot with app companies, "
+            "not a street closure, one-way or turn restriction adopted under CVC 21101"
+       for nid in ("N-001", "N-008", "N-009", "N-010", "N-011", "N-137")},
+    **{nid: "inherited tie from old mapping; article is about physical diverters, which RCW 46.61.050 "
+            "(obeying official traffic control devices) does not authorize or govern"
+       for nid in ("N-003", "N-019", "N-020", "N-021")},
+}
+# Takeaways rewritten from the item's own summary where the copied one did not describe it.
+TAKEAWAY_OVERRIDE = {
+    "N-030": ("SFCTA's advisory committee was asked to fund design and outreach for San Francisco's existing "
+              "Slow Streets (local-traffic streets designated under CVC 21101(f)) and Sanchez Street traffic calming."),
+}
+
 SUBCLASS_RULES: list[tuple[str, str]] = [
     ("A1", r"\b(no[- ]left[- ]turn|no[- ]right[- ]turn|turn (restriction|prohibition|ban)s?|left[- ]turn ban|prohibit\w* (left|right) turns?|turn restrictions?)"),
     ("A2", r"\b(residents?[- ]only|local traffic only|non-?residents?|through[- ]traffic (ban|restriction|prohibit)|cut[- ]through (ban|restriction)|bann?\w* (through|cut-through) traffic|closed? to (non-?residents|through traffic))"),
@@ -153,7 +172,9 @@ def main() -> None:
 
         tied = None
         note = ""
-        if old["legal_relationship"] == "Directly Tied" and legacy_id in laws:
+        if old["news_id"] in INHERITED_TIE_OFF:
+            note = f"Inherited direct tie to {legacy_id} turned off: {INHERITED_TIE_OFF[old['news_id']]}."
+        elif old["legal_relationship"] == "Directly Tied" and legacy_id in laws:
             cand = laws[legacy_id]
             if cand["jurisdiction"] in allowed and cand.get("verification_status") in VERIFIED:
                 tied = cand
@@ -161,7 +182,7 @@ def main() -> None:
                 note = f"Legacy tie {legacy_id} is not yet verified against official text; not counted as Directly Tied."
         elif old["legal_relationship"] == "Directly Tied" and legacy_id:
             note = f"Legacy tie {old['instrument_id']} is not a provision in force (removed in the law review)."
-        if not tied:
+        if not tied and old["news_id"] not in INHERITED_TIE_OFF:
             for part in re.split(r"[;/]", old.get("matched_statute_or_ordinance", "") + ";" + old.get("enabling_authority", "")):
                 hit = cite_index.get(norm_cite(part))
                 if hit and hit["jurisdiction"] in allowed:
@@ -208,6 +229,7 @@ def main() -> None:
                                  "No verified provision in geo-fence"),
             crosswalk_method="rules v2 (2026-12-15): text-coded subclasses, state+federal geo-fence, verified laws only",
             crosswalk_note=note,
+            key_takeaway_and_relevance=TAKEAWAY_OVERRIDE.get(old["news_id"], old.get("key_takeaway_and_relevance", "")),
             legacy_relationship=old["legal_relationship"],
             legacy_instrument_id=old.get("instrument_id", ""),
         )

@@ -12,7 +12,7 @@ This methodology log documents the data harvesting, non-destructive screening, b
 
 1. **U.S. News & Web Archive Corpus**: **1,605 raw harvested documents** $\rightarrow$ **298 active U.S. stories** (`docs/news_database.html`, spanning `86` mapped U.S. places + `79` national + `19` multi-city, `1996–2026`), with all excluded items preserved non-destructively in `docs/news_database_archive.html`.
 2. **Policy Commons & Agency Measure Corpus**: **1,290 screened policy documents** $\rightarrow$ **317 routing-app candidates** $\rightarrow$ **260 active dual-audited Policy measure instances** across `201` primary documents (`docs/policy_measure_review.html`). Cross-checked via an independent blind dual-extraction audit (`Codex × Antigravity`, achieving **95.2% category `A–F`** and **92.0% subclass `A1–F7`** convergence on matched documents), with 100% standardized coordinate resolution across `98` mapped U.S. jurisdictions + `18` national + `2` multi-city (`research/policy-verification-2026-12-08/DUAL_EXTRACTION_AUDIT_REPORT.md`).
-3. **U.S. Law Database**: **2,422 codified legal records verified as current** across **52 jurisdictions** (Federal statutes & eCFR rules, all 50 states, and D.C.) organized into **Tier 1: Direct Mandates (`3`)**, **Tier 2: Indirect Traffic Controls (`1,441`)**, and **Tier 3: Connected Legal Frameworks (`978`)** (`docs/law_database.html`).
+3. **U.S. Law Database**: **2,422 codified legal records verified as current** across **52 jurisdictions** (Federal statutes & eCFR rules, all 50 states, and D.C.) organized into **Tier 1: Direct Mandates (`3`)**, **Tier 2: Indirect Traffic Controls (`1,439`)**, and **Tier 3: Connected Legal Frameworks (`980`)** (`docs/law_database.html`).
 4. **Geo-Fenced Empirical $\leftrightarrow$ Law Crosswalks**: **558 total records** (`298` News incidents + `260` Policy measure instances) mapped strictly within state/federal jurisdictional boundaries to `248` distinct codified Law DB provisions or classified across 6 statutory void & preemption themes (`docs/crosswalk.html`, `docs/policy_crosswalk.html`).
 
 ```mermaid
@@ -27,7 +27,7 @@ flowchart TD
         P3 --> P4["Active Measures: 260 Geocoded Instances<br/>(98 Mapped Places + 18 National + 2 Multi-City)"]
     end
     subgraph Law["3. U.S. Law Database (52 Jurisdictions)"]
-        L1["2,422 Codified Provisions<br/>Tier 1: 3 | Tier 2: 1,441 | Tier 3: 978"]
+        L1["2,422 Codified Provisions<br/>Tier 1: 3 | Tier 2: 1,439 | Tier 3: 980"]
     end
     N2 --> CW["Geo-Fenced Empirical <-> Law Crosswalk (558)<br/>84 Directly Tied | 238 Associated | 236 Legal Gaps"]
     P4 --> CW
