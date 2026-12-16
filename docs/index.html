@@ -16,7 +16,7 @@
     <div>
       <p class="text-xs uppercase tracking-wide text-slate-500">ELENG 290 · United States Routing App Governance &amp; Legal Framework</p>
       <h1 class="text-3xl font-serif font-semibold tracking-tight text-white mt-1">Routing app measures &amp; legal architecture</h1>
-      <p class="text-sm text-slate-400 mt-2 max-w-3xl">Triangulated U.S. empirical inventory connecting <strong>298 News reports (●)</strong> and <strong>260 dual-audited Policy Commons measures (◆)</strong> to <strong>3,832 codified federal &amp; state legal provisions</strong>.</p>
+      <p class="text-sm text-slate-400 mt-2 max-w-3xl">Triangulated U.S. empirical inventory connecting <strong>298 News reports (●)</strong> and <strong>260 dual-audited Policy Commons measures (◆)</strong> to <strong>2,423 verified-current federal &amp; state legal provisions</strong>.</p>
     </div>
     <div class="flex flex-wrap items-center gap-3">
       <nav aria-label="Site navigation" class="site-navigation">
@@ -25,6 +25,7 @@
         <a href="policy_database.html" class="site-navigation-link">Policy Database</a>
         <a href="law_database.html" class="site-navigation-link">U.S. Law Database</a>
         <a href="crosswalk.html" class="site-navigation-link">Measure ↔ Law Crosswalk</a>
+        <a href="law_gap_analysis.html" class="site-navigation-link">Law ↔ News Gaps</a>
       </nav>
       <div class="text-right pl-3 border-l border-slate-800 hidden sm:block">
         <div class="text-xs text-slate-500">Saved documents</div>
@@ -58,8 +59,8 @@
         <p class="text-sm text-slate-200 mt-1">Policy Commons records cross-checked via blind dual extraction (95.2% category / 92.0% subclass overlap), yielding <a class="underline" href="policy_measure_review.html">260 geocoded measures</a>.</p>
       </li>
       <li class="p-4">
-        <p class="text-xs text-slate-500">3 · U.S. Law Database (3,832)</p>
-        <p class="text-sm text-slate-200 mt-1">Federal &amp; 50-state + D.C. statutes and rules classified into Tier 1 direct app mandates, Tier 2 traffic controls, and Tier 3 connected laws (<a class="underline" href="law_database.html">3,832 records</a>).</p>
+        <p class="text-xs text-slate-500">3 · U.S. Law Database (2,423)</p>
+        <p class="text-sm text-slate-200 mt-1">Federal &amp; 50-state + D.C. statutes and rules classified into Tier 1 direct app mandates, Tier 2 traffic controls, and Tier 3 connected laws (<a class="underline" href="law_database.html">2,423 records</a>).</p>
       </li>
       <li class="p-4">
         <p class="text-xs text-slate-500">4 · Measure &harr; Law Crosswalk (558)</p>
@@ -381,14 +382,14 @@
       <div class="max-w-3xl">
         <h2 class="text-xl font-serif font-semibold text-white">Triangulated Three-Corpus Methodology</h2>
         <p class="text-sm text-slate-400 mt-2 max-w-3xl">
-          The research pipeline triangulates journalistic reporting (<strong>298 News articles</strong>), agency planning &amp; council documents (<strong>260 dual-audited Policy measure instances</strong>), and codified federal/state statutes &amp; regulations (<strong>3,832 legal provisions</strong> across 52 jurisdictions).
+          The research pipeline triangulates journalistic reporting (<strong>298 News articles</strong>), agency planning &amp; council documents (<strong>260 dual-audited Policy measure instances</strong>), and codified federal/state statutes &amp; regulations (<strong>2,423 legal provisions</strong> across 52 jurisdictions).
         </p>
       </div>
       <ol class="mt-6 space-y-3 text-sm text-slate-300">
         <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">1 · News Retrieval &amp; Dedup (1,605 &rarr; 298):</span> Query LexisNexis / Nexis Uni and web archives with U.S. overview &amp; codebook phrases, deduplicate syndicated wire headlines, apply non-destructive relevance filtering, and code all 298 U.S. stories by governing actor, place, and mechanism (<a class="underline" href="news_database.html">News Database</a>).</li>
         <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">2 · Policy Commons Screening &amp; Blind Dual-Extraction Audit (1,290 &rarr; 317 &rarr; 260):</span> Screen 1,290 Policy Commons and DOT/municipal documents to 317 routing-app candidates, run an independent blind dual-extraction audit (Codex vs. Antigravity: <strong>95.2% category</strong> / <strong>92.0% subclass</strong> convergence on matched documents), eliminate 22 off-scope false positives, and standardize all 260 active measure instances across 98 geocoded U.S. places + 18 national + 2 multi-city (<a class="underline" href="policy_measure_review.html">Policy Measure DB</a>).</li>
         <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">3 · Unified Six-Category Codebook (A1–F7):</span> Classify empirical interventions and legal provisions across 6 mechanism families and 35 subclasses—(A) Access &amp; circulation, (B) Physical calming, (C) Traffic operations, (D) Pricing, (E) Routing-platform interventions, and (F) Data, coordination &amp; planning—alongside lifecycle status (<em>proposed</em>, <em>piloted</em>, <em>implemented</em>, <em>unknown</em>).</li>
-        <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">4 · Nationwide U.S. Law Database (3,832 Provisions, 52 Jurisdictions):</span> Screen federal statutes, eCFR regulations, all 50 states, and D.C. into the Three-Tier legal architecture: <strong>Tier 1</strong> direct routing-app mandates (5), <strong>Tier 2</strong> indirect roadway &amp; traffic controls (3,265), and <strong>Tier 3</strong> connected legal frameworks (562) (<a class="underline" href="law_database.html">U.S. Law Database</a>).</li>
+        <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">4 · Nationwide U.S. Law Database (2,423 Provisions, 52 Jurisdictions):</span> Screen federal statutes, eCFR regulations, all 50 states, and D.C. into the Three-Tier legal architecture: <strong>Tier 1</strong> direct routing-app mandates (3), <strong>Tier 2</strong> indirect roadway &amp; traffic controls (1,442), and <strong>Tier 3</strong> connected legal frameworks (978) (<a class="underline" href="law_database.html">U.S. Law Database</a>).</li>
         <li class="border border-slate-800 p-4"><span class="text-slate-500 font-semibold">5 · Geo-Fenced Measure &harr; Law Crosswalk (260 Policy + 298 News = 558):</span> Enforce strict state/federal jurisdictional fencing to connect every Policy measure instance and News incident to operative statutes/ordinances, appellate precedent, or one of 6 recurring statutory void &amp; preemption themes (<a class="underline" href="crosswalk.html">Measure &harr; Law Crosswalk</a> · <a class="underline" href="policy_crosswalk.html">Policy &harr; Law</a>).</li>
       </ol>
     </div>
@@ -441,7 +442,7 @@
             <tr>
               <td class="py-3 px-4 font-medium text-white">U.S. Law DB &amp; Three-Tier Validator</td>
               <td class="py-3 px-4 font-mono text-emerald-400">52-Jurisdiction Legal Collection (`checkCollection`)</td>
-              <td class="py-3 px-4">Validates 3,832 federal, 50-state, and D.C. statutes/regulations across Tiers 1–3 and A1–F7.</td>
+              <td class="py-3 px-4">Validates 2,423 federal, 50-state, and D.C. statutes/regulations across Tiers 1–3 and A1–F7.</td>
               <td class="py-3 px-4 font-mono text-slate-400">docs/current_law.js · docs/data/current_law_database.json</td>
             </tr>
             <tr>
@@ -744,7 +745,7 @@
             <span>Policy Docs (220 / 1,290)</span> &nearr;
           </a>
           <a href="law_database.html" target="_blank" class="px-3 py-1 rounded-lg border border-emerald-600 bg-emerald-950/60 text-xs text-emerald-300 hover:text-white transition inline-flex items-center gap-1">
-            <span>U.S. Law Database (3,832)</span> &nearr;
+            <span>U.S. Law Database (2,423)</span> &nearr;
           </a>
           <a href="crosswalk.html" target="_blank" class="px-3 py-1 rounded-lg border border-purple-600 bg-purple-950/60 text-xs text-purple-300 hover:text-white transition inline-flex items-center gap-1">
             <span>Measure &harr; Law Crosswalk (558)</span> &nearr;

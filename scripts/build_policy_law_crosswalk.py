@@ -3,7 +3,7 @@
 Reads:
   - docs/data/policy_site_bundle.js (window.POLICY_MEASURE_ROWS, 260 active in-scope measures)
   - docs/data/policy_measure_review.json (codebook subclass names & source quotes)
-  - docs/data/current_law_database.json (3,832 codified legal records across 52 jurisdictions)
+  - docs/data/current_law_database.json (current U.S. Law Database)
   - research/policy-verification-2026-12-08/policy_law_crosswalk_synthesis.json
     (auto-bootstrapped from scratch synthesis batches when available)
 
@@ -19,6 +19,7 @@ from __future__ import annotations
 from collections import Counter
 import csv
 import json
+import os
 import pathlib
 import re
 
@@ -27,9 +28,8 @@ DOCS = ROOT / "docs"
 DOCS_DATA = DOCS / "data"
 AUDIT_DIR = ROOT / "research" / "policy-verification-2026-12-08"
 SYNTHESIS_JSON = AUDIT_DIR / "policy_law_crosswalk_synthesis.json"
-SCRATCH_RESULTS = pathlib.Path(
-    r"C:\Users\dengz\.gemini\antigravity\brain\eeaeb8d1-dbbd-42ac-a59a-7306872202ee\scratch\policy_cw_results"
-)
+# Optional folder of raw synthesis batches (cw_batch_*.json); set POLICY_CW_RESULTS to re-bootstrap.
+SCRATCH_RESULTS = pathlib.Path(os.environ.get("POLICY_CW_RESULTS", AUDIT_DIR / "policy_cw_results"))
 
 STATE_ABBR_TO_NAME = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California",

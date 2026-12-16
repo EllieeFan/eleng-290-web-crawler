@@ -86,6 +86,12 @@
   function lawPage(data) {
     const records = data.records; let currentPage = 0;
     el('law-total').textContent = number(records.length);
+    document.querySelectorAll('[data-law-total]').forEach(n => { n.textContent = number(records.length); });
+    const tierNames = {1: 'Tier 1: Direct Mandates', 2: 'Tier 2: Indirect Traffic Controls', 3: 'Tier 3: Connected Legal Frameworks'};
+    document.querySelectorAll('[data-tier-option]').forEach(o => {
+      const t = o.dataset.tierOption;
+      o.textContent = t === 'all' ? `All three tiers (${number(records.length)})` : `${tierNames[t]} (${number(data.counts.by_tier[t])})`;
+    });
     el('law-jurisdictions').textContent = number(Object.keys(data.counts.by_jurisdiction).length);
     el('law-categories').textContent = '6';
     const families = {A:'Access and movement restrictions', B:'Physical traffic calming and street design', C:'Traffic control and operations', D:'Pricing and charges', E:'Routing and navigation', F:'Planning, data, and demand management'};
