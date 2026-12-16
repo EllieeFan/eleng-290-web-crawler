@@ -29,7 +29,7 @@
       </nav>
       <div class="text-right pl-3 border-l border-slate-800 hidden sm:block">
         <div class="text-xs text-slate-500">Saved documents</div>
-        <div id="stat-total-header" class="text-lg font-semibold text-white">298</div>
+        <div id="stat-total-header" class="text-lg font-semibold text-white">558 Records</div>
       </div>
       <label class="cursor-pointer text-xs text-slate-400 underline underline-offset-2 hover:text-white hidden sm:block">
         Load file
@@ -105,22 +105,22 @@
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
       <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 shadow-sm">
         <div id="stat-sources-title" class="text-xs text-slate-500">Saved records</div>
-        <div id="stat-sources" class="text-2xl font-semibold text-white mt-1">298</div>
-        <div id="stat-sources-sub" class="text-[11px] text-slate-400 mt-1">221 on the map · 70 filed to the United States</div>
+        <div id="stat-sources" class="text-2xl font-semibold text-white mt-1">558 Records</div>
+        <div id="stat-sources-sub" class="text-[11px] text-slate-400 mt-1">440 on the map · 97 national · 21 multi-city</div>
       </div>
       <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 shadow-sm">
         <div class="text-xs text-slate-500">Places on the map</div>
-        <div id="stat-locations" class="text-2xl font-semibold text-white mt-1">86</div>
+        <div id="stat-locations" class="text-2xl font-semibold text-white mt-1">155 Locations</div>
         <div class="text-[11px] text-slate-400 mt-1">Cities, counties, and states</div>
       </div>
       <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 shadow-sm">
         <div class="text-xs text-slate-500">Publication years</div>
-        <div id="stat-years" class="text-2xl font-semibold text-white mt-1">1996 - 2026</div>
+        <div id="stat-years" class="text-2xl font-semibold text-white mt-1">1996 - 2030</div>
         <div class="text-[11px] text-slate-400 mt-1">Earliest to latest publication year</div>
       </div>
       <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 shadow-sm">
         <div class="text-xs text-slate-500">Most common governing level</div>
-        <div id="stat-governance" class="text-2xl font-semibold text-white mt-1">Company (42%)</div>
+        <div id="stat-governance" class="text-2xl font-semibold text-white mt-1">City (43%)</div>
         <div class="text-[11px] text-slate-400 mt-1">100% coded by governing jurisdiction</div>
       </div>
     </div>
@@ -178,10 +178,10 @@
                 <div class="flex flex-wrap items-center gap-2">
                   <span class="text-xs font-semibold text-white">Nationwide &amp; Multi-City Scope</span>
                   <span id="nationwide-badge-count" class="px-2 py-0.5 rounded-full text-xs font-bold bg-sky-500/20 text-sky-400 border border-sky-500/30">
-                    60 National
+                    97 National
                   </span>
                   <span id="multicity-badge-count" class="px-2 py-0.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">
-                    10 Multi-City
+                    21 Multi-City
                   </span>
                 </div>
                 <p id="nationwide-hud-desc" class="text-xs text-slate-400 mt-0.5">
@@ -229,7 +229,7 @@
             <div class="absolute top-4 right-4 z-20 flex items-center gap-2 bg-slate-900/90 backdrop-blur-md border border-slate-700/80 px-3 py-1.5 rounded-xl shadow-xl text-xs">
               <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
               <span class="text-slate-400 font-medium">Zoom Tier:</span>
-              <span id="zoom-badge-text" class="font-bold text-white font-mono">1.0x (National View)</span>
+              <span id="zoom-badge-text" class="font-bold text-white font-mono">1.0x (National Bubble View)</span>
             </div>
 
             <svg id="us-map-svg" viewBox="0 0 975 610" class="w-full h-full select-none cursor-grab active:cursor-grabbing">
@@ -316,8 +316,8 @@
           <!-- Milestone / Policy Era Description -->
           <div id="year-era-card" class="bg-slate-950/70 border border-slate-800/90 rounded-lg p-3 text-xs text-slate-300">
             <div>
-              <span id="era-title" class="font-semibold text-white">All saved documents (1996 - 2026)</span>
-              <p id="era-description" class="text-slate-400 mt-0.5">Showing 298 documents. Choose a year to limit the map to articles published in that year.</p>
+              <span id="era-title" class="font-semibold text-white">All combined News & Policy records (1996 - 2030)</span>
+              <p id="era-description" class="text-slate-400 mt-0.5">Showing 558 combined News & Policy records across 155 mapped places.</p>
             </div>
           </div>
 
@@ -448,7 +448,7 @@
             <tr>
               <td class="py-3 px-4 font-medium text-white">Geo-Fenced Measure &harr; Law Crosswalk</td>
               <td class="py-3 px-4 font-mono text-purple-400">Fail-Closed State/Federal Jurisdiction Matcher</td>
-              <td class="py-3 px-4">Maps 260 Policy measures &amp; 298 News incidents to 248 codified Law DB provisions and 6 Gap Themes.</td>
+              <td class="py-3 px-4">Maps 260 Policy measures &amp; 298 News incidents to 259 codified Law DB provisions and 6 Gap Themes.</td>
               <td class="py-3 px-4 font-mono text-slate-400">scripts/build_policy_law_crosswalk.py · docs/crosswalk_app.js</td>
             </tr>
           </tbody>

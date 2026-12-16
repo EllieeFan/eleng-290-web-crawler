@@ -13,10 +13,10 @@
  "laws_total": 2422,
  "laws_matchable": 1425,
  "verification": {
-  "verified_official": 2344,
+  "verified_official": 2346,
   "verified_amended": 62,
   "verified_mirror": 10,
-  "text_differs": 6
+  "text_differs": 4
  },
  "tiers": {
   "1": 3,
@@ -665,6 +665,6 @@
   },
   "national_items": 80,
   "national_gaps": 54,
-  "unverified_laws": 6
+  "unverified_laws": 4
  }
 }

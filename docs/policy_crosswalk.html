@@ -39,7 +39,7 @@
     </div>
     <div class="inline-flex flex-wrap items-center gap-1.5 bg-slate-950 p-1.5 rounded-xl border border-slate-800 text-xs" role="group" aria-label="Select crosswalk corpus">
       <button type="button" id="cw-btn-all" onclick="setCrosswalkCorpus('all')" class="px-3 py-1.5 rounded-lg font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition flex items-center gap-1.5">
-        <span>● + ◆</span> <span id="cw-lbl-all">All (558)</span>
+        <span>● + ◆</span> <span id="cw-lbl-all">All Measures & News (558)</span>
       </button>
       <button type="button" id="cw-btn-news" onclick="setCrosswalkCorpus('news')" class="px-3 py-1.5 rounded-lg font-semibold text-slate-300 hover:text-white hover:bg-slate-800 transition flex items-center gap-1.5">
         <span>●</span> <span id="cw-lbl-news">News ↔ Law (298)</span>
@@ -59,17 +59,17 @@
     </div>
     <div class="bg-slate-900/90 border border-emerald-900/60 rounded-xl p-3.5 cursor-pointer hover:border-emerald-500 transition" onclick="switchFilterTab('Directly Tied', true)">
       <div class="text-[11px] text-emerald-400 uppercase font-semibold">1. Directly Tied</div>
-      <div id="kpi-tied-val" class="text-2xl font-bold text-emerald-300 mt-1">46</div>
+      <div id="kpi-tied-val" class="text-2xl font-bold text-emerald-300 mt-1">29</div>
       <div class="text-[10px] text-emerald-500/80 mt-0.5">Express statute / traffic rule</div>
     </div>
     <div class="bg-slate-900/90 border border-blue-900/60 rounded-xl p-3.5 cursor-pointer hover:border-blue-500 transition" onclick="switchFilterTab('Potentially Associated', true)">
       <div class="text-[11px] text-blue-400 uppercase font-semibold">2. Potentially Associated</div>
-      <div id="kpi-assoc-val" class="text-2xl font-bold text-blue-300 mt-1">108</div>
+      <div id="kpi-assoc-val" class="text-2xl font-bold text-blue-300 mt-1">116</div>
       <div class="text-[10px] text-blue-500/80 mt-0.5">Planning, feeds &amp; enabling law</div>
     </div>
     <div class="bg-slate-900/90 border border-amber-900/60 rounded-xl p-3.5 cursor-pointer hover:border-amber-500 transition" onclick="switchFilterTab('Unaddressed Gap', true)">
       <div class="text-[11px] text-amber-400 uppercase font-semibold">3. Unaddressed Gaps</div>
-      <div id="kpi-gap-val" class="text-2xl font-bold text-amber-300 mt-1">106</div>
+      <div id="kpi-gap-val" class="text-2xl font-bold text-amber-300 mt-1">115</div>
       <div class="text-[10px] text-amber-500/80 mt-0.5">Statutory void / preemption</div>
     </div>
     <div class="bg-slate-900/90 border border-cyan-900/60 rounded-xl p-3.5 cursor-pointer hover:border-cyan-500 transition" onclick="switchFilterTab('California', true)">
@@ -79,7 +79,7 @@
     </div>
     <a href="law_database.html" class="bg-slate-900/90 border border-purple-900/60 rounded-xl p-3.5 block hover:border-purple-500 transition no-underline">
       <div class="text-[11px] text-purple-400 uppercase font-semibold">Linked Law DB IDs</div>
-      <div id="kpi-lawdb-val" class="text-2xl font-bold text-purple-300 mt-1">245</div>
+      <div id="kpi-lawdb-val" class="text-2xl font-bold text-purple-300 mt-1">217</div>
       <div class="text-[10px] text-purple-500/80 mt-0.5">Distinct codified provisions ↗</div>
     </a>
   </section>
@@ -97,7 +97,7 @@
         </p>
       </div>
       <button type="button" id="gap-view-all-btn" onclick="switchFilterTab('Unaddressed Gap', true)" class="px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-white font-medium text-xs transition shadow-sm self-start md:self-auto">
-        View All 106 Gap Measures
+        View All 115 Gap Measures
       </button>
     </div>
 
@@ -174,15 +174,15 @@
         </button>
         <button type="button" data-rel-tab="Directly Tied" onclick="switchFilterTab('Directly Tied')" id="tab-tied" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-          <span id="tab-tied-lbl">Directly Tied (46)</span>
+          <span id="tab-tied-lbl">Directly Tied (29)</span>
         </button>
         <button type="button" data-rel-tab="Potentially Associated" onclick="switchFilterTab('Potentially Associated')" id="tab-assoc" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-blue-400"></span>
-          <span id="tab-assoc-lbl">Potentially Associated (108)</span>
+          <span id="tab-assoc-lbl">Potentially Associated (116)</span>
         </button>
         <button type="button" data-rel-tab="Unaddressed Gap" onclick="switchFilterTab('Unaddressed Gap')" id="tab-gap" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-300 hover:text-white transition flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-          <span id="tab-gap-lbl">Unaddressed Gaps (106)</span>
+          <span id="tab-gap-lbl">Unaddressed Gaps (115)</span>
         </button>
         <button type="button" data-rel-tab="California" onclick="switchFilterTab('California')" id="tab-ca" class="rel-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-950 border border-cyan-800/80 text-cyan-300 hover:text-white transition flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
@@ -209,7 +209,7 @@
     </div>
 
     <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400 pt-2 border-t border-slate-800/80">
-      <span id="cross-count" role="status">Showing 260 synthesized Policy measures</span>
+      <span id="cross-count" role="status">Showing 260 of 260 synthesized Policy measures</span>
       <span id="cw-download-links" class="text-[11px] text-slate-500">
         <a class="text-blue-300 underline font-medium" href="data/policy_to_law_crosswalk.csv">Download Policy ↔ Law CSV (260)</a>
       </span>
